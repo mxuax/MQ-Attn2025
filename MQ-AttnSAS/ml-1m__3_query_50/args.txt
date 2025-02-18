@@ -1,0 +1,16 @@
+batch_size,128
+dataset,ml-1m
+device,cuda
+draw_negative_sample_uniformly,True
+dropout_rate,0.3
+hidden_units,50
+inference_only,False
+l2_emb,0.0
+lr,0.001
+maxlen,200
+num_blocks,2
+num_epochs,200
+num_heads,1
+query_window,3
+state_dict_path,None
+train_dir,_3_query_50

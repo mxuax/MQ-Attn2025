@@ -1,0 +1,19 @@
+python main.py --dataset=ml-1m --train_dir=_3_query_50 --query_window=3 --hidden_units=50 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_3_query_120 --query_window=3 --hidden_units=120 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_5_query_120 --query_window=5 --hidden_units=120 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_5_query_150 --query_window=5 --hidden_units=150 --maxlen=200 --dropout_rate=0.4 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_10_query_120 --query_window=10 --hidden_units=120 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_10_query_150 --query_window=10 --hidden_units=150 --maxlen=200 --dropout_rate=0.4 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_10_query_200 --query_window=10 --hidden_units=200 --maxlen=200 --dropout_rate=0.4 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_15_query_150 --query_window=15 --hidden_units=150 --maxlen=200 --dropout_rate=0.4 --device=cuda
+python main.py --dataset=ml-1m --train_dir=_15_query_200 --query_window=15 --hidden_units=200 --maxlen=200 --dropout_rate=0.4 --device=cuda
+
+python main.py --dataset=Beauty --train_dir=_2_query_50 --query_window=2 --hidden_units=50 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=Beauty --train_dir=_2_query_100 --query_window=2 --hidden_units=100 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=Beauty --train_dir=_3_query_50 --query_window=3 --hidden_units=50 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=Beauty --train_dir=_3_query_120 --query_window=3 --hidden_units=120 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=Beauty --train_dir=_5_query_120 --query_window=5 --hidden_units=120 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=Beauty --train_dir=_5_query_150 --query_window=5 --hidden_units=150 --maxlen=200 --dropout_rate=0.4 --device=cuda
+python main.py --dataset=Beauty --train_dir=_10_query_120 --query_window=10 --hidden_units=120 --maxlen=200 --dropout_rate=0.3 --device=cuda
+python main.py --dataset=Beauty --train_dir=_10_query_150 --query_window=10 --hidden_units=150 --maxlen=200 --dropout_rate=0.4 --device=cuda
+python main.py --dataset=Beauty --train_dir=_10_query_200 --query_window=10 --hidden_units=200 --maxlen=200 --dropout_rate=0.4 --device=cuda
