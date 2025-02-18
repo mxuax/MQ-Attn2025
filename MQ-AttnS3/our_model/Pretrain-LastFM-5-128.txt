@@ -1,0 +1,2383 @@
+Namespace(data_dir='./data/', output_dir='output/', data_name='LastFM', model_name='Pretrain', hidden_size=128, num_hidden_layers=2, num_attention_heads=2, hidden_act='gelu', attention_probs_dropout_prob=0.5, hidden_dropout_prob=0.5, initializer_range=0.02, max_seq_length=50, num_queries=5, lr=0.0005, batch_size=256, epochs=200, no_cuda=False, log_freq=1, seed=42, pre_epochs=500, pre_batch_size=256, mask_p=0.2, aap_weight=0.2, mip_weight=1.0, map_weight=1.0, sp_weight=0.5, weight_decay=0.0, adam_beta1=0.9, adam_beta2=0.999, gpu_id='0', checkpoint_path=None, checkpoint_epoch=0, cuda_condition=True, data_file='./data/LastFM.txt', item_size=3648, mask_id=3647, attribute_size=389, log_file='output/Pretrain-LastFM-5-128.txt')
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 0, 'aap_loss_avg': '1567.7140', 'mip_loss_avg': '3.1260', 'map_loss_avg': '482.8428', 'sp_loss_avg': '0.6913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 1, 'aap_loss_avg': '1001.0615', 'mip_loss_avg': '2.8460', 'map_loss_avg': '339.0410', 'sp_loss_avg': '0.6889'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 2, 'aap_loss_avg': '979.9330', 'mip_loss_avg': '2.6934', 'map_loss_avg': '336.8946', 'sp_loss_avg': '0.6900'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 3, 'aap_loss_avg': '914.5374', 'mip_loss_avg': '2.6418', 'map_loss_avg': '328.9314', 'sp_loss_avg': '0.6792'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 4, 'aap_loss_avg': '879.9319', 'mip_loss_avg': '2.5947', 'map_loss_avg': '325.0864', 'sp_loss_avg': '0.6556'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 5, 'aap_loss_avg': '808.8855', 'mip_loss_avg': '2.5766', 'map_loss_avg': '321.6497', 'sp_loss_avg': '0.6326'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 6, 'aap_loss_avg': '755.5124', 'mip_loss_avg': '2.5430', 'map_loss_avg': '320.0927', 'sp_loss_avg': '0.6192'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 7, 'aap_loss_avg': '706.9042', 'mip_loss_avg': '2.5109', 'map_loss_avg': '317.2835', 'sp_loss_avg': '0.6112'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 8, 'aap_loss_avg': '660.3589', 'mip_loss_avg': '2.4535', 'map_loss_avg': '313.8460', 'sp_loss_avg': '0.5870'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 9, 'aap_loss_avg': '626.7873', 'mip_loss_avg': '2.3633', 'map_loss_avg': '309.7564', 'sp_loss_avg': '0.5713'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 10, 'aap_loss_avg': '599.6959', 'mip_loss_avg': '2.2883', 'map_loss_avg': '305.7338', 'sp_loss_avg': '0.5604'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 11, 'aap_loss_avg': '573.5366', 'mip_loss_avg': '2.2580', 'map_loss_avg': '306.4774', 'sp_loss_avg': '0.5548'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 12, 'aap_loss_avg': '549.1721', 'mip_loss_avg': '2.2284', 'map_loss_avg': '305.4250', 'sp_loss_avg': '0.5502'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 13, 'aap_loss_avg': '525.6014', 'mip_loss_avg': '2.2116', 'map_loss_avg': '303.1751', 'sp_loss_avg': '0.5480'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 14, 'aap_loss_avg': '502.8110', 'mip_loss_avg': '2.1883', 'map_loss_avg': '302.5777', 'sp_loss_avg': '0.5466'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 15, 'aap_loss_avg': '482.0036', 'mip_loss_avg': '2.1951', 'map_loss_avg': '303.9593', 'sp_loss_avg': '0.5486'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 16, 'aap_loss_avg': '463.0482', 'mip_loss_avg': '2.1726', 'map_loss_avg': '303.2181', 'sp_loss_avg': '0.5426'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 17, 'aap_loss_avg': '444.8178', 'mip_loss_avg': '2.1550', 'map_loss_avg': '300.2477', 'sp_loss_avg': '0.5440'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 18, 'aap_loss_avg': '425.9229', 'mip_loss_avg': '2.1567', 'map_loss_avg': '302.1823', 'sp_loss_avg': '0.5411'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 19, 'aap_loss_avg': '409.6905', 'mip_loss_avg': '2.1431', 'map_loss_avg': '301.2442', 'sp_loss_avg': '0.5414'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 20, 'aap_loss_avg': '394.0911', 'mip_loss_avg': '2.1382', 'map_loss_avg': '301.3334', 'sp_loss_avg': '0.5421'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 21, 'aap_loss_avg': '379.5690', 'mip_loss_avg': '2.1258', 'map_loss_avg': '300.3634', 'sp_loss_avg': '0.5363'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 22, 'aap_loss_avg': '365.0711', 'mip_loss_avg': '2.1230', 'map_loss_avg': '300.5842', 'sp_loss_avg': '0.5353'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 23, 'aap_loss_avg': '351.7067', 'mip_loss_avg': '2.1096', 'map_loss_avg': '299.3062', 'sp_loss_avg': '0.5347'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 24, 'aap_loss_avg': '337.5749', 'mip_loss_avg': '2.1150', 'map_loss_avg': '300.2413', 'sp_loss_avg': '0.5358'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 25, 'aap_loss_avg': '324.9851', 'mip_loss_avg': '2.1087', 'map_loss_avg': '300.0328', 'sp_loss_avg': '0.5333'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 26, 'aap_loss_avg': '313.1908', 'mip_loss_avg': '2.1026', 'map_loss_avg': '298.7443', 'sp_loss_avg': '0.5328'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 27, 'aap_loss_avg': '301.4318', 'mip_loss_avg': '2.1039', 'map_loss_avg': '300.7413', 'sp_loss_avg': '0.5326'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 28, 'aap_loss_avg': '290.8312', 'mip_loss_avg': '2.0984', 'map_loss_avg': '299.9789', 'sp_loss_avg': '0.5266'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 29, 'aap_loss_avg': '280.7785', 'mip_loss_avg': '2.0888', 'map_loss_avg': '299.4619', 'sp_loss_avg': '0.5262'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 30, 'aap_loss_avg': '271.7235', 'mip_loss_avg': '2.0854', 'map_loss_avg': '299.1556', 'sp_loss_avg': '0.5294'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 31, 'aap_loss_avg': '262.9422', 'mip_loss_avg': '2.0795', 'map_loss_avg': '299.3149', 'sp_loss_avg': '0.5291'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 32, 'aap_loss_avg': '254.0865', 'mip_loss_avg': '2.0825', 'map_loss_avg': '299.3872', 'sp_loss_avg': '0.5270'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 33, 'aap_loss_avg': '246.5783', 'mip_loss_avg': '2.0789', 'map_loss_avg': '299.2896', 'sp_loss_avg': '0.5235'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 34, 'aap_loss_avg': '239.4516', 'mip_loss_avg': '2.0739', 'map_loss_avg': '298.2233', 'sp_loss_avg': '0.5285'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 35, 'aap_loss_avg': '232.6324', 'mip_loss_avg': '2.0793', 'map_loss_avg': '299.1525', 'sp_loss_avg': '0.5234'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 36, 'aap_loss_avg': '226.0440', 'mip_loss_avg': '2.0645', 'map_loss_avg': '297.7533', 'sp_loss_avg': '0.5218'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 37, 'aap_loss_avg': '219.7766', 'mip_loss_avg': '2.0665', 'map_loss_avg': '298.9196', 'sp_loss_avg': '0.5239'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 38, 'aap_loss_avg': '213.8126', 'mip_loss_avg': '2.0672', 'map_loss_avg': '298.5699', 'sp_loss_avg': '0.5239'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 39, 'aap_loss_avg': '208.1249', 'mip_loss_avg': '2.0641', 'map_loss_avg': '299.0278', 'sp_loss_avg': '0.5206'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 40, 'aap_loss_avg': '203.2966', 'mip_loss_avg': '2.0615', 'map_loss_avg': '298.5447', 'sp_loss_avg': '0.5231'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 41, 'aap_loss_avg': '198.6254', 'mip_loss_avg': '2.0561', 'map_loss_avg': '298.8300', 'sp_loss_avg': '0.5190'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 42, 'aap_loss_avg': '193.8913', 'mip_loss_avg': '2.0531', 'map_loss_avg': '298.6939', 'sp_loss_avg': '0.5185'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 43, 'aap_loss_avg': '189.2944', 'mip_loss_avg': '2.0536', 'map_loss_avg': '298.1159', 'sp_loss_avg': '0.5192'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 44, 'aap_loss_avg': '185.4196', 'mip_loss_avg': '2.0506', 'map_loss_avg': '298.6954', 'sp_loss_avg': '0.5184'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 45, 'aap_loss_avg': '181.5733', 'mip_loss_avg': '2.0530', 'map_loss_avg': '299.0582', 'sp_loss_avg': '0.5171'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 46, 'aap_loss_avg': '177.9136', 'mip_loss_avg': '2.0458', 'map_loss_avg': '297.8554', 'sp_loss_avg': '0.5131'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 47, 'aap_loss_avg': '174.2555', 'mip_loss_avg': '2.0443', 'map_loss_avg': '298.2999', 'sp_loss_avg': '0.5137'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 48, 'aap_loss_avg': '171.3110', 'mip_loss_avg': '2.0483', 'map_loss_avg': '299.6310', 'sp_loss_avg': '0.5127'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 49, 'aap_loss_avg': '167.9038', 'mip_loss_avg': '2.0447', 'map_loss_avg': '298.6087', 'sp_loss_avg': '0.5130'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 50, 'aap_loss_avg': '165.0590', 'mip_loss_avg': '2.0273', 'map_loss_avg': '296.8078', 'sp_loss_avg': '0.5122'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 51, 'aap_loss_avg': '162.3489', 'mip_loss_avg': '2.0367', 'map_loss_avg': '297.6819', 'sp_loss_avg': '0.5144'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 52, 'aap_loss_avg': '159.6059', 'mip_loss_avg': '2.0357', 'map_loss_avg': '297.2398', 'sp_loss_avg': '0.5153'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 53, 'aap_loss_avg': '156.9773', 'mip_loss_avg': '2.0294', 'map_loss_avg': '297.3860', 'sp_loss_avg': '0.5142'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 54, 'aap_loss_avg': '154.3937', 'mip_loss_avg': '2.0269', 'map_loss_avg': '296.8624', 'sp_loss_avg': '0.5118'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 55, 'aap_loss_avg': '151.9349', 'mip_loss_avg': '2.0348', 'map_loss_avg': '298.0802', 'sp_loss_avg': '0.5104'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 56, 'aap_loss_avg': '150.0208', 'mip_loss_avg': '2.0345', 'map_loss_avg': '298.2765', 'sp_loss_avg': '0.5129'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 57, 'aap_loss_avg': '147.7425', 'mip_loss_avg': '2.0377', 'map_loss_avg': '299.0408', 'sp_loss_avg': '0.5129'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 58, 'aap_loss_avg': '145.8166', 'mip_loss_avg': '2.0291', 'map_loss_avg': '298.3164', 'sp_loss_avg': '0.5090'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 59, 'aap_loss_avg': '144.0607', 'mip_loss_avg': '2.0132', 'map_loss_avg': '295.8079', 'sp_loss_avg': '0.5085'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 60, 'aap_loss_avg': '142.2833', 'mip_loss_avg': '2.0083', 'map_loss_avg': '296.0705', 'sp_loss_avg': '0.5094'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 61, 'aap_loss_avg': '140.4783', 'mip_loss_avg': '2.0229', 'map_loss_avg': '297.3085', 'sp_loss_avg': '0.5061'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 62, 'aap_loss_avg': '138.5570', 'mip_loss_avg': '2.0195', 'map_loss_avg': '297.0941', 'sp_loss_avg': '0.5101'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 63, 'aap_loss_avg': '137.2097', 'mip_loss_avg': '2.0135', 'map_loss_avg': '296.2384', 'sp_loss_avg': '0.5083'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 64, 'aap_loss_avg': '135.3552', 'mip_loss_avg': '2.0136', 'map_loss_avg': '295.2427', 'sp_loss_avg': '0.5080'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 65, 'aap_loss_avg': '133.2611', 'mip_loss_avg': '2.0215', 'map_loss_avg': '298.1133', 'sp_loss_avg': '0.5057'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 66, 'aap_loss_avg': '132.4869', 'mip_loss_avg': '2.0036', 'map_loss_avg': '296.2444', 'sp_loss_avg': '0.5060'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 67, 'aap_loss_avg': '131.0659', 'mip_loss_avg': '2.0143', 'map_loss_avg': '297.8627', 'sp_loss_avg': '0.5041'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 68, 'aap_loss_avg': '129.5437', 'mip_loss_avg': '2.0129', 'map_loss_avg': '297.0365', 'sp_loss_avg': '0.5068'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 69, 'aap_loss_avg': '128.2143', 'mip_loss_avg': '2.0058', 'map_loss_avg': '295.7931', 'sp_loss_avg': '0.5039'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 70, 'aap_loss_avg': '127.0722', 'mip_loss_avg': '2.0142', 'map_loss_avg': '296.7480', 'sp_loss_avg': '0.5075'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 71, 'aap_loss_avg': '125.6980', 'mip_loss_avg': '2.0088', 'map_loss_avg': '296.6616', 'sp_loss_avg': '0.5036'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 72, 'aap_loss_avg': '124.5373', 'mip_loss_avg': '2.0092', 'map_loss_avg': '296.9391', 'sp_loss_avg': '0.5028'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 73, 'aap_loss_avg': '123.3404', 'mip_loss_avg': '2.0118', 'map_loss_avg': '296.5756', 'sp_loss_avg': '0.5051'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 74, 'aap_loss_avg': '122.2731', 'mip_loss_avg': '2.0002', 'map_loss_avg': '296.2701', 'sp_loss_avg': '0.5012'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 75, 'aap_loss_avg': '121.4285', 'mip_loss_avg': '1.9988', 'map_loss_avg': '295.0126', 'sp_loss_avg': '0.5049'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 76, 'aap_loss_avg': '120.3076', 'mip_loss_avg': '1.9967', 'map_loss_avg': '295.7960', 'sp_loss_avg': '0.5039'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 77, 'aap_loss_avg': '119.4026', 'mip_loss_avg': '1.9993', 'map_loss_avg': '295.6777', 'sp_loss_avg': '0.5031'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 78, 'aap_loss_avg': '118.1808', 'mip_loss_avg': '1.9992', 'map_loss_avg': '295.2705', 'sp_loss_avg': '0.5028'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 79, 'aap_loss_avg': '117.4947', 'mip_loss_avg': '1.9946', 'map_loss_avg': '295.3523', 'sp_loss_avg': '0.5020'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 80, 'aap_loss_avg': '116.2720', 'mip_loss_avg': '1.9978', 'map_loss_avg': '295.2447', 'sp_loss_avg': '0.5043'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 81, 'aap_loss_avg': '115.7359', 'mip_loss_avg': '1.9891', 'map_loss_avg': '296.2955', 'sp_loss_avg': '0.4985'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 82, 'aap_loss_avg': '114.1735', 'mip_loss_avg': '1.9929', 'map_loss_avg': '296.2094', 'sp_loss_avg': '0.5030'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 83, 'aap_loss_avg': '113.8621', 'mip_loss_avg': '1.9967', 'map_loss_avg': '295.0904', 'sp_loss_avg': '0.4996'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 84, 'aap_loss_avg': '113.4735', 'mip_loss_avg': '1.9885', 'map_loss_avg': '294.9323', 'sp_loss_avg': '0.5015'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 85, 'aap_loss_avg': '112.4468', 'mip_loss_avg': '1.9938', 'map_loss_avg': '295.5171', 'sp_loss_avg': '0.5004'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 86, 'aap_loss_avg': '111.5420', 'mip_loss_avg': '1.9908', 'map_loss_avg': '294.8899', 'sp_loss_avg': '0.4972'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 87, 'aap_loss_avg': '111.0757', 'mip_loss_avg': '1.9847', 'map_loss_avg': '294.7889', 'sp_loss_avg': '0.4979'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 88, 'aap_loss_avg': '109.9068', 'mip_loss_avg': '1.9894', 'map_loss_avg': '295.6279', 'sp_loss_avg': '0.5003'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 89, 'aap_loss_avg': '109.7347', 'mip_loss_avg': '1.9873', 'map_loss_avg': '294.5135', 'sp_loss_avg': '0.5020'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 90, 'aap_loss_avg': '108.7297', 'mip_loss_avg': '1.9885', 'map_loss_avg': '295.5995', 'sp_loss_avg': '0.5010'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 91, 'aap_loss_avg': '108.0177', 'mip_loss_avg': '1.9910', 'map_loss_avg': '296.4693', 'sp_loss_avg': '0.5015'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 92, 'aap_loss_avg': '106.9457', 'mip_loss_avg': '1.9898', 'map_loss_avg': '295.9840', 'sp_loss_avg': '0.4983'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 93, 'aap_loss_avg': '106.8335', 'mip_loss_avg': '1.9818', 'map_loss_avg': '294.4589', 'sp_loss_avg': '0.4991'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 94, 'aap_loss_avg': '105.7956', 'mip_loss_avg': '1.9856', 'map_loss_avg': '294.7967', 'sp_loss_avg': '0.4967'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 95, 'aap_loss_avg': '105.3646', 'mip_loss_avg': '1.9887', 'map_loss_avg': '296.5369', 'sp_loss_avg': '0.4935'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 96, 'aap_loss_avg': '104.7359', 'mip_loss_avg': '1.9911', 'map_loss_avg': '296.0771', 'sp_loss_avg': '0.4998'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 97, 'aap_loss_avg': '104.0725', 'mip_loss_avg': '1.9833', 'map_loss_avg': '295.0799', 'sp_loss_avg': '0.4989'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 98, 'aap_loss_avg': '103.6857', 'mip_loss_avg': '1.9727', 'map_loss_avg': '294.3403', 'sp_loss_avg': '0.4996'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 99, 'aap_loss_avg': '103.0506', 'mip_loss_avg': '1.9837', 'map_loss_avg': '296.4761', 'sp_loss_avg': '0.4987'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 100, 'aap_loss_avg': '102.4883', 'mip_loss_avg': '1.9881', 'map_loss_avg': '295.7791', 'sp_loss_avg': '0.4999'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 101, 'aap_loss_avg': '102.1543', 'mip_loss_avg': '1.9800', 'map_loss_avg': '295.2820', 'sp_loss_avg': '0.4986'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 102, 'aap_loss_avg': '101.6666', 'mip_loss_avg': '1.9796', 'map_loss_avg': '295.6028', 'sp_loss_avg': '0.5016'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 103, 'aap_loss_avg': '101.1067', 'mip_loss_avg': '1.9790', 'map_loss_avg': '295.9305', 'sp_loss_avg': '0.5001'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 104, 'aap_loss_avg': '100.8637', 'mip_loss_avg': '1.9762', 'map_loss_avg': '295.6031', 'sp_loss_avg': '0.4945'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 105, 'aap_loss_avg': '100.3024', 'mip_loss_avg': '1.9839', 'map_loss_avg': '296.1296', 'sp_loss_avg': '0.4975'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 106, 'aap_loss_avg': '100.1138', 'mip_loss_avg': '1.9713', 'map_loss_avg': '294.7655', 'sp_loss_avg': '0.5010'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 107, 'aap_loss_avg': '99.3899', 'mip_loss_avg': '1.9692', 'map_loss_avg': '293.6702', 'sp_loss_avg': '0.5007'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 108, 'aap_loss_avg': '98.8961', 'mip_loss_avg': '1.9675', 'map_loss_avg': '294.7221', 'sp_loss_avg': '0.4998'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 109, 'aap_loss_avg': '98.1224', 'mip_loss_avg': '1.9740', 'map_loss_avg': '295.2277', 'sp_loss_avg': '0.4986'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 110, 'aap_loss_avg': '97.9683', 'mip_loss_avg': '1.9816', 'map_loss_avg': '295.3292', 'sp_loss_avg': '0.4969'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 111, 'aap_loss_avg': '97.6627', 'mip_loss_avg': '1.9741', 'map_loss_avg': '295.5660', 'sp_loss_avg': '0.4985'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 112, 'aap_loss_avg': '97.3457', 'mip_loss_avg': '1.9743', 'map_loss_avg': '295.5322', 'sp_loss_avg': '0.4951'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 113, 'aap_loss_avg': '96.9215', 'mip_loss_avg': '1.9760', 'map_loss_avg': '295.3665', 'sp_loss_avg': '0.4998'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 114, 'aap_loss_avg': '96.5315', 'mip_loss_avg': '1.9744', 'map_loss_avg': '295.8989', 'sp_loss_avg': '0.4979'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 115, 'aap_loss_avg': '96.1256', 'mip_loss_avg': '1.9678', 'map_loss_avg': '294.0218', 'sp_loss_avg': '0.5003'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 116, 'aap_loss_avg': '95.5505', 'mip_loss_avg': '1.9714', 'map_loss_avg': '295.3265', 'sp_loss_avg': '0.4960'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 117, 'aap_loss_avg': '95.3721', 'mip_loss_avg': '1.9690', 'map_loss_avg': '294.2633', 'sp_loss_avg': '0.4962'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 118, 'aap_loss_avg': '94.7589', 'mip_loss_avg': '1.9698', 'map_loss_avg': '295.0200', 'sp_loss_avg': '0.4966'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 119, 'aap_loss_avg': '94.5402', 'mip_loss_avg': '1.9727', 'map_loss_avg': '295.0528', 'sp_loss_avg': '0.4964'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 120, 'aap_loss_avg': '94.1328', 'mip_loss_avg': '1.9641', 'map_loss_avg': '294.7668', 'sp_loss_avg': '0.4976'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 121, 'aap_loss_avg': '93.8572', 'mip_loss_avg': '1.9622', 'map_loss_avg': '293.7054', 'sp_loss_avg': '0.4971'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 122, 'aap_loss_avg': '93.7710', 'mip_loss_avg': '1.9598', 'map_loss_avg': '293.8159', 'sp_loss_avg': '0.4974'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 123, 'aap_loss_avg': '93.4399', 'mip_loss_avg': '1.9651', 'map_loss_avg': '295.2129', 'sp_loss_avg': '0.4953'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 124, 'aap_loss_avg': '93.0398', 'mip_loss_avg': '1.9624', 'map_loss_avg': '294.9557', 'sp_loss_avg': '0.4968'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 125, 'aap_loss_avg': '92.7527', 'mip_loss_avg': '1.9630', 'map_loss_avg': '294.5708', 'sp_loss_avg': '0.4990'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 126, 'aap_loss_avg': '92.0316', 'mip_loss_avg': '1.9691', 'map_loss_avg': '295.2011', 'sp_loss_avg': '0.4989'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 127, 'aap_loss_avg': '91.8630', 'mip_loss_avg': '1.9650', 'map_loss_avg': '295.3002', 'sp_loss_avg': '0.4932'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 128, 'aap_loss_avg': '91.5921', 'mip_loss_avg': '1.9632', 'map_loss_avg': '293.3798', 'sp_loss_avg': '0.4972'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 129, 'aap_loss_avg': '91.6768', 'mip_loss_avg': '1.9595', 'map_loss_avg': '293.7713', 'sp_loss_avg': '0.4961'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 130, 'aap_loss_avg': '91.0403', 'mip_loss_avg': '1.9635', 'map_loss_avg': '293.8912', 'sp_loss_avg': '0.5000'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 131, 'aap_loss_avg': '90.7374', 'mip_loss_avg': '1.9671', 'map_loss_avg': '295.0794', 'sp_loss_avg': '0.4950'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 132, 'aap_loss_avg': '90.9419', 'mip_loss_avg': '1.9523', 'map_loss_avg': '293.4834', 'sp_loss_avg': '0.4986'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 133, 'aap_loss_avg': '90.1748', 'mip_loss_avg': '1.9523', 'map_loss_avg': '294.0751', 'sp_loss_avg': '0.4946'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 134, 'aap_loss_avg': '90.0561', 'mip_loss_avg': '1.9562', 'map_loss_avg': '293.8164', 'sp_loss_avg': '0.4970'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 135, 'aap_loss_avg': '89.5061', 'mip_loss_avg': '1.9636', 'map_loss_avg': '295.4051', 'sp_loss_avg': '0.4976'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 136, 'aap_loss_avg': '89.4331', 'mip_loss_avg': '1.9624', 'map_loss_avg': '294.2533', 'sp_loss_avg': '0.4982'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 137, 'aap_loss_avg': '89.2018', 'mip_loss_avg': '1.9609', 'map_loss_avg': '294.3569', 'sp_loss_avg': '0.4970'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 138, 'aap_loss_avg': '89.0613', 'mip_loss_avg': '1.9628', 'map_loss_avg': '294.5381', 'sp_loss_avg': '0.4943'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 139, 'aap_loss_avg': '88.6423', 'mip_loss_avg': '1.9593', 'map_loss_avg': '295.2402', 'sp_loss_avg': '0.4953'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 140, 'aap_loss_avg': '88.6811', 'mip_loss_avg': '1.9614', 'map_loss_avg': '294.3193', 'sp_loss_avg': '0.4958'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 141, 'aap_loss_avg': '88.2843', 'mip_loss_avg': '1.9590', 'map_loss_avg': '293.9763', 'sp_loss_avg': '0.4970'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 142, 'aap_loss_avg': '87.9637', 'mip_loss_avg': '1.9511', 'map_loss_avg': '294.1728', 'sp_loss_avg': '0.4986'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 143, 'aap_loss_avg': '88.0365', 'mip_loss_avg': '1.9570', 'map_loss_avg': '294.3598', 'sp_loss_avg': '0.4964'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 144, 'aap_loss_avg': '87.5755', 'mip_loss_avg': '1.9561', 'map_loss_avg': '293.4627', 'sp_loss_avg': '0.4986'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 145, 'aap_loss_avg': '87.3797', 'mip_loss_avg': '1.9520', 'map_loss_avg': '293.9668', 'sp_loss_avg': '0.4954'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 146, 'aap_loss_avg': '86.8174', 'mip_loss_avg': '1.9618', 'map_loss_avg': '294.7871', 'sp_loss_avg': '0.5011'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 147, 'aap_loss_avg': '87.0570', 'mip_loss_avg': '1.9440', 'map_loss_avg': '293.5759', 'sp_loss_avg': '0.4969'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 148, 'aap_loss_avg': '87.0383', 'mip_loss_avg': '1.9432', 'map_loss_avg': '291.5720', 'sp_loss_avg': '0.4973'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 149, 'aap_loss_avg': '86.4544', 'mip_loss_avg': '1.9449', 'map_loss_avg': '292.4510', 'sp_loss_avg': '0.4991'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 150, 'aap_loss_avg': '86.2662', 'mip_loss_avg': '1.9414', 'map_loss_avg': '292.7591', 'sp_loss_avg': '0.4931'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 151, 'aap_loss_avg': '86.0305', 'mip_loss_avg': '1.9477', 'map_loss_avg': '293.6653', 'sp_loss_avg': '0.4969'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 152, 'aap_loss_avg': '85.6088', 'mip_loss_avg': '1.9454', 'map_loss_avg': '293.4700', 'sp_loss_avg': '0.4966'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 153, 'aap_loss_avg': '85.9070', 'mip_loss_avg': '1.9484', 'map_loss_avg': '292.8694', 'sp_loss_avg': '0.4950'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 154, 'aap_loss_avg': '85.0566', 'mip_loss_avg': '1.9640', 'map_loss_avg': '295.0617', 'sp_loss_avg': '0.4978'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 155, 'aap_loss_avg': '84.9722', 'mip_loss_avg': '1.9540', 'map_loss_avg': '294.2421', 'sp_loss_avg': '0.5000'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 156, 'aap_loss_avg': '84.9233', 'mip_loss_avg': '1.9545', 'map_loss_avg': '294.4572', 'sp_loss_avg': '0.4965'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 157, 'aap_loss_avg': '84.6993', 'mip_loss_avg': '1.9410', 'map_loss_avg': '292.9122', 'sp_loss_avg': '0.4966'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 158, 'aap_loss_avg': '84.6958', 'mip_loss_avg': '1.9438', 'map_loss_avg': '294.0735', 'sp_loss_avg': '0.4983'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 159, 'aap_loss_avg': '84.3863', 'mip_loss_avg': '1.9499', 'map_loss_avg': '293.3233', 'sp_loss_avg': '0.4992'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 160, 'aap_loss_avg': '84.2827', 'mip_loss_avg': '1.9479', 'map_loss_avg': '293.6752', 'sp_loss_avg': '0.4944'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 161, 'aap_loss_avg': '84.1860', 'mip_loss_avg': '1.9462', 'map_loss_avg': '293.2636', 'sp_loss_avg': '0.4996'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 162, 'aap_loss_avg': '84.2447', 'mip_loss_avg': '1.9446', 'map_loss_avg': '292.5627', 'sp_loss_avg': '0.4981'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 163, 'aap_loss_avg': '84.0706', 'mip_loss_avg': '1.9449', 'map_loss_avg': '292.3646', 'sp_loss_avg': '0.4990'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 164, 'aap_loss_avg': '83.4779', 'mip_loss_avg': '1.9517', 'map_loss_avg': '293.7760', 'sp_loss_avg': '0.4972'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 165, 'aap_loss_avg': '83.4997', 'mip_loss_avg': '1.9404', 'map_loss_avg': '293.3654', 'sp_loss_avg': '0.4966'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 166, 'aap_loss_avg': '83.3743', 'mip_loss_avg': '1.9458', 'map_loss_avg': '294.3948', 'sp_loss_avg': '0.4979'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 167, 'aap_loss_avg': '83.3000', 'mip_loss_avg': '1.9488', 'map_loss_avg': '293.4522', 'sp_loss_avg': '0.4975'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 168, 'aap_loss_avg': '82.8218', 'mip_loss_avg': '1.9495', 'map_loss_avg': '293.3917', 'sp_loss_avg': '0.4979'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 169, 'aap_loss_avg': '82.8124', 'mip_loss_avg': '1.9430', 'map_loss_avg': '293.0971', 'sp_loss_avg': '0.4972'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 170, 'aap_loss_avg': '82.8794', 'mip_loss_avg': '1.9473', 'map_loss_avg': '293.3353', 'sp_loss_avg': '0.4975'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 171, 'aap_loss_avg': '82.4611', 'mip_loss_avg': '1.9411', 'map_loss_avg': '293.2202', 'sp_loss_avg': '0.4975'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 172, 'aap_loss_avg': '82.0436', 'mip_loss_avg': '1.9510', 'map_loss_avg': '294.1054', 'sp_loss_avg': '0.4996'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 173, 'aap_loss_avg': '82.0608', 'mip_loss_avg': '1.9455', 'map_loss_avg': '293.4439', 'sp_loss_avg': '0.4985'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 174, 'aap_loss_avg': '82.2337', 'mip_loss_avg': '1.9455', 'map_loss_avg': '293.9097', 'sp_loss_avg': '0.4968'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 175, 'aap_loss_avg': '81.9097', 'mip_loss_avg': '1.9563', 'map_loss_avg': '294.6667', 'sp_loss_avg': '0.4982'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 176, 'aap_loss_avg': '82.0782', 'mip_loss_avg': '1.9392', 'map_loss_avg': '292.2941', 'sp_loss_avg': '0.4992'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 177, 'aap_loss_avg': '81.7796', 'mip_loss_avg': '1.9408', 'map_loss_avg': '293.1977', 'sp_loss_avg': '0.4992'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 178, 'aap_loss_avg': '81.4712', 'mip_loss_avg': '1.9401', 'map_loss_avg': '293.6268', 'sp_loss_avg': '0.4983'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 179, 'aap_loss_avg': '81.4326', 'mip_loss_avg': '1.9400', 'map_loss_avg': '292.4259', 'sp_loss_avg': '0.4993'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 180, 'aap_loss_avg': '81.0190', 'mip_loss_avg': '1.9473', 'map_loss_avg': '293.8488', 'sp_loss_avg': '0.4980'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 181, 'aap_loss_avg': '81.0692', 'mip_loss_avg': '1.9470', 'map_loss_avg': '294.7744', 'sp_loss_avg': '0.4939'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 182, 'aap_loss_avg': '80.9273', 'mip_loss_avg': '1.9488', 'map_loss_avg': '294.1214', 'sp_loss_avg': '0.4971'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 183, 'aap_loss_avg': '80.7404', 'mip_loss_avg': '1.9413', 'map_loss_avg': '292.7192', 'sp_loss_avg': '0.4942'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 184, 'aap_loss_avg': '80.7793', 'mip_loss_avg': '1.9377', 'map_loss_avg': '292.6942', 'sp_loss_avg': '0.4948'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 185, 'aap_loss_avg': '80.7805', 'mip_loss_avg': '1.9349', 'map_loss_avg': '292.0607', 'sp_loss_avg': '0.4999'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 186, 'aap_loss_avg': '80.5784', 'mip_loss_avg': '1.9386', 'map_loss_avg': '293.4094', 'sp_loss_avg': '0.4972'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 187, 'aap_loss_avg': '80.4361', 'mip_loss_avg': '1.9411', 'map_loss_avg': '292.3759', 'sp_loss_avg': '0.4997'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 188, 'aap_loss_avg': '80.3177', 'mip_loss_avg': '1.9506', 'map_loss_avg': '294.3045', 'sp_loss_avg': '0.4961'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 189, 'aap_loss_avg': '80.1899', 'mip_loss_avg': '1.9396', 'map_loss_avg': '292.6456', 'sp_loss_avg': '0.4950'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 190, 'aap_loss_avg': '80.1533', 'mip_loss_avg': '1.9375', 'map_loss_avg': '292.8256', 'sp_loss_avg': '0.4956'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 0, 'aap_loss_avg': '1316.0499', 'mip_loss_avg': '2.9494', 'map_loss_avg': '423.9517', 'sp_loss_avg': '0.6913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 1, 'aap_loss_avg': '935.5694', 'mip_loss_avg': '2.6960', 'map_loss_avg': '332.7890', 'sp_loss_avg': '0.6801'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 2, 'aap_loss_avg': '882.3241', 'mip_loss_avg': '2.5924', 'map_loss_avg': '327.8817', 'sp_loss_avg': '0.6690'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 3, 'aap_loss_avg': '829.0619', 'mip_loss_avg': '2.5467', 'map_loss_avg': '322.3176', 'sp_loss_avg': '0.6637'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 4, 'aap_loss_avg': '777.4638', 'mip_loss_avg': '2.4905', 'map_loss_avg': '319.6624', 'sp_loss_avg': '0.6593'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 5, 'aap_loss_avg': '682.7054', 'mip_loss_avg': '2.4376', 'map_loss_avg': '314.7828', 'sp_loss_avg': '0.6567'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 6, 'aap_loss_avg': '615.4153', 'mip_loss_avg': '2.3330', 'map_loss_avg': '310.3228', 'sp_loss_avg': '0.6386'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 7, 'aap_loss_avg': '570.8459', 'mip_loss_avg': '2.2478', 'map_loss_avg': '306.1188', 'sp_loss_avg': '0.5907'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 8, 'aap_loss_avg': '529.7311', 'mip_loss_avg': '2.2084', 'map_loss_avg': '305.8588', 'sp_loss_avg': '0.5684'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 9, 'aap_loss_avg': '491.7480', 'mip_loss_avg': '2.1786', 'map_loss_avg': '304.6663', 'sp_loss_avg': '0.5611'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 10, 'aap_loss_avg': '457.9722', 'mip_loss_avg': '2.1584', 'map_loss_avg': '302.2002', 'sp_loss_avg': '0.5591'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 11, 'aap_loss_avg': '427.0757', 'mip_loss_avg': '2.1515', 'map_loss_avg': '303.3473', 'sp_loss_avg': '0.5541'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 12, 'aap_loss_avg': '399.5307', 'mip_loss_avg': '2.1338', 'map_loss_avg': '302.7852', 'sp_loss_avg': '0.5491'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 13, 'aap_loss_avg': '374.3664', 'mip_loss_avg': '2.1229', 'map_loss_avg': '300.9838', 'sp_loss_avg': '0.5495'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 14, 'aap_loss_avg': '350.8113', 'mip_loss_avg': '2.1059', 'map_loss_avg': '300.6595', 'sp_loss_avg': '0.5479'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 15, 'aap_loss_avg': '330.0869', 'mip_loss_avg': '2.1140', 'map_loss_avg': '302.5091', 'sp_loss_avg': '0.5454'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 16, 'aap_loss_avg': '311.3843', 'mip_loss_avg': '2.1013', 'map_loss_avg': '301.9191', 'sp_loss_avg': '0.5462'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 17, 'aap_loss_avg': '294.8884', 'mip_loss_avg': '2.0834', 'map_loss_avg': '299.0994', 'sp_loss_avg': '0.5432'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 18, 'aap_loss_avg': '278.4371', 'mip_loss_avg': '2.0883', 'map_loss_avg': '301.1579', 'sp_loss_avg': '0.5442'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 19, 'aap_loss_avg': '263.5272', 'mip_loss_avg': '2.0796', 'map_loss_avg': '300.3942', 'sp_loss_avg': '0.5444'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 20, 'aap_loss_avg': '250.7137', 'mip_loss_avg': '2.0802', 'map_loss_avg': '300.5203', 'sp_loss_avg': '0.5431'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 21, 'aap_loss_avg': '238.4927', 'mip_loss_avg': '2.0667', 'map_loss_avg': '299.6187', 'sp_loss_avg': '0.5419'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 22, 'aap_loss_avg': '227.6299', 'mip_loss_avg': '2.0655', 'map_loss_avg': '299.7891', 'sp_loss_avg': '0.5404'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 23, 'aap_loss_avg': '218.5257', 'mip_loss_avg': '2.0558', 'map_loss_avg': '298.5621', 'sp_loss_avg': '0.5347'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 24, 'aap_loss_avg': '209.2531', 'mip_loss_avg': '2.0602', 'map_loss_avg': '299.4243', 'sp_loss_avg': '0.5384'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 25, 'aap_loss_avg': '200.6406', 'mip_loss_avg': '2.0543', 'map_loss_avg': '299.0617', 'sp_loss_avg': '0.5353'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 26, 'aap_loss_avg': '193.2325', 'mip_loss_avg': '2.0513', 'map_loss_avg': '297.8270', 'sp_loss_avg': '0.5366'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 27, 'aap_loss_avg': '186.0400', 'mip_loss_avg': '2.0528', 'map_loss_avg': '299.9125', 'sp_loss_avg': '0.5353'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 28, 'aap_loss_avg': '179.7270', 'mip_loss_avg': '2.0513', 'map_loss_avg': '299.1563', 'sp_loss_avg': '0.5365'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 29, 'aap_loss_avg': '173.6613', 'mip_loss_avg': '2.0434', 'map_loss_avg': '298.3875', 'sp_loss_avg': '0.5345'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 30, 'aap_loss_avg': '168.6709', 'mip_loss_avg': '2.0393', 'map_loss_avg': '298.1507', 'sp_loss_avg': '0.5307'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 31, 'aap_loss_avg': '163.8808', 'mip_loss_avg': '2.0357', 'map_loss_avg': '298.1895', 'sp_loss_avg': '0.5343'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 32, 'aap_loss_avg': '158.8413', 'mip_loss_avg': '2.0350', 'map_loss_avg': '298.3364', 'sp_loss_avg': '0.5329'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 33, 'aap_loss_avg': '154.5409', 'mip_loss_avg': '2.0343', 'map_loss_avg': '298.2915', 'sp_loss_avg': '0.5331'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 34, 'aap_loss_avg': '150.8161', 'mip_loss_avg': '2.0321', 'map_loss_avg': '297.4577', 'sp_loss_avg': '0.5331'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 35, 'aap_loss_avg': '146.8656', 'mip_loss_avg': '2.0367', 'map_loss_avg': '298.1039', 'sp_loss_avg': '0.5295'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 36, 'aap_loss_avg': '143.7734', 'mip_loss_avg': '2.0257', 'map_loss_avg': '296.7898', 'sp_loss_avg': '0.5254'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 37, 'aap_loss_avg': '140.7949', 'mip_loss_avg': '2.0232', 'map_loss_avg': '297.9764', 'sp_loss_avg': '0.5319'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 38, 'aap_loss_avg': '137.8688', 'mip_loss_avg': '2.0263', 'map_loss_avg': '297.6329', 'sp_loss_avg': '0.5286'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 39, 'aap_loss_avg': '134.6324', 'mip_loss_avg': '2.0212', 'map_loss_avg': '297.9700', 'sp_loss_avg': '0.5299'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 40, 'aap_loss_avg': '132.4564', 'mip_loss_avg': '2.0210', 'map_loss_avg': '297.5304', 'sp_loss_avg': '0.5237'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 41, 'aap_loss_avg': '130.0668', 'mip_loss_avg': '2.0161', 'map_loss_avg': '297.6664', 'sp_loss_avg': '0.5247'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 42, 'aap_loss_avg': '128.1214', 'mip_loss_avg': '2.0145', 'map_loss_avg': '297.6717', 'sp_loss_avg': '0.5280'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 43, 'aap_loss_avg': '125.9775', 'mip_loss_avg': '2.0146', 'map_loss_avg': '297.1421', 'sp_loss_avg': '0.5222'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 44, 'aap_loss_avg': '123.6994', 'mip_loss_avg': '2.0130', 'map_loss_avg': '297.7103', 'sp_loss_avg': '0.5255'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 45, 'aap_loss_avg': '121.6754', 'mip_loss_avg': '2.0170', 'map_loss_avg': '298.2657', 'sp_loss_avg': '0.5232'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 46, 'aap_loss_avg': '120.2921', 'mip_loss_avg': '2.0074', 'map_loss_avg': '296.7900', 'sp_loss_avg': '0.5211'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 47, 'aap_loss_avg': '118.3746', 'mip_loss_avg': '2.0058', 'map_loss_avg': '297.2149', 'sp_loss_avg': '0.5202'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 48, 'aap_loss_avg': '117.1365', 'mip_loss_avg': '2.0109', 'map_loss_avg': '298.5836', 'sp_loss_avg': '0.5220'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 49, 'aap_loss_avg': '115.2905', 'mip_loss_avg': '2.0082', 'map_loss_avg': '297.6826', 'sp_loss_avg': '0.5215'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 50, 'aap_loss_avg': '113.8442', 'mip_loss_avg': '1.9917', 'map_loss_avg': '295.8916', 'sp_loss_avg': '0.5204'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 51, 'aap_loss_avg': '112.7179', 'mip_loss_avg': '2.0030', 'map_loss_avg': '296.7877', 'sp_loss_avg': '0.5214'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 52, 'aap_loss_avg': '111.2398', 'mip_loss_avg': '1.9975', 'map_loss_avg': '296.3481', 'sp_loss_avg': '0.5177'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 53, 'aap_loss_avg': '110.3480', 'mip_loss_avg': '1.9969', 'map_loss_avg': '296.3909', 'sp_loss_avg': '0.5189'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 54, 'aap_loss_avg': '108.5236', 'mip_loss_avg': '1.9912', 'map_loss_avg': '295.9086', 'sp_loss_avg': '0.5155'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 55, 'aap_loss_avg': '107.5893', 'mip_loss_avg': '1.9995', 'map_loss_avg': '297.0680', 'sp_loss_avg': '0.5181'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 56, 'aap_loss_avg': '106.3940', 'mip_loss_avg': '1.9975', 'map_loss_avg': '297.3116', 'sp_loss_avg': '0.5194'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 57, 'aap_loss_avg': '105.4251', 'mip_loss_avg': '2.0002', 'map_loss_avg': '298.0786', 'sp_loss_avg': '0.5167'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 58, 'aap_loss_avg': '104.5722', 'mip_loss_avg': '1.9901', 'map_loss_avg': '297.1635', 'sp_loss_avg': '0.5157'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 59, 'aap_loss_avg': '103.7024', 'mip_loss_avg': '1.9765', 'map_loss_avg': '294.8134', 'sp_loss_avg': '0.5144'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 60, 'aap_loss_avg': '102.8995', 'mip_loss_avg': '1.9724', 'map_loss_avg': '295.1193', 'sp_loss_avg': '0.5164'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 61, 'aap_loss_avg': '101.8950', 'mip_loss_avg': '1.9853', 'map_loss_avg': '296.2219', 'sp_loss_avg': '0.5128'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 62, 'aap_loss_avg': '100.8596', 'mip_loss_avg': '1.9841', 'map_loss_avg': '296.2612', 'sp_loss_avg': '0.5141'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 63, 'aap_loss_avg': '100.4936', 'mip_loss_avg': '1.9785', 'map_loss_avg': '295.4142', 'sp_loss_avg': '0.5107'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 64, 'aap_loss_avg': '99.6192', 'mip_loss_avg': '1.9777', 'map_loss_avg': '294.3428', 'sp_loss_avg': '0.5104'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 65, 'aap_loss_avg': '98.2700', 'mip_loss_avg': '1.9837', 'map_loss_avg': '297.2170', 'sp_loss_avg': '0.5095'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 66, 'aap_loss_avg': '98.3044', 'mip_loss_avg': '1.9700', 'map_loss_avg': '295.1555', 'sp_loss_avg': '0.5123'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 67, 'aap_loss_avg': '97.5652', 'mip_loss_avg': '1.9763', 'map_loss_avg': '297.0327', 'sp_loss_avg': '0.5087'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 68, 'aap_loss_avg': '96.6120', 'mip_loss_avg': '1.9787', 'map_loss_avg': '296.0924', 'sp_loss_avg': '0.5101'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 69, 'aap_loss_avg': '96.1389', 'mip_loss_avg': '1.9721', 'map_loss_avg': '295.1189', 'sp_loss_avg': '0.5078'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 70, 'aap_loss_avg': '95.5175', 'mip_loss_avg': '1.9822', 'map_loss_avg': '295.7982', 'sp_loss_avg': '0.5065'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 71, 'aap_loss_avg': '95.0128', 'mip_loss_avg': '1.9768', 'map_loss_avg': '295.9514', 'sp_loss_avg': '0.5103'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 72, 'aap_loss_avg': '94.5872', 'mip_loss_avg': '1.9747', 'map_loss_avg': '296.1652', 'sp_loss_avg': '0.5048'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 73, 'aap_loss_avg': '93.5634', 'mip_loss_avg': '1.9785', 'map_loss_avg': '295.9345', 'sp_loss_avg': '0.5110'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 74, 'aap_loss_avg': '93.3257', 'mip_loss_avg': '1.9635', 'map_loss_avg': '295.3801', 'sp_loss_avg': '0.5053'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 75, 'aap_loss_avg': '92.6727', 'mip_loss_avg': '1.9665', 'map_loss_avg': '294.1160', 'sp_loss_avg': '0.5100'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 76, 'aap_loss_avg': '91.9778', 'mip_loss_avg': '1.9649', 'map_loss_avg': '294.8242', 'sp_loss_avg': '0.5070'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 77, 'aap_loss_avg': '91.4250', 'mip_loss_avg': '1.9660', 'map_loss_avg': '294.9891', 'sp_loss_avg': '0.5101'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 78, 'aap_loss_avg': '91.0899', 'mip_loss_avg': '1.9635', 'map_loss_avg': '294.3415', 'sp_loss_avg': '0.5051'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 79, 'aap_loss_avg': '90.4994', 'mip_loss_avg': '1.9614', 'map_loss_avg': '294.5288', 'sp_loss_avg': '0.5063'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 80, 'aap_loss_avg': '90.2011', 'mip_loss_avg': '1.9642', 'map_loss_avg': '294.3677', 'sp_loss_avg': '0.5040'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 81, 'aap_loss_avg': '90.0523', 'mip_loss_avg': '1.9576', 'map_loss_avg': '295.4736', 'sp_loss_avg': '0.5036'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 82, 'aap_loss_avg': '89.3340', 'mip_loss_avg': '1.9637', 'map_loss_avg': '295.4457', 'sp_loss_avg': '0.5067'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 83, 'aap_loss_avg': '88.7321', 'mip_loss_avg': '1.9639', 'map_loss_avg': '294.4714', 'sp_loss_avg': '0.5080'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 84, 'aap_loss_avg': '88.5680', 'mip_loss_avg': '1.9559', 'map_loss_avg': '294.0499', 'sp_loss_avg': '0.5072'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 85, 'aap_loss_avg': '88.0264', 'mip_loss_avg': '1.9604', 'map_loss_avg': '294.9420', 'sp_loss_avg': '0.5046'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 86, 'aap_loss_avg': '87.6088', 'mip_loss_avg': '1.9592', 'map_loss_avg': '294.1131', 'sp_loss_avg': '0.5048'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 87, 'aap_loss_avg': '87.5199', 'mip_loss_avg': '1.9491', 'map_loss_avg': '293.7196', 'sp_loss_avg': '0.5047'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 88, 'aap_loss_avg': '86.9712', 'mip_loss_avg': '1.9582', 'map_loss_avg': '294.8164', 'sp_loss_avg': '0.5047'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 89, 'aap_loss_avg': '86.8959', 'mip_loss_avg': '1.9531', 'map_loss_avg': '293.7846', 'sp_loss_avg': '0.5064'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 90, 'aap_loss_avg': '86.4057', 'mip_loss_avg': '1.9555', 'map_loss_avg': '294.6379', 'sp_loss_avg': '0.5063'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 91, 'aap_loss_avg': '86.0493', 'mip_loss_avg': '1.9600', 'map_loss_avg': '295.5267', 'sp_loss_avg': '0.5023'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 92, 'aap_loss_avg': '85.3315', 'mip_loss_avg': '1.9547', 'map_loss_avg': '295.1337', 'sp_loss_avg': '0.5035'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 93, 'aap_loss_avg': '85.2769', 'mip_loss_avg': '1.9518', 'map_loss_avg': '293.6074', 'sp_loss_avg': '0.5052'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 94, 'aap_loss_avg': '84.6433', 'mip_loss_avg': '1.9517', 'map_loss_avg': '293.7416', 'sp_loss_avg': '0.5027'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 95, 'aap_loss_avg': '84.5636', 'mip_loss_avg': '1.9574', 'map_loss_avg': '295.4487', 'sp_loss_avg': '0.5005'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 96, 'aap_loss_avg': '84.5607', 'mip_loss_avg': '1.9619', 'map_loss_avg': '295.2661', 'sp_loss_avg': '0.5017'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 97, 'aap_loss_avg': '84.0750', 'mip_loss_avg': '1.9524', 'map_loss_avg': '294.3055', 'sp_loss_avg': '0.5020'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 98, 'aap_loss_avg': '84.1952', 'mip_loss_avg': '1.9416', 'map_loss_avg': '293.3754', 'sp_loss_avg': '0.5025'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 99, 'aap_loss_avg': '83.5372', 'mip_loss_avg': '1.9493', 'map_loss_avg': '295.6719', 'sp_loss_avg': '0.5006'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 100, 'aap_loss_avg': '83.3948', 'mip_loss_avg': '1.9577', 'map_loss_avg': '294.8565', 'sp_loss_avg': '0.5010'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 101, 'aap_loss_avg': '83.1060', 'mip_loss_avg': '1.9498', 'map_loss_avg': '294.4336', 'sp_loss_avg': '0.5031'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 102, 'aap_loss_avg': '82.8802', 'mip_loss_avg': '1.9483', 'map_loss_avg': '294.4943', 'sp_loss_avg': '0.5013'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 103, 'aap_loss_avg': '82.8234', 'mip_loss_avg': '1.9460', 'map_loss_avg': '295.0295', 'sp_loss_avg': '0.5017'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 104, 'aap_loss_avg': '82.5087', 'mip_loss_avg': '1.9458', 'map_loss_avg': '294.7668', 'sp_loss_avg': '0.4995'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 105, 'aap_loss_avg': '81.9983', 'mip_loss_avg': '1.9536', 'map_loss_avg': '295.3429', 'sp_loss_avg': '0.4993'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 106, 'aap_loss_avg': '82.1745', 'mip_loss_avg': '1.9397', 'map_loss_avg': '294.0273', 'sp_loss_avg': '0.5002'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 107, 'aap_loss_avg': '81.6732', 'mip_loss_avg': '1.9401', 'map_loss_avg': '292.7729', 'sp_loss_avg': '0.4986'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 108, 'aap_loss_avg': '81.3761', 'mip_loss_avg': '1.9382', 'map_loss_avg': '293.9534', 'sp_loss_avg': '0.5018'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 109, 'aap_loss_avg': '81.1159', 'mip_loss_avg': '1.9406', 'map_loss_avg': '294.1629', 'sp_loss_avg': '0.4990'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 110, 'aap_loss_avg': '81.0787', 'mip_loss_avg': '1.9483', 'map_loss_avg': '294.5625', 'sp_loss_avg': '0.5001'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 111, 'aap_loss_avg': '80.5187', 'mip_loss_avg': '1.9411', 'map_loss_avg': '294.5056', 'sp_loss_avg': '0.5007'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 112, 'aap_loss_avg': '80.6204', 'mip_loss_avg': '1.9441', 'map_loss_avg': '294.4807', 'sp_loss_avg': '0.4967'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 113, 'aap_loss_avg': '80.3904', 'mip_loss_avg': '1.9446', 'map_loss_avg': '294.4666', 'sp_loss_avg': '0.5001'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 114, 'aap_loss_avg': '79.8764', 'mip_loss_avg': '1.9431', 'map_loss_avg': '294.8132', 'sp_loss_avg': '0.4993'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 115, 'aap_loss_avg': '80.0633', 'mip_loss_avg': '1.9372', 'map_loss_avg': '293.0446', 'sp_loss_avg': '0.4988'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 116, 'aap_loss_avg': '79.6843', 'mip_loss_avg': '1.9380', 'map_loss_avg': '294.3580', 'sp_loss_avg': '0.4982'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 117, 'aap_loss_avg': '79.5893', 'mip_loss_avg': '1.9393', 'map_loss_avg': '293.3612', 'sp_loss_avg': '0.4998'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 118, 'aap_loss_avg': '79.4412', 'mip_loss_avg': '1.9367', 'map_loss_avg': '294.1266', 'sp_loss_avg': '0.5020'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 119, 'aap_loss_avg': '79.1827', 'mip_loss_avg': '1.9377', 'map_loss_avg': '294.2436', 'sp_loss_avg': '0.4978'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 120, 'aap_loss_avg': '78.9678', 'mip_loss_avg': '1.9347', 'map_loss_avg': '293.9997', 'sp_loss_avg': '0.4966'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 121, 'aap_loss_avg': '79.0678', 'mip_loss_avg': '1.9256', 'map_loss_avg': '292.9676', 'sp_loss_avg': '0.4966'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 122, 'aap_loss_avg': '79.0777', 'mip_loss_avg': '1.9331', 'map_loss_avg': '293.0180', 'sp_loss_avg': '0.4992'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 123, 'aap_loss_avg': '78.7126', 'mip_loss_avg': '1.9346', 'map_loss_avg': '294.2901', 'sp_loss_avg': '0.5002'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 124, 'aap_loss_avg': '78.3743', 'mip_loss_avg': '1.9311', 'map_loss_avg': '293.8616', 'sp_loss_avg': '0.4948'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 125, 'aap_loss_avg': '78.4670', 'mip_loss_avg': '1.9344', 'map_loss_avg': '293.5750', 'sp_loss_avg': '0.4981'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 126, 'aap_loss_avg': '78.1775', 'mip_loss_avg': '1.9382', 'map_loss_avg': '294.0992', 'sp_loss_avg': '0.4981'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 127, 'aap_loss_avg': '78.2893', 'mip_loss_avg': '1.9326', 'map_loss_avg': '294.3576', 'sp_loss_avg': '0.4963'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 128, 'aap_loss_avg': '77.8495', 'mip_loss_avg': '1.9299', 'map_loss_avg': '292.3757', 'sp_loss_avg': '0.5015'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 129, 'aap_loss_avg': '77.6403', 'mip_loss_avg': '1.9307', 'map_loss_avg': '292.9652', 'sp_loss_avg': '0.4981'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 130, 'aap_loss_avg': '77.5007', 'mip_loss_avg': '1.9325', 'map_loss_avg': '292.9912', 'sp_loss_avg': '0.4978'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 131, 'aap_loss_avg': '77.2684', 'mip_loss_avg': '1.9354', 'map_loss_avg': '294.1972', 'sp_loss_avg': '0.4970'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 132, 'aap_loss_avg': '77.2096', 'mip_loss_avg': '1.9265', 'map_loss_avg': '292.5313', 'sp_loss_avg': '0.4953'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 133, 'aap_loss_avg': '77.2792', 'mip_loss_avg': '1.9212', 'map_loss_avg': '293.1088', 'sp_loss_avg': '0.4981'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 134, 'aap_loss_avg': '76.9816', 'mip_loss_avg': '1.9235', 'map_loss_avg': '292.7539', 'sp_loss_avg': '0.5002'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 135, 'aap_loss_avg': '76.5258', 'mip_loss_avg': '1.9350', 'map_loss_avg': '294.4382', 'sp_loss_avg': '0.4960'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 136, 'aap_loss_avg': '76.5925', 'mip_loss_avg': '1.9305', 'map_loss_avg': '293.3222', 'sp_loss_avg': '0.4964'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 137, 'aap_loss_avg': '76.4161', 'mip_loss_avg': '1.9340', 'map_loss_avg': '293.3320', 'sp_loss_avg': '0.4949'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 138, 'aap_loss_avg': '76.4468', 'mip_loss_avg': '1.9347', 'map_loss_avg': '293.7547', 'sp_loss_avg': '0.4966'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 139, 'aap_loss_avg': '76.5003', 'mip_loss_avg': '1.9325', 'map_loss_avg': '294.2651', 'sp_loss_avg': '0.4934'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 140, 'aap_loss_avg': '76.4052', 'mip_loss_avg': '1.9301', 'map_loss_avg': '293.3273', 'sp_loss_avg': '0.4938'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 141, 'aap_loss_avg': '75.9310', 'mip_loss_avg': '1.9304', 'map_loss_avg': '292.9568', 'sp_loss_avg': '0.4976'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 142, 'aap_loss_avg': '76.1033', 'mip_loss_avg': '1.9215', 'map_loss_avg': '293.2473', 'sp_loss_avg': '0.5005'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 143, 'aap_loss_avg': '75.9510', 'mip_loss_avg': '1.9238', 'map_loss_avg': '293.3862', 'sp_loss_avg': '0.4960'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 144, 'aap_loss_avg': '75.6872', 'mip_loss_avg': '1.9286', 'map_loss_avg': '292.4831', 'sp_loss_avg': '0.4988'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 145, 'aap_loss_avg': '75.6778', 'mip_loss_avg': '1.9238', 'map_loss_avg': '292.8098', 'sp_loss_avg': '0.4991'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 146, 'aap_loss_avg': '75.4835', 'mip_loss_avg': '1.9376', 'map_loss_avg': '294.0538', 'sp_loss_avg': '0.4990'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 147, 'aap_loss_avg': '75.6959', 'mip_loss_avg': '1.9157', 'map_loss_avg': '292.6050', 'sp_loss_avg': '0.4955'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 148, 'aap_loss_avg': '75.5976', 'mip_loss_avg': '1.9171', 'map_loss_avg': '290.4765', 'sp_loss_avg': '0.4942'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 149, 'aap_loss_avg': '75.2982', 'mip_loss_avg': '1.9152', 'map_loss_avg': '291.4541', 'sp_loss_avg': '0.4951'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 150, 'aap_loss_avg': '75.2020', 'mip_loss_avg': '1.9131', 'map_loss_avg': '291.7978', 'sp_loss_avg': '0.4941'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 151, 'aap_loss_avg': '75.4557', 'mip_loss_avg': '1.9196', 'map_loss_avg': '292.5723', 'sp_loss_avg': '0.4958'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 152, 'aap_loss_avg': '75.0550', 'mip_loss_avg': '1.9166', 'map_loss_avg': '292.2948', 'sp_loss_avg': '0.4946'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 153, 'aap_loss_avg': '75.4121', 'mip_loss_avg': '1.9182', 'map_loss_avg': '291.6916', 'sp_loss_avg': '0.4929'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 154, 'aap_loss_avg': '74.7190', 'mip_loss_avg': '1.9362', 'map_loss_avg': '294.0430', 'sp_loss_avg': '0.4968'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 155, 'aap_loss_avg': '74.7878', 'mip_loss_avg': '1.9247', 'map_loss_avg': '293.1305', 'sp_loss_avg': '0.4937'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 156, 'aap_loss_avg': '74.5890', 'mip_loss_avg': '1.9280', 'map_loss_avg': '293.6018', 'sp_loss_avg': '0.4960'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 157, 'aap_loss_avg': '74.7518', 'mip_loss_avg': '1.9175', 'map_loss_avg': '291.8519', 'sp_loss_avg': '0.4942'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 158, 'aap_loss_avg': '74.7556', 'mip_loss_avg': '1.9137', 'map_loss_avg': '292.9587', 'sp_loss_avg': '0.4973'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 159, 'aap_loss_avg': '74.5046', 'mip_loss_avg': '1.9221', 'map_loss_avg': '292.2510', 'sp_loss_avg': '0.4935'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 160, 'aap_loss_avg': '74.5734', 'mip_loss_avg': '1.9179', 'map_loss_avg': '292.7620', 'sp_loss_avg': '0.4935'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 161, 'aap_loss_avg': '74.4812', 'mip_loss_avg': '1.9181', 'map_loss_avg': '291.9804', 'sp_loss_avg': '0.4948'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 162, 'aap_loss_avg': '74.5367', 'mip_loss_avg': '1.9174', 'map_loss_avg': '291.3996', 'sp_loss_avg': '0.4970'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 163, 'aap_loss_avg': '74.4900', 'mip_loss_avg': '1.9191', 'map_loss_avg': '291.4635', 'sp_loss_avg': '0.4957'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 164, 'aap_loss_avg': '74.0710', 'mip_loss_avg': '1.9216', 'map_loss_avg': '292.5715', 'sp_loss_avg': '0.4941'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 165, 'aap_loss_avg': '74.5459', 'mip_loss_avg': '1.9169', 'map_loss_avg': '292.2202', 'sp_loss_avg': '0.4964'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 166, 'aap_loss_avg': '73.9614', 'mip_loss_avg': '1.9202', 'map_loss_avg': '293.3170', 'sp_loss_avg': '0.4938'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 167, 'aap_loss_avg': '74.0348', 'mip_loss_avg': '1.9212', 'map_loss_avg': '292.2169', 'sp_loss_avg': '0.4934'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 168, 'aap_loss_avg': '73.6625', 'mip_loss_avg': '1.9245', 'map_loss_avg': '292.2103', 'sp_loss_avg': '0.4952'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 169, 'aap_loss_avg': '74.0144', 'mip_loss_avg': '1.9177', 'map_loss_avg': '291.9273', 'sp_loss_avg': '0.4974'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 170, 'aap_loss_avg': '73.6934', 'mip_loss_avg': '1.9159', 'map_loss_avg': '292.0200', 'sp_loss_avg': '0.4953'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 171, 'aap_loss_avg': '73.6324', 'mip_loss_avg': '1.9159', 'map_loss_avg': '291.8037', 'sp_loss_avg': '0.4932'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 172, 'aap_loss_avg': '73.5066', 'mip_loss_avg': '1.9231', 'map_loss_avg': '292.9356', 'sp_loss_avg': '0.4911'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 173, 'aap_loss_avg': '73.6723', 'mip_loss_avg': '1.9212', 'map_loss_avg': '292.3281', 'sp_loss_avg': '0.4946'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 174, 'aap_loss_avg': '73.4158', 'mip_loss_avg': '1.9199', 'map_loss_avg': '292.6618', 'sp_loss_avg': '0.4956'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 175, 'aap_loss_avg': '73.6820', 'mip_loss_avg': '1.9317', 'map_loss_avg': '293.3964', 'sp_loss_avg': '0.4917'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 176, 'aap_loss_avg': '73.5016', 'mip_loss_avg': '1.9142', 'map_loss_avg': '291.0993', 'sp_loss_avg': '0.4939'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 177, 'aap_loss_avg': '73.3349', 'mip_loss_avg': '1.9173', 'map_loss_avg': '291.8834', 'sp_loss_avg': '0.4950'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 178, 'aap_loss_avg': '73.3161', 'mip_loss_avg': '1.9165', 'map_loss_avg': '292.3072', 'sp_loss_avg': '0.4944'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 179, 'aap_loss_avg': '73.4135', 'mip_loss_avg': '1.9132', 'map_loss_avg': '291.1968', 'sp_loss_avg': '0.4936'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 180, 'aap_loss_avg': '73.1042', 'mip_loss_avg': '1.9192', 'map_loss_avg': '292.5835', 'sp_loss_avg': '0.4982'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 181, 'aap_loss_avg': '73.1771', 'mip_loss_avg': '1.9233', 'map_loss_avg': '293.5145', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 182, 'aap_loss_avg': '72.9356', 'mip_loss_avg': '1.9218', 'map_loss_avg': '292.8761', 'sp_loss_avg': '0.4942'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 183, 'aap_loss_avg': '72.8757', 'mip_loss_avg': '1.9140', 'map_loss_avg': '291.5218', 'sp_loss_avg': '0.4952'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 184, 'aap_loss_avg': '73.1033', 'mip_loss_avg': '1.9073', 'map_loss_avg': '291.5263', 'sp_loss_avg': '0.4939'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 185, 'aap_loss_avg': '73.1397', 'mip_loss_avg': '1.9113', 'map_loss_avg': '290.8161', 'sp_loss_avg': '0.4964'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 186, 'aap_loss_avg': '73.0148', 'mip_loss_avg': '1.9124', 'map_loss_avg': '292.0407', 'sp_loss_avg': '0.4960'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 187, 'aap_loss_avg': '73.0351', 'mip_loss_avg': '1.9168', 'map_loss_avg': '290.9005', 'sp_loss_avg': '0.4967'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 188, 'aap_loss_avg': '73.0373', 'mip_loss_avg': '1.9252', 'map_loss_avg': '293.0657', 'sp_loss_avg': '0.4938'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 189, 'aap_loss_avg': '72.6485', 'mip_loss_avg': '1.9149', 'map_loss_avg': '291.4068', 'sp_loss_avg': '0.4958'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 190, 'aap_loss_avg': '72.7945', 'mip_loss_avg': '1.9156', 'map_loss_avg': '291.5551', 'sp_loss_avg': '0.4921'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 191, 'aap_loss_avg': '72.8029', 'mip_loss_avg': '1.9162', 'map_loss_avg': '291.8724', 'sp_loss_avg': '0.4938'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 192, 'aap_loss_avg': '72.9051', 'mip_loss_avg': '1.9063', 'map_loss_avg': '290.6988', 'sp_loss_avg': '0.4924'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 193, 'aap_loss_avg': '72.5503', 'mip_loss_avg': '1.9123', 'map_loss_avg': '291.5335', 'sp_loss_avg': '0.4916'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 194, 'aap_loss_avg': '72.4768', 'mip_loss_avg': '1.9166', 'map_loss_avg': '291.5089', 'sp_loss_avg': '0.4944'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 195, 'aap_loss_avg': '72.5905', 'mip_loss_avg': '1.9162', 'map_loss_avg': '292.7344', 'sp_loss_avg': '0.4944'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 196, 'aap_loss_avg': '72.3450', 'mip_loss_avg': '1.9146', 'map_loss_avg': '291.4791', 'sp_loss_avg': '0.4960'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 197, 'aap_loss_avg': '72.3964', 'mip_loss_avg': '1.9076', 'map_loss_avg': '291.0377', 'sp_loss_avg': '0.4936'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 198, 'aap_loss_avg': '72.3867', 'mip_loss_avg': '1.9143', 'map_loss_avg': '291.9942', 'sp_loss_avg': '0.4950'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 199, 'aap_loss_avg': '72.5870', 'mip_loss_avg': '1.9097', 'map_loss_avg': '291.5008', 'sp_loss_avg': '0.4944'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 200, 'aap_loss_avg': '72.5495', 'mip_loss_avg': '1.9107', 'map_loss_avg': '291.4711', 'sp_loss_avg': '0.4891'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 201, 'aap_loss_avg': '72.3640', 'mip_loss_avg': '1.9084', 'map_loss_avg': '291.1210', 'sp_loss_avg': '0.4914'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 202, 'aap_loss_avg': '72.5221', 'mip_loss_avg': '1.9150', 'map_loss_avg': '290.9928', 'sp_loss_avg': '0.4963'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 203, 'aap_loss_avg': '72.2507', 'mip_loss_avg': '1.9037', 'map_loss_avg': '289.5152', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 204, 'aap_loss_avg': '72.1400', 'mip_loss_avg': '1.9112', 'map_loss_avg': '291.7723', 'sp_loss_avg': '0.4945'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 205, 'aap_loss_avg': '72.1885', 'mip_loss_avg': '1.9135', 'map_loss_avg': '291.5829', 'sp_loss_avg': '0.4910'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 206, 'aap_loss_avg': '72.2346', 'mip_loss_avg': '1.9093', 'map_loss_avg': '291.2645', 'sp_loss_avg': '0.4924'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 207, 'aap_loss_avg': '72.1218', 'mip_loss_avg': '1.9187', 'map_loss_avg': '293.2193', 'sp_loss_avg': '0.4972'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 208, 'aap_loss_avg': '72.0347', 'mip_loss_avg': '1.9139', 'map_loss_avg': '291.4033', 'sp_loss_avg': '0.4924'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 209, 'aap_loss_avg': '72.0183', 'mip_loss_avg': '1.9154', 'map_loss_avg': '292.0272', 'sp_loss_avg': '0.4914'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 210, 'aap_loss_avg': '72.0022', 'mip_loss_avg': '1.9131', 'map_loss_avg': '290.9164', 'sp_loss_avg': '0.4929'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 211, 'aap_loss_avg': '71.8988', 'mip_loss_avg': '1.9159', 'map_loss_avg': '292.1171', 'sp_loss_avg': '0.4932'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 212, 'aap_loss_avg': '71.8825', 'mip_loss_avg': '1.9006', 'map_loss_avg': '289.4013', 'sp_loss_avg': '0.4917'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 213, 'aap_loss_avg': '71.7063', 'mip_loss_avg': '1.9039', 'map_loss_avg': '290.4772', 'sp_loss_avg': '0.4916'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 214, 'aap_loss_avg': '71.9279', 'mip_loss_avg': '1.9028', 'map_loss_avg': '290.3037', 'sp_loss_avg': '0.4913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 215, 'aap_loss_avg': '71.9856', 'mip_loss_avg': '1.9106', 'map_loss_avg': '290.8621', 'sp_loss_avg': '0.4953'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 216, 'aap_loss_avg': '71.8268', 'mip_loss_avg': '1.9102', 'map_loss_avg': '290.8932', 'sp_loss_avg': '0.4922'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 217, 'aap_loss_avg': '71.8289', 'mip_loss_avg': '1.9116', 'map_loss_avg': '291.8270', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 218, 'aap_loss_avg': '72.0520', 'mip_loss_avg': '1.9030', 'map_loss_avg': '290.2608', 'sp_loss_avg': '0.4928'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 219, 'aap_loss_avg': '72.1250', 'mip_loss_avg': '1.9099', 'map_loss_avg': '290.5604', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 220, 'aap_loss_avg': '72.0020', 'mip_loss_avg': '1.9165', 'map_loss_avg': '291.4967', 'sp_loss_avg': '0.4934'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 221, 'aap_loss_avg': '71.8843', 'mip_loss_avg': '1.9052', 'map_loss_avg': '289.8272', 'sp_loss_avg': '0.4922'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 222, 'aap_loss_avg': '71.7877', 'mip_loss_avg': '1.9064', 'map_loss_avg': '290.0010', 'sp_loss_avg': '0.4893'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 223, 'aap_loss_avg': '71.7642', 'mip_loss_avg': '1.9099', 'map_loss_avg': '290.6869', 'sp_loss_avg': '0.4899'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 224, 'aap_loss_avg': '71.8223', 'mip_loss_avg': '1.9136', 'map_loss_avg': '291.2587', 'sp_loss_avg': '0.4930'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 225, 'aap_loss_avg': '71.7728', 'mip_loss_avg': '1.8991', 'map_loss_avg': '289.0315', 'sp_loss_avg': '0.4889'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 226, 'aap_loss_avg': '71.5247', 'mip_loss_avg': '1.9165', 'map_loss_avg': '290.9420', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 227, 'aap_loss_avg': '71.8707', 'mip_loss_avg': '1.9071', 'map_loss_avg': '289.6002', 'sp_loss_avg': '0.4937'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 228, 'aap_loss_avg': '71.4371', 'mip_loss_avg': '1.9054', 'map_loss_avg': '289.9886', 'sp_loss_avg': '0.4928'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 229, 'aap_loss_avg': '71.4632', 'mip_loss_avg': '1.9114', 'map_loss_avg': '290.2126', 'sp_loss_avg': '0.4973'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 230, 'aap_loss_avg': '71.3701', 'mip_loss_avg': '1.9166', 'map_loss_avg': '292.0218', 'sp_loss_avg': '0.4896'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 231, 'aap_loss_avg': '71.6557', 'mip_loss_avg': '1.9060', 'map_loss_avg': '290.6798', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 232, 'aap_loss_avg': '71.6551', 'mip_loss_avg': '1.9108', 'map_loss_avg': '290.2806', 'sp_loss_avg': '0.4922'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 233, 'aap_loss_avg': '71.5802', 'mip_loss_avg': '1.9050', 'map_loss_avg': '290.8615', 'sp_loss_avg': '0.4953'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 234, 'aap_loss_avg': '71.6646', 'mip_loss_avg': '1.9029', 'map_loss_avg': '289.8261', 'sp_loss_avg': '0.4923'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 235, 'aap_loss_avg': '71.6782', 'mip_loss_avg': '1.9042', 'map_loss_avg': '289.7617', 'sp_loss_avg': '0.4885'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 236, 'aap_loss_avg': '71.6533', 'mip_loss_avg': '1.9127', 'map_loss_avg': '291.2918', 'sp_loss_avg': '0.4936'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 237, 'aap_loss_avg': '71.6571', 'mip_loss_avg': '1.9033', 'map_loss_avg': '290.2449', 'sp_loss_avg': '0.4919'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 238, 'aap_loss_avg': '71.4548', 'mip_loss_avg': '1.9068', 'map_loss_avg': '291.1653', 'sp_loss_avg': '0.4913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 239, 'aap_loss_avg': '71.7587', 'mip_loss_avg': '1.9020', 'map_loss_avg': '288.6100', 'sp_loss_avg': '0.4944'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 240, 'aap_loss_avg': '71.6994', 'mip_loss_avg': '1.9160', 'map_loss_avg': '291.7533', 'sp_loss_avg': '0.4923'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 241, 'aap_loss_avg': '71.6342', 'mip_loss_avg': '1.9115', 'map_loss_avg': '291.3730', 'sp_loss_avg': '0.4892'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 242, 'aap_loss_avg': '71.6503', 'mip_loss_avg': '1.9080', 'map_loss_avg': '290.4531', 'sp_loss_avg': '0.4935'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 243, 'aap_loss_avg': '71.3775', 'mip_loss_avg': '1.9094', 'map_loss_avg': '290.4118', 'sp_loss_avg': '0.4904'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 244, 'aap_loss_avg': '71.6778', 'mip_loss_avg': '1.9113', 'map_loss_avg': '290.5880', 'sp_loss_avg': '0.4895'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 245, 'aap_loss_avg': '71.3390', 'mip_loss_avg': '1.9063', 'map_loss_avg': '289.6615', 'sp_loss_avg': '0.4915'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 246, 'aap_loss_avg': '71.6307', 'mip_loss_avg': '1.8972', 'map_loss_avg': '289.8569', 'sp_loss_avg': '0.4918'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 247, 'aap_loss_avg': '71.2215', 'mip_loss_avg': '1.9071', 'map_loss_avg': '291.0562', 'sp_loss_avg': '0.4917'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 248, 'aap_loss_avg': '71.3436', 'mip_loss_avg': '1.9058', 'map_loss_avg': '290.3768', 'sp_loss_avg': '0.4935'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 249, 'aap_loss_avg': '71.1017', 'mip_loss_avg': '1.9071', 'map_loss_avg': '290.4786', 'sp_loss_avg': '0.4931'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 250, 'aap_loss_avg': '71.0409', 'mip_loss_avg': '1.9102', 'map_loss_avg': '290.3225', 'sp_loss_avg': '0.4900'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 251, 'aap_loss_avg': '71.2971', 'mip_loss_avg': '1.9014', 'map_loss_avg': '289.3299', 'sp_loss_avg': '0.4918'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 252, 'aap_loss_avg': '71.1846', 'mip_loss_avg': '1.9122', 'map_loss_avg': '291.3942', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 253, 'aap_loss_avg': '71.2157', 'mip_loss_avg': '1.8953', 'map_loss_avg': '289.3230', 'sp_loss_avg': '0.4936'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 254, 'aap_loss_avg': '71.1206', 'mip_loss_avg': '1.9060', 'map_loss_avg': '289.9574', 'sp_loss_avg': '0.4904'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 255, 'aap_loss_avg': '70.9498', 'mip_loss_avg': '1.9005', 'map_loss_avg': '289.3493', 'sp_loss_avg': '0.4909'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 256, 'aap_loss_avg': '71.0066', 'mip_loss_avg': '1.9030', 'map_loss_avg': '289.1592', 'sp_loss_avg': '0.4913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 257, 'aap_loss_avg': '71.0867', 'mip_loss_avg': '1.9038', 'map_loss_avg': '289.1893', 'sp_loss_avg': '0.4932'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 258, 'aap_loss_avg': '71.0432', 'mip_loss_avg': '1.9039', 'map_loss_avg': '289.7949', 'sp_loss_avg': '0.4906'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 259, 'aap_loss_avg': '71.0331', 'mip_loss_avg': '1.9083', 'map_loss_avg': '290.3112', 'sp_loss_avg': '0.4924'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 260, 'aap_loss_avg': '71.1239', 'mip_loss_avg': '1.9010', 'map_loss_avg': '289.8950', 'sp_loss_avg': '0.4932'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 261, 'aap_loss_avg': '71.0959', 'mip_loss_avg': '1.8961', 'map_loss_avg': '288.5566', 'sp_loss_avg': '0.4935'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 262, 'aap_loss_avg': '71.0055', 'mip_loss_avg': '1.9020', 'map_loss_avg': '289.9712', 'sp_loss_avg': '0.4917'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 263, 'aap_loss_avg': '70.9313', 'mip_loss_avg': '1.8967', 'map_loss_avg': '288.8718', 'sp_loss_avg': '0.4914'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 264, 'aap_loss_avg': '70.7873', 'mip_loss_avg': '1.9037', 'map_loss_avg': '289.3112', 'sp_loss_avg': '0.4906'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 265, 'aap_loss_avg': '70.7137', 'mip_loss_avg': '1.9098', 'map_loss_avg': '290.5332', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 266, 'aap_loss_avg': '70.8356', 'mip_loss_avg': '1.9080', 'map_loss_avg': '290.4046', 'sp_loss_avg': '0.4904'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 267, 'aap_loss_avg': '71.0166', 'mip_loss_avg': '1.9029', 'map_loss_avg': '289.9374', 'sp_loss_avg': '0.4914'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 268, 'aap_loss_avg': '70.6950', 'mip_loss_avg': '1.9052', 'map_loss_avg': '290.7530', 'sp_loss_avg': '0.4910'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 269, 'aap_loss_avg': '70.9882', 'mip_loss_avg': '1.9003', 'map_loss_avg': '289.9804', 'sp_loss_avg': '0.4932'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 270, 'aap_loss_avg': '70.7712', 'mip_loss_avg': '1.9021', 'map_loss_avg': '289.2789', 'sp_loss_avg': '0.4913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 271, 'aap_loss_avg': '70.8010', 'mip_loss_avg': '1.9103', 'map_loss_avg': '290.4135', 'sp_loss_avg': '0.4902'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 272, 'aap_loss_avg': '71.0640', 'mip_loss_avg': '1.8948', 'map_loss_avg': '289.1297', 'sp_loss_avg': '0.4930'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 273, 'aap_loss_avg': '70.6073', 'mip_loss_avg': '1.9016', 'map_loss_avg': '289.1976', 'sp_loss_avg': '0.4927'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 274, 'aap_loss_avg': '70.7667', 'mip_loss_avg': '1.9001', 'map_loss_avg': '289.1474', 'sp_loss_avg': '0.4909'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 275, 'aap_loss_avg': '70.8416', 'mip_loss_avg': '1.9041', 'map_loss_avg': '289.6466', 'sp_loss_avg': '0.4924'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 276, 'aap_loss_avg': '70.6136', 'mip_loss_avg': '1.9012', 'map_loss_avg': '289.3481', 'sp_loss_avg': '0.4905'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 277, 'aap_loss_avg': '70.7269', 'mip_loss_avg': '1.9069', 'map_loss_avg': '289.6617', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 278, 'aap_loss_avg': '70.8271', 'mip_loss_avg': '1.9058', 'map_loss_avg': '289.6235', 'sp_loss_avg': '0.4928'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 279, 'aap_loss_avg': '70.6099', 'mip_loss_avg': '1.9030', 'map_loss_avg': '290.8529', 'sp_loss_avg': '0.4929'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 280, 'aap_loss_avg': '70.5019', 'mip_loss_avg': '1.9061', 'map_loss_avg': '289.8956', 'sp_loss_avg': '0.4880'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 281, 'aap_loss_avg': '70.4371', 'mip_loss_avg': '1.9148', 'map_loss_avg': '291.9677', 'sp_loss_avg': '0.4914'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 282, 'aap_loss_avg': '70.4866', 'mip_loss_avg': '1.9050', 'map_loss_avg': '289.6937', 'sp_loss_avg': '0.4915'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 283, 'aap_loss_avg': '70.5689', 'mip_loss_avg': '1.9010', 'map_loss_avg': '288.6845', 'sp_loss_avg': '0.4937'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 284, 'aap_loss_avg': '70.4387', 'mip_loss_avg': '1.9022', 'map_loss_avg': '289.4386', 'sp_loss_avg': '0.4930'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 285, 'aap_loss_avg': '70.3659', 'mip_loss_avg': '1.9043', 'map_loss_avg': '289.4665', 'sp_loss_avg': '0.4896'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 286, 'aap_loss_avg': '70.6653', 'mip_loss_avg': '1.8997', 'map_loss_avg': '289.0612', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 287, 'aap_loss_avg': '70.3788', 'mip_loss_avg': '1.8916', 'map_loss_avg': '288.7577', 'sp_loss_avg': '0.4910'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 288, 'aap_loss_avg': '70.6009', 'mip_loss_avg': '1.8980', 'map_loss_avg': '289.2867', 'sp_loss_avg': '0.4922'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 289, 'aap_loss_avg': '70.4086', 'mip_loss_avg': '1.9053', 'map_loss_avg': '287.9754', 'sp_loss_avg': '0.4889'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 290, 'aap_loss_avg': '70.5541', 'mip_loss_avg': '1.8880', 'map_loss_avg': '288.6838', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 291, 'aap_loss_avg': '70.6392', 'mip_loss_avg': '1.8944', 'map_loss_avg': '288.4940', 'sp_loss_avg': '0.4900'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 292, 'aap_loss_avg': '70.4556', 'mip_loss_avg': '1.9024', 'map_loss_avg': '288.4196', 'sp_loss_avg': '0.4917'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 293, 'aap_loss_avg': '70.3792', 'mip_loss_avg': '1.9036', 'map_loss_avg': '290.1044', 'sp_loss_avg': '0.4897'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 294, 'aap_loss_avg': '70.5853', 'mip_loss_avg': '1.9061', 'map_loss_avg': '289.8190', 'sp_loss_avg': '0.4899'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 295, 'aap_loss_avg': '70.4668', 'mip_loss_avg': '1.9014', 'map_loss_avg': '288.6681', 'sp_loss_avg': '0.4892'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 296, 'aap_loss_avg': '70.4385', 'mip_loss_avg': '1.9006', 'map_loss_avg': '289.3464', 'sp_loss_avg': '0.4881'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 297, 'aap_loss_avg': '70.2674', 'mip_loss_avg': '1.9014', 'map_loss_avg': '289.2181', 'sp_loss_avg': '0.4915'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 298, 'aap_loss_avg': '70.2048', 'mip_loss_avg': '1.9018', 'map_loss_avg': '288.0273', 'sp_loss_avg': '0.4917'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 299, 'aap_loss_avg': '70.2689', 'mip_loss_avg': '1.9025', 'map_loss_avg': '289.7971', 'sp_loss_avg': '0.4899'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 300, 'aap_loss_avg': '70.3242', 'mip_loss_avg': '1.9007', 'map_loss_avg': '289.6381', 'sp_loss_avg': '0.4894'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 301, 'aap_loss_avg': '70.3152', 'mip_loss_avg': '1.9012', 'map_loss_avg': '290.1311', 'sp_loss_avg': '0.4930'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 302, 'aap_loss_avg': '70.0796', 'mip_loss_avg': '1.8964', 'map_loss_avg': '288.8151', 'sp_loss_avg': '0.4906'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 303, 'aap_loss_avg': '70.2800', 'mip_loss_avg': '1.8990', 'map_loss_avg': '288.6134', 'sp_loss_avg': '0.4886'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 304, 'aap_loss_avg': '70.1927', 'mip_loss_avg': '1.8998', 'map_loss_avg': '289.3236', 'sp_loss_avg': '0.4887'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 305, 'aap_loss_avg': '70.4709', 'mip_loss_avg': '1.8950', 'map_loss_avg': '288.5942', 'sp_loss_avg': '0.4900'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 306, 'aap_loss_avg': '70.1223', 'mip_loss_avg': '1.9092', 'map_loss_avg': '289.8990', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 307, 'aap_loss_avg': '70.3112', 'mip_loss_avg': '1.8911', 'map_loss_avg': '287.7707', 'sp_loss_avg': '0.4908'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 308, 'aap_loss_avg': '70.2454', 'mip_loss_avg': '1.9086', 'map_loss_avg': '290.3580', 'sp_loss_avg': '0.4913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 309, 'aap_loss_avg': '70.1551', 'mip_loss_avg': '1.9019', 'map_loss_avg': '288.8050', 'sp_loss_avg': '0.4890'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 310, 'aap_loss_avg': '70.0734', 'mip_loss_avg': '1.9030', 'map_loss_avg': '289.2121', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 311, 'aap_loss_avg': '70.5033', 'mip_loss_avg': '1.8959', 'map_loss_avg': '287.8760', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 312, 'aap_loss_avg': '70.4258', 'mip_loss_avg': '1.9053', 'map_loss_avg': '289.1480', 'sp_loss_avg': '0.4889'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 313, 'aap_loss_avg': '70.2982', 'mip_loss_avg': '1.8998', 'map_loss_avg': '288.7914', 'sp_loss_avg': '0.4895'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 314, 'aap_loss_avg': '70.0502', 'mip_loss_avg': '1.9002', 'map_loss_avg': '289.5147', 'sp_loss_avg': '0.4895'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 315, 'aap_loss_avg': '70.1346', 'mip_loss_avg': '1.8963', 'map_loss_avg': '287.8879', 'sp_loss_avg': '0.4904'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 316, 'aap_loss_avg': '70.1091', 'mip_loss_avg': '1.9095', 'map_loss_avg': '290.8147', 'sp_loss_avg': '0.4889'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 317, 'aap_loss_avg': '70.3008', 'mip_loss_avg': '1.8958', 'map_loss_avg': '288.6868', 'sp_loss_avg': '0.4909'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 318, 'aap_loss_avg': '70.2728', 'mip_loss_avg': '1.8953', 'map_loss_avg': '287.4894', 'sp_loss_avg': '0.4920'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 319, 'aap_loss_avg': '70.3531', 'mip_loss_avg': '1.8934', 'map_loss_avg': '287.7735', 'sp_loss_avg': '0.4900'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 320, 'aap_loss_avg': '70.2039', 'mip_loss_avg': '1.9009', 'map_loss_avg': '289.1213', 'sp_loss_avg': '0.4891'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 321, 'aap_loss_avg': '70.3595', 'mip_loss_avg': '1.8998', 'map_loss_avg': '288.3920', 'sp_loss_avg': '0.4899'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 322, 'aap_loss_avg': '69.9922', 'mip_loss_avg': '1.8975', 'map_loss_avg': '288.2251', 'sp_loss_avg': '0.4882'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 323, 'aap_loss_avg': '70.1863', 'mip_loss_avg': '1.8990', 'map_loss_avg': '288.2643', 'sp_loss_avg': '0.4934'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 324, 'aap_loss_avg': '69.9222', 'mip_loss_avg': '1.9007', 'map_loss_avg': '287.2007', 'sp_loss_avg': '0.4889'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 325, 'aap_loss_avg': '69.9915', 'mip_loss_avg': '1.8998', 'map_loss_avg': '288.3480', 'sp_loss_avg': '0.4912'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 326, 'aap_loss_avg': '69.9031', 'mip_loss_avg': '1.9027', 'map_loss_avg': '290.2266', 'sp_loss_avg': '0.4902'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 327, 'aap_loss_avg': '70.0089', 'mip_loss_avg': '1.9074', 'map_loss_avg': '290.3573', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 328, 'aap_loss_avg': '70.1305', 'mip_loss_avg': '1.8904', 'map_loss_avg': '288.2886', 'sp_loss_avg': '0.4878'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 329, 'aap_loss_avg': '69.9179', 'mip_loss_avg': '1.9028', 'map_loss_avg': '289.9483', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 330, 'aap_loss_avg': '70.0884', 'mip_loss_avg': '1.8860', 'map_loss_avg': '286.3614', 'sp_loss_avg': '0.4884'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 331, 'aap_loss_avg': '69.8313', 'mip_loss_avg': '1.8919', 'map_loss_avg': '287.2599', 'sp_loss_avg': '0.4889'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 332, 'aap_loss_avg': '69.7024', 'mip_loss_avg': '1.8922', 'map_loss_avg': '287.2471', 'sp_loss_avg': '0.4917'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 333, 'aap_loss_avg': '69.9563', 'mip_loss_avg': '1.9042', 'map_loss_avg': '288.9130', 'sp_loss_avg': '0.4907'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 334, 'aap_loss_avg': '69.9891', 'mip_loss_avg': '1.9084', 'map_loss_avg': '291.3238', 'sp_loss_avg': '0.4894'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 335, 'aap_loss_avg': '69.9890', 'mip_loss_avg': '1.8921', 'map_loss_avg': '287.5161', 'sp_loss_avg': '0.4911'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 336, 'aap_loss_avg': '69.9580', 'mip_loss_avg': '1.8895', 'map_loss_avg': '288.1274', 'sp_loss_avg': '0.4936'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 337, 'aap_loss_avg': '69.9714', 'mip_loss_avg': '1.9012', 'map_loss_avg': '289.1287', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 338, 'aap_loss_avg': '69.9071', 'mip_loss_avg': '1.9052', 'map_loss_avg': '289.8996', 'sp_loss_avg': '0.4890'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 339, 'aap_loss_avg': '69.9355', 'mip_loss_avg': '1.8999', 'map_loss_avg': '288.0164', 'sp_loss_avg': '0.4896'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 340, 'aap_loss_avg': '69.7709', 'mip_loss_avg': '1.8916', 'map_loss_avg': '287.9820', 'sp_loss_avg': '0.4880'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 341, 'aap_loss_avg': '69.9408', 'mip_loss_avg': '1.8930', 'map_loss_avg': '288.2355', 'sp_loss_avg': '0.4874'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 342, 'aap_loss_avg': '69.7213', 'mip_loss_avg': '1.9017', 'map_loss_avg': '289.2615', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 343, 'aap_loss_avg': '69.8975', 'mip_loss_avg': '1.8944', 'map_loss_avg': '288.2487', 'sp_loss_avg': '0.4895'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 344, 'aap_loss_avg': '69.5758', 'mip_loss_avg': '1.9086', 'map_loss_avg': '289.9442', 'sp_loss_avg': '0.4872'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 345, 'aap_loss_avg': '69.8994', 'mip_loss_avg': '1.8981', 'map_loss_avg': '288.1935', 'sp_loss_avg': '0.4907'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 346, 'aap_loss_avg': '69.6472', 'mip_loss_avg': '1.8971', 'map_loss_avg': '288.4644', 'sp_loss_avg': '0.4873'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 347, 'aap_loss_avg': '69.5570', 'mip_loss_avg': '1.8990', 'map_loss_avg': '289.4233', 'sp_loss_avg': '0.4885'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 348, 'aap_loss_avg': '69.5954', 'mip_loss_avg': '1.9044', 'map_loss_avg': '289.3867', 'sp_loss_avg': '0.4913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 349, 'aap_loss_avg': '69.8871', 'mip_loss_avg': '1.8922', 'map_loss_avg': '287.3935', 'sp_loss_avg': '0.4895'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 350, 'aap_loss_avg': '69.6312', 'mip_loss_avg': '1.8933', 'map_loss_avg': '288.6426', 'sp_loss_avg': '0.4890'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 351, 'aap_loss_avg': '69.6987', 'mip_loss_avg': '1.8970', 'map_loss_avg': '287.8818', 'sp_loss_avg': '0.4911'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 352, 'aap_loss_avg': '69.6633', 'mip_loss_avg': '1.9089', 'map_loss_avg': '289.5288', 'sp_loss_avg': '0.4916'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 353, 'aap_loss_avg': '69.7668', 'mip_loss_avg': '1.9051', 'map_loss_avg': '288.7431', 'sp_loss_avg': '0.4892'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 354, 'aap_loss_avg': '69.8427', 'mip_loss_avg': '1.9089', 'map_loss_avg': '289.6500', 'sp_loss_avg': '0.4886'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 355, 'aap_loss_avg': '69.7957', 'mip_loss_avg': '1.9037', 'map_loss_avg': '289.0382', 'sp_loss_avg': '0.4881'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 356, 'aap_loss_avg': '69.7300', 'mip_loss_avg': '1.8951', 'map_loss_avg': '287.7482', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 357, 'aap_loss_avg': '69.6931', 'mip_loss_avg': '1.8874', 'map_loss_avg': '287.4116', 'sp_loss_avg': '0.4904'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 358, 'aap_loss_avg': '69.5616', 'mip_loss_avg': '1.8906', 'map_loss_avg': '287.5395', 'sp_loss_avg': '0.4905'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 359, 'aap_loss_avg': '69.6763', 'mip_loss_avg': '1.9015', 'map_loss_avg': '289.2979', 'sp_loss_avg': '0.4903'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 360, 'aap_loss_avg': '69.8441', 'mip_loss_avg': '1.8931', 'map_loss_avg': '287.8493', 'sp_loss_avg': '0.4892'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 361, 'aap_loss_avg': '69.3350', 'mip_loss_avg': '1.9070', 'map_loss_avg': '289.6248', 'sp_loss_avg': '0.4890'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 362, 'aap_loss_avg': '69.5324', 'mip_loss_avg': '1.8927', 'map_loss_avg': '287.9895', 'sp_loss_avg': '0.4896'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 363, 'aap_loss_avg': '69.7059', 'mip_loss_avg': '1.8986', 'map_loss_avg': '288.9375', 'sp_loss_avg': '0.4900'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 364, 'aap_loss_avg': '69.6108', 'mip_loss_avg': '1.8868', 'map_loss_avg': '287.2164', 'sp_loss_avg': '0.4884'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 365, 'aap_loss_avg': '69.5019', 'mip_loss_avg': '1.9010', 'map_loss_avg': '288.1206', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 366, 'aap_loss_avg': '69.5266', 'mip_loss_avg': '1.8921', 'map_loss_avg': '288.0278', 'sp_loss_avg': '0.4876'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 367, 'aap_loss_avg': '69.6776', 'mip_loss_avg': '1.8922', 'map_loss_avg': '287.3809', 'sp_loss_avg': '0.4885'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 368, 'aap_loss_avg': '69.6712', 'mip_loss_avg': '1.9016', 'map_loss_avg': '288.8132', 'sp_loss_avg': '0.4878'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 369, 'aap_loss_avg': '69.8460', 'mip_loss_avg': '1.9015', 'map_loss_avg': '288.7928', 'sp_loss_avg': '0.4890'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 370, 'aap_loss_avg': '69.6811', 'mip_loss_avg': '1.8940', 'map_loss_avg': '288.1561', 'sp_loss_avg': '0.4906'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 371, 'aap_loss_avg': '69.7511', 'mip_loss_avg': '1.8982', 'map_loss_avg': '287.7538', 'sp_loss_avg': '0.4878'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 372, 'aap_loss_avg': '69.6948', 'mip_loss_avg': '1.8991', 'map_loss_avg': '288.4080', 'sp_loss_avg': '0.4855'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 373, 'aap_loss_avg': '69.8096', 'mip_loss_avg': '1.9004', 'map_loss_avg': '287.9710', 'sp_loss_avg': '0.4878'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 374, 'aap_loss_avg': '69.4578', 'mip_loss_avg': '1.8944', 'map_loss_avg': '287.8581', 'sp_loss_avg': '0.4883'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 375, 'aap_loss_avg': '69.5320', 'mip_loss_avg': '1.9033', 'map_loss_avg': '289.2071', 'sp_loss_avg': '0.4877'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 376, 'aap_loss_avg': '69.4048', 'mip_loss_avg': '1.8983', 'map_loss_avg': '288.6545', 'sp_loss_avg': '0.4895'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 377, 'aap_loss_avg': '69.3752', 'mip_loss_avg': '1.8935', 'map_loss_avg': '287.6481', 'sp_loss_avg': '0.4890'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 378, 'aap_loss_avg': '69.2294', 'mip_loss_avg': '1.8956', 'map_loss_avg': '288.4113', 'sp_loss_avg': '0.4881'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 379, 'aap_loss_avg': '69.5210', 'mip_loss_avg': '1.9022', 'map_loss_avg': '289.4130', 'sp_loss_avg': '0.4877'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 380, 'aap_loss_avg': '69.5810', 'mip_loss_avg': '1.8832', 'map_loss_avg': '286.6360', 'sp_loss_avg': '0.4924'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 381, 'aap_loss_avg': '69.3574', 'mip_loss_avg': '1.8954', 'map_loss_avg': '287.2957', 'sp_loss_avg': '0.4884'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 382, 'aap_loss_avg': '69.1855', 'mip_loss_avg': '1.8945', 'map_loss_avg': '288.2271', 'sp_loss_avg': '0.4885'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 383, 'aap_loss_avg': '69.2883', 'mip_loss_avg': '1.8959', 'map_loss_avg': '287.1781', 'sp_loss_avg': '0.4873'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 384, 'aap_loss_avg': '69.2572', 'mip_loss_avg': '1.8943', 'map_loss_avg': '287.3589', 'sp_loss_avg': '0.4881'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 385, 'aap_loss_avg': '69.4405', 'mip_loss_avg': '1.8936', 'map_loss_avg': '287.3770', 'sp_loss_avg': '0.4872'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 386, 'aap_loss_avg': '69.2804', 'mip_loss_avg': '1.8970', 'map_loss_avg': '288.3941', 'sp_loss_avg': '0.4872'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 387, 'aap_loss_avg': '69.1011', 'mip_loss_avg': '1.8945', 'map_loss_avg': '288.1204', 'sp_loss_avg': '0.4863'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 388, 'aap_loss_avg': '69.0386', 'mip_loss_avg': '1.8960', 'map_loss_avg': '288.3378', 'sp_loss_avg': '0.4908'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 389, 'aap_loss_avg': '69.3199', 'mip_loss_avg': '1.9008', 'map_loss_avg': '289.1184', 'sp_loss_avg': '0.4894'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 390, 'aap_loss_avg': '69.2400', 'mip_loss_avg': '1.8889', 'map_loss_avg': '287.4573', 'sp_loss_avg': '0.4876'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 391, 'aap_loss_avg': '69.2398', 'mip_loss_avg': '1.8923', 'map_loss_avg': '288.6987', 'sp_loss_avg': '0.4878'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 392, 'aap_loss_avg': '69.1801', 'mip_loss_avg': '1.8977', 'map_loss_avg': '287.7743', 'sp_loss_avg': '0.4862'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 393, 'aap_loss_avg': '69.1172', 'mip_loss_avg': '1.8931', 'map_loss_avg': '288.1603', 'sp_loss_avg': '0.4862'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 394, 'aap_loss_avg': '69.1773', 'mip_loss_avg': '1.9051', 'map_loss_avg': '289.4738', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 395, 'aap_loss_avg': '69.5653', 'mip_loss_avg': '1.8910', 'map_loss_avg': '287.6882', 'sp_loss_avg': '0.4869'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 396, 'aap_loss_avg': '69.2757', 'mip_loss_avg': '1.8945', 'map_loss_avg': '287.6708', 'sp_loss_avg': '0.4860'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 397, 'aap_loss_avg': '69.2639', 'mip_loss_avg': '1.8871', 'map_loss_avg': '287.9990', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 398, 'aap_loss_avg': '69.1927', 'mip_loss_avg': '1.8952', 'map_loss_avg': '287.8897', 'sp_loss_avg': '0.4876'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 399, 'aap_loss_avg': '68.9514', 'mip_loss_avg': '1.9039', 'map_loss_avg': '288.9692', 'sp_loss_avg': '0.4877'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 400, 'aap_loss_avg': '69.0903', 'mip_loss_avg': '1.8851', 'map_loss_avg': '286.9031', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 401, 'aap_loss_avg': '69.0323', 'mip_loss_avg': '1.9048', 'map_loss_avg': '289.8189', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 402, 'aap_loss_avg': '68.9123', 'mip_loss_avg': '1.8985', 'map_loss_avg': '287.8606', 'sp_loss_avg': '0.4872'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 403, 'aap_loss_avg': '68.8976', 'mip_loss_avg': '1.8980', 'map_loss_avg': '288.4185', 'sp_loss_avg': '0.4886'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 404, 'aap_loss_avg': '69.1327', 'mip_loss_avg': '1.8907', 'map_loss_avg': '287.0665', 'sp_loss_avg': '0.4859'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 405, 'aap_loss_avg': '68.9213', 'mip_loss_avg': '1.8920', 'map_loss_avg': '286.5929', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 406, 'aap_loss_avg': '68.9310', 'mip_loss_avg': '1.8949', 'map_loss_avg': '287.4787', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 407, 'aap_loss_avg': '69.0865', 'mip_loss_avg': '1.9004', 'map_loss_avg': '288.9040', 'sp_loss_avg': '0.4869'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 408, 'aap_loss_avg': '69.1364', 'mip_loss_avg': '1.8943', 'map_loss_avg': '287.8921', 'sp_loss_avg': '0.4872'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 409, 'aap_loss_avg': '68.8790', 'mip_loss_avg': '1.8957', 'map_loss_avg': '288.4006', 'sp_loss_avg': '0.4860'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 410, 'aap_loss_avg': '69.0488', 'mip_loss_avg': '1.8896', 'map_loss_avg': '287.1351', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 411, 'aap_loss_avg': '68.8281', 'mip_loss_avg': '1.8958', 'map_loss_avg': '287.1369', 'sp_loss_avg': '0.4866'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 412, 'aap_loss_avg': '68.8695', 'mip_loss_avg': '1.8974', 'map_loss_avg': '287.3927', 'sp_loss_avg': '0.4882'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 413, 'aap_loss_avg': '69.1172', 'mip_loss_avg': '1.8919', 'map_loss_avg': '286.8669', 'sp_loss_avg': '0.4859'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 414, 'aap_loss_avg': '69.0020', 'mip_loss_avg': '1.8917', 'map_loss_avg': '287.2523', 'sp_loss_avg': '0.4872'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 415, 'aap_loss_avg': '68.8915', 'mip_loss_avg': '1.8911', 'map_loss_avg': '286.8527', 'sp_loss_avg': '0.4840'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 416, 'aap_loss_avg': '68.8631', 'mip_loss_avg': '1.9010', 'map_loss_avg': '287.5418', 'sp_loss_avg': '0.4880'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 417, 'aap_loss_avg': '68.7739', 'mip_loss_avg': '1.8960', 'map_loss_avg': '288.1897', 'sp_loss_avg': '0.4862'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 418, 'aap_loss_avg': '68.7253', 'mip_loss_avg': '1.9058', 'map_loss_avg': '289.0734', 'sp_loss_avg': '0.4881'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 419, 'aap_loss_avg': '69.1169', 'mip_loss_avg': '1.8906', 'map_loss_avg': '287.0106', 'sp_loss_avg': '0.4899'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 420, 'aap_loss_avg': '69.1897', 'mip_loss_avg': '1.8975', 'map_loss_avg': '288.3635', 'sp_loss_avg': '0.4869'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 421, 'aap_loss_avg': '68.8177', 'mip_loss_avg': '1.8900', 'map_loss_avg': '287.8929', 'sp_loss_avg': '0.4877'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 422, 'aap_loss_avg': '68.9448', 'mip_loss_avg': '1.8977', 'map_loss_avg': '289.4097', 'sp_loss_avg': '0.4866'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 423, 'aap_loss_avg': '69.1456', 'mip_loss_avg': '1.8899', 'map_loss_avg': '287.5526', 'sp_loss_avg': '0.4881'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 424, 'aap_loss_avg': '69.1614', 'mip_loss_avg': '1.8877', 'map_loss_avg': '286.3873', 'sp_loss_avg': '0.4858'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 425, 'aap_loss_avg': '68.7768', 'mip_loss_avg': '1.9013', 'map_loss_avg': '288.1406', 'sp_loss_avg': '0.4866'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 426, 'aap_loss_avg': '69.0121', 'mip_loss_avg': '1.8923', 'map_loss_avg': '287.3462', 'sp_loss_avg': '0.4863'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 427, 'aap_loss_avg': '68.9699', 'mip_loss_avg': '1.8994', 'map_loss_avg': '287.7932', 'sp_loss_avg': '0.4871'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 428, 'aap_loss_avg': '68.8580', 'mip_loss_avg': '1.8929', 'map_loss_avg': '287.5639', 'sp_loss_avg': '0.4876'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 429, 'aap_loss_avg': '68.5754', 'mip_loss_avg': '1.8962', 'map_loss_avg': '288.2987', 'sp_loss_avg': '0.4874'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 430, 'aap_loss_avg': '68.8256', 'mip_loss_avg': '1.8906', 'map_loss_avg': '287.1085', 'sp_loss_avg': '0.4859'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 431, 'aap_loss_avg': '68.8141', 'mip_loss_avg': '1.8972', 'map_loss_avg': '287.4737', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 432, 'aap_loss_avg': '69.0445', 'mip_loss_avg': '1.8996', 'map_loss_avg': '288.7027', 'sp_loss_avg': '0.4851'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 433, 'aap_loss_avg': '68.8229', 'mip_loss_avg': '1.8853', 'map_loss_avg': '286.3323', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 434, 'aap_loss_avg': '69.0368', 'mip_loss_avg': '1.8812', 'map_loss_avg': '286.0905', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 435, 'aap_loss_avg': '68.8588', 'mip_loss_avg': '1.8956', 'map_loss_avg': '288.6980', 'sp_loss_avg': '0.4864'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 436, 'aap_loss_avg': '69.2062', 'mip_loss_avg': '1.8869', 'map_loss_avg': '286.4499', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 437, 'aap_loss_avg': '68.7522', 'mip_loss_avg': '1.8975', 'map_loss_avg': '287.7346', 'sp_loss_avg': '0.4878'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 438, 'aap_loss_avg': '68.9307', 'mip_loss_avg': '1.8933', 'map_loss_avg': '287.9181', 'sp_loss_avg': '0.4883'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 439, 'aap_loss_avg': '69.1025', 'mip_loss_avg': '1.8985', 'map_loss_avg': '288.0824', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 440, 'aap_loss_avg': '68.7155', 'mip_loss_avg': '1.8907', 'map_loss_avg': '287.1472', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 441, 'aap_loss_avg': '69.0877', 'mip_loss_avg': '1.8890', 'map_loss_avg': '285.7286', 'sp_loss_avg': '0.4857'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 442, 'aap_loss_avg': '68.9847', 'mip_loss_avg': '1.8820', 'map_loss_avg': '285.5894', 'sp_loss_avg': '0.4855'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 443, 'aap_loss_avg': '68.6103', 'mip_loss_avg': '1.8926', 'map_loss_avg': '288.0195', 'sp_loss_avg': '0.4865'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 444, 'aap_loss_avg': '68.8075', 'mip_loss_avg': '1.8928', 'map_loss_avg': '287.2232', 'sp_loss_avg': '0.4863'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 445, 'aap_loss_avg': '68.5851', 'mip_loss_avg': '1.8982', 'map_loss_avg': '288.5975', 'sp_loss_avg': '0.4840'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 446, 'aap_loss_avg': '68.9881', 'mip_loss_avg': '1.8913', 'map_loss_avg': '286.5174', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 447, 'aap_loss_avg': '68.7819', 'mip_loss_avg': '1.8943', 'map_loss_avg': '287.7030', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 448, 'aap_loss_avg': '68.7772', 'mip_loss_avg': '1.8934', 'map_loss_avg': '287.7268', 'sp_loss_avg': '0.4871'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 449, 'aap_loss_avg': '68.8667', 'mip_loss_avg': '1.8952', 'map_loss_avg': '287.0603', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 450, 'aap_loss_avg': '68.7511', 'mip_loss_avg': '1.8926', 'map_loss_avg': '286.5517', 'sp_loss_avg': '0.4891'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 451, 'aap_loss_avg': '68.8892', 'mip_loss_avg': '1.8981', 'map_loss_avg': '286.6242', 'sp_loss_avg': '0.4857'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 452, 'aap_loss_avg': '68.8009', 'mip_loss_avg': '1.8944', 'map_loss_avg': '286.5365', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 453, 'aap_loss_avg': '68.8025', 'mip_loss_avg': '1.8916', 'map_loss_avg': '286.1936', 'sp_loss_avg': '0.4855'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 454, 'aap_loss_avg': '68.6639', 'mip_loss_avg': '1.8876', 'map_loss_avg': '286.8982', 'sp_loss_avg': '0.4867'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 455, 'aap_loss_avg': '68.8766', 'mip_loss_avg': '1.8919', 'map_loss_avg': '286.4877', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 456, 'aap_loss_avg': '68.8959', 'mip_loss_avg': '1.8902', 'map_loss_avg': '287.7808', 'sp_loss_avg': '0.4875'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 457, 'aap_loss_avg': '68.6951', 'mip_loss_avg': '1.8851', 'map_loss_avg': '286.6572', 'sp_loss_avg': '0.4871'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 458, 'aap_loss_avg': '68.7686', 'mip_loss_avg': '1.8990', 'map_loss_avg': '288.6937', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 459, 'aap_loss_avg': '68.7211', 'mip_loss_avg': '1.8922', 'map_loss_avg': '287.8989', 'sp_loss_avg': '0.4856'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 460, 'aap_loss_avg': '68.9242', 'mip_loss_avg': '1.8965', 'map_loss_avg': '287.4006', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 461, 'aap_loss_avg': '68.8437', 'mip_loss_avg': '1.8944', 'map_loss_avg': '287.2382', 'sp_loss_avg': '0.4858'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 462, 'aap_loss_avg': '68.7330', 'mip_loss_avg': '1.8991', 'map_loss_avg': '288.3649', 'sp_loss_avg': '0.4853'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 463, 'aap_loss_avg': '68.8485', 'mip_loss_avg': '1.8926', 'map_loss_avg': '287.2625', 'sp_loss_avg': '0.4881'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 464, 'aap_loss_avg': '68.7633', 'mip_loss_avg': '1.8972', 'map_loss_avg': '288.1241', 'sp_loss_avg': '0.4868'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 465, 'aap_loss_avg': '68.6809', 'mip_loss_avg': '1.8921', 'map_loss_avg': '287.1221', 'sp_loss_avg': '0.4864'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 466, 'aap_loss_avg': '68.9134', 'mip_loss_avg': '1.8948', 'map_loss_avg': '287.9380', 'sp_loss_avg': '0.4868'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 467, 'aap_loss_avg': '68.8050', 'mip_loss_avg': '1.8892', 'map_loss_avg': '287.0544', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 468, 'aap_loss_avg': '68.6674', 'mip_loss_avg': '1.8958', 'map_loss_avg': '287.9892', 'sp_loss_avg': '0.4849'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 469, 'aap_loss_avg': '68.6818', 'mip_loss_avg': '1.8883', 'map_loss_avg': '286.3091', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 470, 'aap_loss_avg': '68.4830', 'mip_loss_avg': '1.9014', 'map_loss_avg': '288.4384', 'sp_loss_avg': '0.4853'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 471, 'aap_loss_avg': '68.6491', 'mip_loss_avg': '1.8939', 'map_loss_avg': '286.4970', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 472, 'aap_loss_avg': '68.6970', 'mip_loss_avg': '1.8955', 'map_loss_avg': '286.7008', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 473, 'aap_loss_avg': '68.5733', 'mip_loss_avg': '1.8992', 'map_loss_avg': '288.5639', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 474, 'aap_loss_avg': '68.7045', 'mip_loss_avg': '1.8910', 'map_loss_avg': '286.5142', 'sp_loss_avg': '0.4840'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 475, 'aap_loss_avg': '68.9093', 'mip_loss_avg': '1.9017', 'map_loss_avg': '287.7706', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 476, 'aap_loss_avg': '68.8089', 'mip_loss_avg': '1.8896', 'map_loss_avg': '286.6601', 'sp_loss_avg': '0.4869'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 477, 'aap_loss_avg': '68.8936', 'mip_loss_avg': '1.8942', 'map_loss_avg': '287.3247', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 478, 'aap_loss_avg': '68.6556', 'mip_loss_avg': '1.8922', 'map_loss_avg': '286.7851', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 479, 'aap_loss_avg': '68.7264', 'mip_loss_avg': '1.8984', 'map_loss_avg': '287.2679', 'sp_loss_avg': '0.4856'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 480, 'aap_loss_avg': '68.7935', 'mip_loss_avg': '1.8948', 'map_loss_avg': '287.5718', 'sp_loss_avg': '0.4864'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 481, 'aap_loss_avg': '68.5618', 'mip_loss_avg': '1.8958', 'map_loss_avg': '287.5373', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 482, 'aap_loss_avg': '68.4607', 'mip_loss_avg': '1.8954', 'map_loss_avg': '286.9742', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 483, 'aap_loss_avg': '68.6874', 'mip_loss_avg': '1.8950', 'map_loss_avg': '287.2439', 'sp_loss_avg': '0.4840'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 484, 'aap_loss_avg': '68.7736', 'mip_loss_avg': '1.8925', 'map_loss_avg': '286.7144', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 485, 'aap_loss_avg': '68.8633', 'mip_loss_avg': '1.8931', 'map_loss_avg': '287.5635', 'sp_loss_avg': '0.4862'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 486, 'aap_loss_avg': '68.7430', 'mip_loss_avg': '1.8888', 'map_loss_avg': '286.4731', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 487, 'aap_loss_avg': '68.8351', 'mip_loss_avg': '1.8991', 'map_loss_avg': '287.8267', 'sp_loss_avg': '0.4870'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 488, 'aap_loss_avg': '68.9900', 'mip_loss_avg': '1.8898', 'map_loss_avg': '286.6712', 'sp_loss_avg': '0.4868'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 489, 'aap_loss_avg': '68.6998', 'mip_loss_avg': '1.8956', 'map_loss_avg': '287.1636', 'sp_loss_avg': '0.4852'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 490, 'aap_loss_avg': '68.6569', 'mip_loss_avg': '1.8837', 'map_loss_avg': '286.4662', 'sp_loss_avg': '0.4853'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 491, 'aap_loss_avg': '68.5904', 'mip_loss_avg': '1.8941', 'map_loss_avg': '287.9396', 'sp_loss_avg': '0.4872'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 492, 'aap_loss_avg': '68.4088', 'mip_loss_avg': '1.8936', 'map_loss_avg': '287.1993', 'sp_loss_avg': '0.4862'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 493, 'aap_loss_avg': '68.5929', 'mip_loss_avg': '1.8924', 'map_loss_avg': '286.8940', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 494, 'aap_loss_avg': '68.8238', 'mip_loss_avg': '1.8980', 'map_loss_avg': '287.6490', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 495, 'aap_loss_avg': '68.6297', 'mip_loss_avg': '1.8915', 'map_loss_avg': '288.6564', 'sp_loss_avg': '0.4865'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 496, 'aap_loss_avg': '68.6850', 'mip_loss_avg': '1.8932', 'map_loss_avg': '287.2603', 'sp_loss_avg': '0.4852'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 497, 'aap_loss_avg': '68.6654', 'mip_loss_avg': '1.8892', 'map_loss_avg': '286.8970', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 498, 'aap_loss_avg': '68.4472', 'mip_loss_avg': '1.8993', 'map_loss_avg': '287.9129', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 499, 'aap_loss_avg': '68.6747', 'mip_loss_avg': '1.8860', 'map_loss_avg': '285.8177', 'sp_loss_avg': '0.4880'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 500, 'aap_loss_avg': '68.3631', 'mip_loss_avg': '1.8999', 'map_loss_avg': '286.8065', 'sp_loss_avg': '0.4869'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 501, 'aap_loss_avg': '68.7019', 'mip_loss_avg': '1.8975', 'map_loss_avg': '286.6203', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 502, 'aap_loss_avg': '68.6903', 'mip_loss_avg': '1.8942', 'map_loss_avg': '286.6275', 'sp_loss_avg': '0.4851'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 503, 'aap_loss_avg': '68.6978', 'mip_loss_avg': '1.8877', 'map_loss_avg': '286.1684', 'sp_loss_avg': '0.4876'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 504, 'aap_loss_avg': '68.5753', 'mip_loss_avg': '1.8921', 'map_loss_avg': '286.2378', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 505, 'aap_loss_avg': '68.7227', 'mip_loss_avg': '1.8838', 'map_loss_avg': '285.7664', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 506, 'aap_loss_avg': '68.6378', 'mip_loss_avg': '1.8873', 'map_loss_avg': '285.4877', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 507, 'aap_loss_avg': '68.6775', 'mip_loss_avg': '1.8893', 'map_loss_avg': '286.9905', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 508, 'aap_loss_avg': '68.7605', 'mip_loss_avg': '1.8941', 'map_loss_avg': '287.3662', 'sp_loss_avg': '0.4855'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 509, 'aap_loss_avg': '68.4858', 'mip_loss_avg': '1.9012', 'map_loss_avg': '287.8080', 'sp_loss_avg': '0.4857'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 510, 'aap_loss_avg': '68.6534', 'mip_loss_avg': '1.8986', 'map_loss_avg': '287.3307', 'sp_loss_avg': '0.4868'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 511, 'aap_loss_avg': '68.5090', 'mip_loss_avg': '1.8924', 'map_loss_avg': '286.8169', 'sp_loss_avg': '0.4873'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 512, 'aap_loss_avg': '68.4272', 'mip_loss_avg': '1.8892', 'map_loss_avg': '286.0064', 'sp_loss_avg': '0.4867'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 513, 'aap_loss_avg': '68.5271', 'mip_loss_avg': '1.8932', 'map_loss_avg': '287.0308', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 514, 'aap_loss_avg': '68.5883', 'mip_loss_avg': '1.8919', 'map_loss_avg': '286.7036', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 515, 'aap_loss_avg': '68.4496', 'mip_loss_avg': '1.8879', 'map_loss_avg': '285.5471', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 516, 'aap_loss_avg': '68.5537', 'mip_loss_avg': '1.8921', 'map_loss_avg': '286.4295', 'sp_loss_avg': '0.4852'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 517, 'aap_loss_avg': '68.7106', 'mip_loss_avg': '1.8938', 'map_loss_avg': '286.9485', 'sp_loss_avg': '0.4840'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 518, 'aap_loss_avg': '68.8404', 'mip_loss_avg': '1.8953', 'map_loss_avg': '287.1168', 'sp_loss_avg': '0.4849'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 519, 'aap_loss_avg': '68.5565', 'mip_loss_avg': '1.8952', 'map_loss_avg': '287.2056', 'sp_loss_avg': '0.4877'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 520, 'aap_loss_avg': '68.6986', 'mip_loss_avg': '1.8854', 'map_loss_avg': '285.4401', 'sp_loss_avg': '0.4855'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 521, 'aap_loss_avg': '68.6871', 'mip_loss_avg': '1.8884', 'map_loss_avg': '286.6970', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 522, 'aap_loss_avg': '68.6969', 'mip_loss_avg': '1.8875', 'map_loss_avg': '285.6216', 'sp_loss_avg': '0.4858'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 523, 'aap_loss_avg': '68.5204', 'mip_loss_avg': '1.8961', 'map_loss_avg': '286.9716', 'sp_loss_avg': '0.4856'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 524, 'aap_loss_avg': '68.4917', 'mip_loss_avg': '1.8951', 'map_loss_avg': '286.5819', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 525, 'aap_loss_avg': '68.5705', 'mip_loss_avg': '1.8867', 'map_loss_avg': '285.5440', 'sp_loss_avg': '0.4837'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 526, 'aap_loss_avg': '68.4403', 'mip_loss_avg': '1.8912', 'map_loss_avg': '285.9885', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 527, 'aap_loss_avg': '68.6031', 'mip_loss_avg': '1.8851', 'map_loss_avg': '286.2610', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 528, 'aap_loss_avg': '68.2703', 'mip_loss_avg': '1.8952', 'map_loss_avg': '288.0461', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 529, 'aap_loss_avg': '68.5376', 'mip_loss_avg': '1.8851', 'map_loss_avg': '285.5496', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 530, 'aap_loss_avg': '68.3375', 'mip_loss_avg': '1.8987', 'map_loss_avg': '287.0861', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 531, 'aap_loss_avg': '68.6329', 'mip_loss_avg': '1.8896', 'map_loss_avg': '286.3872', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 532, 'aap_loss_avg': '68.3794', 'mip_loss_avg': '1.8922', 'map_loss_avg': '286.1482', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 533, 'aap_loss_avg': '68.2115', 'mip_loss_avg': '1.8960', 'map_loss_avg': '287.5422', 'sp_loss_avg': '0.4867'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 534, 'aap_loss_avg': '68.5707', 'mip_loss_avg': '1.8902', 'map_loss_avg': '285.9806', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 535, 'aap_loss_avg': '68.2317', 'mip_loss_avg': '1.8942', 'map_loss_avg': '286.6640', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 536, 'aap_loss_avg': '68.3630', 'mip_loss_avg': '1.8942', 'map_loss_avg': '287.3846', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 537, 'aap_loss_avg': '68.4604', 'mip_loss_avg': '1.8939', 'map_loss_avg': '286.6131', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 538, 'aap_loss_avg': '68.4943', 'mip_loss_avg': '1.8879', 'map_loss_avg': '287.1201', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 539, 'aap_loss_avg': '68.4695', 'mip_loss_avg': '1.8865', 'map_loss_avg': '285.7011', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 540, 'aap_loss_avg': '68.5424', 'mip_loss_avg': '1.8963', 'map_loss_avg': '286.9963', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 541, 'aap_loss_avg': '68.7176', 'mip_loss_avg': '1.8932', 'map_loss_avg': '287.5937', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 542, 'aap_loss_avg': '68.5783', 'mip_loss_avg': '1.8882', 'map_loss_avg': '286.0498', 'sp_loss_avg': '0.4866'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 543, 'aap_loss_avg': '68.6226', 'mip_loss_avg': '1.8826', 'map_loss_avg': '284.9736', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 544, 'aap_loss_avg': '68.4965', 'mip_loss_avg': '1.8915', 'map_loss_avg': '286.1226', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 545, 'aap_loss_avg': '68.4571', 'mip_loss_avg': '1.8928', 'map_loss_avg': '287.2349', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 546, 'aap_loss_avg': '68.4777', 'mip_loss_avg': '1.8904', 'map_loss_avg': '286.6016', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 547, 'aap_loss_avg': '68.7955', 'mip_loss_avg': '1.8950', 'map_loss_avg': '286.5533', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 548, 'aap_loss_avg': '68.7697', 'mip_loss_avg': '1.8906', 'map_loss_avg': '286.4259', 'sp_loss_avg': '0.4840'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 549, 'aap_loss_avg': '68.4910', 'mip_loss_avg': '1.8898', 'map_loss_avg': '286.0287', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 550, 'aap_loss_avg': '68.5056', 'mip_loss_avg': '1.8893', 'map_loss_avg': '285.3322', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 551, 'aap_loss_avg': '68.5198', 'mip_loss_avg': '1.8888', 'map_loss_avg': '286.1608', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 552, 'aap_loss_avg': '68.5025', 'mip_loss_avg': '1.8929', 'map_loss_avg': '286.3248', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 553, 'aap_loss_avg': '68.3330', 'mip_loss_avg': '1.8902', 'map_loss_avg': '286.6140', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 554, 'aap_loss_avg': '68.4853', 'mip_loss_avg': '1.8926', 'map_loss_avg': '287.2570', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 555, 'aap_loss_avg': '68.4597', 'mip_loss_avg': '1.8950', 'map_loss_avg': '287.0322', 'sp_loss_avg': '0.4849'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 556, 'aap_loss_avg': '68.5158', 'mip_loss_avg': '1.8896', 'map_loss_avg': '286.5031', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 557, 'aap_loss_avg': '68.6916', 'mip_loss_avg': '1.8940', 'map_loss_avg': '287.1685', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 558, 'aap_loss_avg': '68.6228', 'mip_loss_avg': '1.8871', 'map_loss_avg': '286.3044', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 559, 'aap_loss_avg': '68.8033', 'mip_loss_avg': '1.8885', 'map_loss_avg': '285.8509', 'sp_loss_avg': '0.4859'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 560, 'aap_loss_avg': '68.0577', 'mip_loss_avg': '1.9054', 'map_loss_avg': '289.2536', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 561, 'aap_loss_avg': '68.7584', 'mip_loss_avg': '1.8875', 'map_loss_avg': '286.1559', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 562, 'aap_loss_avg': '68.6644', 'mip_loss_avg': '1.8906', 'map_loss_avg': '285.7693', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 563, 'aap_loss_avg': '68.6521', 'mip_loss_avg': '1.8868', 'map_loss_avg': '286.1694', 'sp_loss_avg': '0.4857'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 564, 'aap_loss_avg': '68.7219', 'mip_loss_avg': '1.8961', 'map_loss_avg': '286.5378', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 565, 'aap_loss_avg': '68.4721', 'mip_loss_avg': '1.8964', 'map_loss_avg': '287.0103', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 566, 'aap_loss_avg': '68.5190', 'mip_loss_avg': '1.8907', 'map_loss_avg': '285.2777', 'sp_loss_avg': '0.4852'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 567, 'aap_loss_avg': '68.5200', 'mip_loss_avg': '1.8871', 'map_loss_avg': '285.9144', 'sp_loss_avg': '0.4848'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 568, 'aap_loss_avg': '68.3760', 'mip_loss_avg': '1.8937', 'map_loss_avg': '286.7893', 'sp_loss_avg': '0.4855'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 569, 'aap_loss_avg': '68.4274', 'mip_loss_avg': '1.9039', 'map_loss_avg': '288.2833', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 570, 'aap_loss_avg': '68.4070', 'mip_loss_avg': '1.8912', 'map_loss_avg': '286.3133', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 571, 'aap_loss_avg': '68.3625', 'mip_loss_avg': '1.8953', 'map_loss_avg': '287.0747', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 572, 'aap_loss_avg': '68.3440', 'mip_loss_avg': '1.8916', 'map_loss_avg': '286.0654', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 573, 'aap_loss_avg': '68.3877', 'mip_loss_avg': '1.8849', 'map_loss_avg': '285.9342', 'sp_loss_avg': '0.4861'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 574, 'aap_loss_avg': '68.3589', 'mip_loss_avg': '1.8905', 'map_loss_avg': '285.6558', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 575, 'aap_loss_avg': '68.4459', 'mip_loss_avg': '1.8903', 'map_loss_avg': '286.4190', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 576, 'aap_loss_avg': '68.2571', 'mip_loss_avg': '1.8928', 'map_loss_avg': '287.4467', 'sp_loss_avg': '0.4849'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 577, 'aap_loss_avg': '68.1769', 'mip_loss_avg': '1.8881', 'map_loss_avg': '285.5625', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 578, 'aap_loss_avg': '68.4612', 'mip_loss_avg': '1.8940', 'map_loss_avg': '286.1772', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 579, 'aap_loss_avg': '68.4565', 'mip_loss_avg': '1.8837', 'map_loss_avg': '286.6882', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 580, 'aap_loss_avg': '68.3302', 'mip_loss_avg': '1.8912', 'map_loss_avg': '285.9810', 'sp_loss_avg': '0.4866'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 581, 'aap_loss_avg': '68.5770', 'mip_loss_avg': '1.8965', 'map_loss_avg': '286.6238', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 582, 'aap_loss_avg': '68.4531', 'mip_loss_avg': '1.8893', 'map_loss_avg': '286.6098', 'sp_loss_avg': '0.4858'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 583, 'aap_loss_avg': '68.3044', 'mip_loss_avg': '1.8854', 'map_loss_avg': '285.7207', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 584, 'aap_loss_avg': '68.4309', 'mip_loss_avg': '1.8909', 'map_loss_avg': '286.6261', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 585, 'aap_loss_avg': '68.5837', 'mip_loss_avg': '1.8746', 'map_loss_avg': '284.0215', 'sp_loss_avg': '0.4852'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 586, 'aap_loss_avg': '68.4261', 'mip_loss_avg': '1.8883', 'map_loss_avg': '286.1067', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 587, 'aap_loss_avg': '68.3624', 'mip_loss_avg': '1.8907', 'map_loss_avg': '286.6057', 'sp_loss_avg': '0.4858'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 588, 'aap_loss_avg': '68.3230', 'mip_loss_avg': '1.8956', 'map_loss_avg': '287.1375', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 589, 'aap_loss_avg': '68.2410', 'mip_loss_avg': '1.8934', 'map_loss_avg': '286.6017', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 590, 'aap_loss_avg': '68.1745', 'mip_loss_avg': '1.8947', 'map_loss_avg': '287.4382', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 591, 'aap_loss_avg': '67.9935', 'mip_loss_avg': '1.8868', 'map_loss_avg': '285.0932', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 592, 'aap_loss_avg': '68.1060', 'mip_loss_avg': '1.8949', 'map_loss_avg': '286.5816', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 593, 'aap_loss_avg': '68.2127', 'mip_loss_avg': '1.8806', 'map_loss_avg': '284.5052', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 594, 'aap_loss_avg': '68.2036', 'mip_loss_avg': '1.8889', 'map_loss_avg': '285.8043', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 595, 'aap_loss_avg': '68.2626', 'mip_loss_avg': '1.8875', 'map_loss_avg': '286.5150', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 596, 'aap_loss_avg': '68.4015', 'mip_loss_avg': '1.8865', 'map_loss_avg': '285.8286', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 597, 'aap_loss_avg': '68.2698', 'mip_loss_avg': '1.8869', 'map_loss_avg': '284.7753', 'sp_loss_avg': '0.4869'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 598, 'aap_loss_avg': '68.2677', 'mip_loss_avg': '1.8868', 'map_loss_avg': '285.3949', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 599, 'aap_loss_avg': '68.3533', 'mip_loss_avg': '1.8946', 'map_loss_avg': '287.0609', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 600, 'aap_loss_avg': '68.3319', 'mip_loss_avg': '1.8891', 'map_loss_avg': '285.7775', 'sp_loss_avg': '0.4848'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 601, 'aap_loss_avg': '68.0807', 'mip_loss_avg': '1.8958', 'map_loss_avg': '286.9230', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 602, 'aap_loss_avg': '68.2629', 'mip_loss_avg': '1.8946', 'map_loss_avg': '286.1690', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 603, 'aap_loss_avg': '67.9982', 'mip_loss_avg': '1.8859', 'map_loss_avg': '286.1795', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 604, 'aap_loss_avg': '68.3874', 'mip_loss_avg': '1.8900', 'map_loss_avg': '286.5714', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 605, 'aap_loss_avg': '68.2215', 'mip_loss_avg': '1.8962', 'map_loss_avg': '286.7999', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 606, 'aap_loss_avg': '68.2613', 'mip_loss_avg': '1.8918', 'map_loss_avg': '286.1873', 'sp_loss_avg': '0.4866'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 607, 'aap_loss_avg': '68.3233', 'mip_loss_avg': '1.8927', 'map_loss_avg': '285.5422', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 608, 'aap_loss_avg': '68.1622', 'mip_loss_avg': '1.8966', 'map_loss_avg': '287.2918', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 609, 'aap_loss_avg': '68.3656', 'mip_loss_avg': '1.8883', 'map_loss_avg': '286.0576', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 610, 'aap_loss_avg': '68.0835', 'mip_loss_avg': '1.8924', 'map_loss_avg': '286.1987', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 611, 'aap_loss_avg': '68.3461', 'mip_loss_avg': '1.8972', 'map_loss_avg': '287.6056', 'sp_loss_avg': '0.4814'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 612, 'aap_loss_avg': '68.2596', 'mip_loss_avg': '1.8938', 'map_loss_avg': '286.6990', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 613, 'aap_loss_avg': '68.2719', 'mip_loss_avg': '1.8847', 'map_loss_avg': '285.8802', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 614, 'aap_loss_avg': '68.0018', 'mip_loss_avg': '1.8850', 'map_loss_avg': '285.7316', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 615, 'aap_loss_avg': '68.2658', 'mip_loss_avg': '1.8910', 'map_loss_avg': '286.5122', 'sp_loss_avg': '0.4804'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 616, 'aap_loss_avg': '68.1048', 'mip_loss_avg': '1.8909', 'map_loss_avg': '286.4896', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 617, 'aap_loss_avg': '68.2075', 'mip_loss_avg': '1.8941', 'map_loss_avg': '286.6783', 'sp_loss_avg': '0.4857'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 618, 'aap_loss_avg': '68.2676', 'mip_loss_avg': '1.8892', 'map_loss_avg': '287.0038', 'sp_loss_avg': '0.4848'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 619, 'aap_loss_avg': '68.2684', 'mip_loss_avg': '1.8901', 'map_loss_avg': '286.2791', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 620, 'aap_loss_avg': '68.3238', 'mip_loss_avg': '1.8905', 'map_loss_avg': '286.4283', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 621, 'aap_loss_avg': '68.1994', 'mip_loss_avg': '1.8936', 'map_loss_avg': '286.2840', 'sp_loss_avg': '0.4853'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 622, 'aap_loss_avg': '68.3355', 'mip_loss_avg': '1.8823', 'map_loss_avg': '285.5096', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 623, 'aap_loss_avg': '68.3953', 'mip_loss_avg': '1.8852', 'map_loss_avg': '285.1335', 'sp_loss_avg': '0.4798'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 624, 'aap_loss_avg': '68.2779', 'mip_loss_avg': '1.8992', 'map_loss_avg': '286.4370', 'sp_loss_avg': '0.4848'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 625, 'aap_loss_avg': '68.0580', 'mip_loss_avg': '1.8927', 'map_loss_avg': '286.5919', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 626, 'aap_loss_avg': '68.1877', 'mip_loss_avg': '1.8920', 'map_loss_avg': '285.7431', 'sp_loss_avg': '0.4858'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 627, 'aap_loss_avg': '68.1687', 'mip_loss_avg': '1.8895', 'map_loss_avg': '285.5883', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 628, 'aap_loss_avg': '68.3727', 'mip_loss_avg': '1.8826', 'map_loss_avg': '285.3180', 'sp_loss_avg': '0.4851'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 629, 'aap_loss_avg': '67.9178', 'mip_loss_avg': '1.8947', 'map_loss_avg': '286.3016', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 630, 'aap_loss_avg': '67.8621', 'mip_loss_avg': '1.8946', 'map_loss_avg': '286.4340', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 631, 'aap_loss_avg': '68.2808', 'mip_loss_avg': '1.8936', 'map_loss_avg': '286.7369', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 632, 'aap_loss_avg': '68.1487', 'mip_loss_avg': '1.8944', 'map_loss_avg': '287.2877', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 633, 'aap_loss_avg': '68.3189', 'mip_loss_avg': '1.8945', 'map_loss_avg': '286.8801', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 634, 'aap_loss_avg': '68.1778', 'mip_loss_avg': '1.8919', 'map_loss_avg': '286.0934', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 635, 'aap_loss_avg': '68.2545', 'mip_loss_avg': '1.8825', 'map_loss_avg': '285.1662', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 636, 'aap_loss_avg': '68.1458', 'mip_loss_avg': '1.8908', 'map_loss_avg': '285.8680', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 637, 'aap_loss_avg': '68.3486', 'mip_loss_avg': '1.8894', 'map_loss_avg': '285.4764', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 638, 'aap_loss_avg': '68.3981', 'mip_loss_avg': '1.8916', 'map_loss_avg': '286.3194', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 639, 'aap_loss_avg': '68.1423', 'mip_loss_avg': '1.8968', 'map_loss_avg': '285.8237', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 640, 'aap_loss_avg': '68.2741', 'mip_loss_avg': '1.8879', 'map_loss_avg': '284.9935', 'sp_loss_avg': '0.4851'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 641, 'aap_loss_avg': '68.1793', 'mip_loss_avg': '1.8944', 'map_loss_avg': '286.5694', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 642, 'aap_loss_avg': '68.2135', 'mip_loss_avg': '1.8821', 'map_loss_avg': '284.7278', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 643, 'aap_loss_avg': '68.0402', 'mip_loss_avg': '1.8842', 'map_loss_avg': '285.1095', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 644, 'aap_loss_avg': '68.2347', 'mip_loss_avg': '1.8900', 'map_loss_avg': '286.5581', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 645, 'aap_loss_avg': '68.2741', 'mip_loss_avg': '1.8893', 'map_loss_avg': '286.1723', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 646, 'aap_loss_avg': '68.2301', 'mip_loss_avg': '1.8893', 'map_loss_avg': '286.1105', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 647, 'aap_loss_avg': '68.1519', 'mip_loss_avg': '1.8992', 'map_loss_avg': '286.6524', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 648, 'aap_loss_avg': '68.0513', 'mip_loss_avg': '1.8994', 'map_loss_avg': '287.5197', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 649, 'aap_loss_avg': '68.0769', 'mip_loss_avg': '1.8835', 'map_loss_avg': '284.5116', 'sp_loss_avg': '0.4853'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 650, 'aap_loss_avg': '68.3209', 'mip_loss_avg': '1.8871', 'map_loss_avg': '284.9393', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 651, 'aap_loss_avg': '68.2573', 'mip_loss_avg': '1.8954', 'map_loss_avg': '286.5217', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 652, 'aap_loss_avg': '68.4143', 'mip_loss_avg': '1.8876', 'map_loss_avg': '285.4384', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 653, 'aap_loss_avg': '68.2831', 'mip_loss_avg': '1.8845', 'map_loss_avg': '285.3729', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 654, 'aap_loss_avg': '68.2497', 'mip_loss_avg': '1.8882', 'map_loss_avg': '285.3428', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 655, 'aap_loss_avg': '68.3133', 'mip_loss_avg': '1.8913', 'map_loss_avg': '285.4904', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 656, 'aap_loss_avg': '68.0399', 'mip_loss_avg': '1.8870', 'map_loss_avg': '285.9604', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 657, 'aap_loss_avg': '68.2509', 'mip_loss_avg': '1.8865', 'map_loss_avg': '285.3870', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 658, 'aap_loss_avg': '68.1674', 'mip_loss_avg': '1.8893', 'map_loss_avg': '284.8486', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 659, 'aap_loss_avg': '68.1384', 'mip_loss_avg': '1.8963', 'map_loss_avg': '286.8305', 'sp_loss_avg': '0.4857'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 660, 'aap_loss_avg': '68.2881', 'mip_loss_avg': '1.8883', 'map_loss_avg': '285.4340', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 661, 'aap_loss_avg': '68.3500', 'mip_loss_avg': '1.8814', 'map_loss_avg': '283.8945', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 662, 'aap_loss_avg': '68.2920', 'mip_loss_avg': '1.8921', 'map_loss_avg': '285.7196', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 663, 'aap_loss_avg': '68.3635', 'mip_loss_avg': '1.8873', 'map_loss_avg': '285.5945', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 664, 'aap_loss_avg': '68.0836', 'mip_loss_avg': '1.8891', 'map_loss_avg': '285.3499', 'sp_loss_avg': '0.4848'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 665, 'aap_loss_avg': '67.9277', 'mip_loss_avg': '1.8953', 'map_loss_avg': '286.2870', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 666, 'aap_loss_avg': '68.1575', 'mip_loss_avg': '1.8854', 'map_loss_avg': '285.1859', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 667, 'aap_loss_avg': '67.9851', 'mip_loss_avg': '1.8855', 'map_loss_avg': '284.5480', 'sp_loss_avg': '0.4848'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 668, 'aap_loss_avg': '68.2858', 'mip_loss_avg': '1.8826', 'map_loss_avg': '285.1057', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 669, 'aap_loss_avg': '68.3080', 'mip_loss_avg': '1.8902', 'map_loss_avg': '285.1377', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 670, 'aap_loss_avg': '68.1903', 'mip_loss_avg': '1.8897', 'map_loss_avg': '286.5273', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 671, 'aap_loss_avg': '67.9708', 'mip_loss_avg': '1.8866', 'map_loss_avg': '285.5593', 'sp_loss_avg': '0.4852'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 672, 'aap_loss_avg': '68.1352', 'mip_loss_avg': '1.8875', 'map_loss_avg': '285.8366', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 673, 'aap_loss_avg': '68.3942', 'mip_loss_avg': '1.8825', 'map_loss_avg': '285.0382', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 674, 'aap_loss_avg': '68.1900', 'mip_loss_avg': '1.8899', 'map_loss_avg': '286.0592', 'sp_loss_avg': '0.4879'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 675, 'aap_loss_avg': '68.1352', 'mip_loss_avg': '1.8956', 'map_loss_avg': '286.2556', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 676, 'aap_loss_avg': '68.0881', 'mip_loss_avg': '1.8930', 'map_loss_avg': '285.8269', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 677, 'aap_loss_avg': '68.0913', 'mip_loss_avg': '1.8893', 'map_loss_avg': '285.6860', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 678, 'aap_loss_avg': '68.0686', 'mip_loss_avg': '1.8953', 'map_loss_avg': '287.0726', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 679, 'aap_loss_avg': '68.2001', 'mip_loss_avg': '1.8866', 'map_loss_avg': '285.3337', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 680, 'aap_loss_avg': '67.9333', 'mip_loss_avg': '1.8870', 'map_loss_avg': '285.0769', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 681, 'aap_loss_avg': '67.8454', 'mip_loss_avg': '1.8904', 'map_loss_avg': '285.4593', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 682, 'aap_loss_avg': '68.0311', 'mip_loss_avg': '1.8887', 'map_loss_avg': '285.2378', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 683, 'aap_loss_avg': '67.9632', 'mip_loss_avg': '1.8930', 'map_loss_avg': '286.2252', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 684, 'aap_loss_avg': '68.1322', 'mip_loss_avg': '1.8871', 'map_loss_avg': '285.4624', 'sp_loss_avg': '0.4864'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 685, 'aap_loss_avg': '68.1002', 'mip_loss_avg': '1.8896', 'map_loss_avg': '285.7293', 'sp_loss_avg': '0.4803'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 686, 'aap_loss_avg': '68.0866', 'mip_loss_avg': '1.8846', 'map_loss_avg': '285.2058', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 687, 'aap_loss_avg': '68.1848', 'mip_loss_avg': '1.8845', 'map_loss_avg': '285.0287', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 688, 'aap_loss_avg': '68.1198', 'mip_loss_avg': '1.8939', 'map_loss_avg': '286.3244', 'sp_loss_avg': '0.4851'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 689, 'aap_loss_avg': '68.1065', 'mip_loss_avg': '1.8912', 'map_loss_avg': '286.0052', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 690, 'aap_loss_avg': '68.1358', 'mip_loss_avg': '1.8891', 'map_loss_avg': '284.6696', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 691, 'aap_loss_avg': '68.1639', 'mip_loss_avg': '1.8889', 'map_loss_avg': '285.6409', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 692, 'aap_loss_avg': '68.3326', 'mip_loss_avg': '1.8874', 'map_loss_avg': '285.7021', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 693, 'aap_loss_avg': '68.0908', 'mip_loss_avg': '1.8850', 'map_loss_avg': '285.0816', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 694, 'aap_loss_avg': '68.1583', 'mip_loss_avg': '1.8895', 'map_loss_avg': '285.2849', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 695, 'aap_loss_avg': '68.0293', 'mip_loss_avg': '1.9040', 'map_loss_avg': '287.6820', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 696, 'aap_loss_avg': '68.1445', 'mip_loss_avg': '1.8953', 'map_loss_avg': '286.4686', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 697, 'aap_loss_avg': '68.3829', 'mip_loss_avg': '1.8807', 'map_loss_avg': '284.8653', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 698, 'aap_loss_avg': '68.2103', 'mip_loss_avg': '1.8839', 'map_loss_avg': '284.9076', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 699, 'aap_loss_avg': '68.0835', 'mip_loss_avg': '1.8847', 'map_loss_avg': '284.4755', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 700, 'aap_loss_avg': '68.1158', 'mip_loss_avg': '1.8848', 'map_loss_avg': '284.8241', 'sp_loss_avg': '0.4851'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 701, 'aap_loss_avg': '68.0334', 'mip_loss_avg': '1.8875', 'map_loss_avg': '285.5250', 'sp_loss_avg': '0.4837'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 702, 'aap_loss_avg': '68.4305', 'mip_loss_avg': '1.8920', 'map_loss_avg': '284.6258', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 703, 'aap_loss_avg': '67.9127', 'mip_loss_avg': '1.8910', 'map_loss_avg': '285.8133', 'sp_loss_avg': '0.4803'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 704, 'aap_loss_avg': '67.9957', 'mip_loss_avg': '1.8836', 'map_loss_avg': '285.1891', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 705, 'aap_loss_avg': '68.1256', 'mip_loss_avg': '1.8870', 'map_loss_avg': '285.2836', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 706, 'aap_loss_avg': '67.9408', 'mip_loss_avg': '1.8926', 'map_loss_avg': '286.2331', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 707, 'aap_loss_avg': '68.0234', 'mip_loss_avg': '1.8917', 'map_loss_avg': '286.4124', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 708, 'aap_loss_avg': '68.0823', 'mip_loss_avg': '1.8839', 'map_loss_avg': '284.8952', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 709, 'aap_loss_avg': '67.9422', 'mip_loss_avg': '1.8821', 'map_loss_avg': '284.9994', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 710, 'aap_loss_avg': '68.1422', 'mip_loss_avg': '1.8764', 'map_loss_avg': '283.6742', 'sp_loss_avg': '0.4850'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 711, 'aap_loss_avg': '68.1307', 'mip_loss_avg': '1.8891', 'map_loss_avg': '285.3648', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 712, 'aap_loss_avg': '67.7134', 'mip_loss_avg': '1.8901', 'map_loss_avg': '285.9434', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 713, 'aap_loss_avg': '68.0700', 'mip_loss_avg': '1.8894', 'map_loss_avg': '286.4643', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 714, 'aap_loss_avg': '68.1405', 'mip_loss_avg': '1.8868', 'map_loss_avg': '285.5863', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 715, 'aap_loss_avg': '68.1084', 'mip_loss_avg': '1.8898', 'map_loss_avg': '285.5596', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 716, 'aap_loss_avg': '68.2400', 'mip_loss_avg': '1.8902', 'map_loss_avg': '285.6809', 'sp_loss_avg': '0.4812'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 717, 'aap_loss_avg': '68.0827', 'mip_loss_avg': '1.8914', 'map_loss_avg': '285.9506', 'sp_loss_avg': '0.4809'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 718, 'aap_loss_avg': '68.0833', 'mip_loss_avg': '1.8866', 'map_loss_avg': '285.7530', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 719, 'aap_loss_avg': '67.9659', 'mip_loss_avg': '1.8895', 'map_loss_avg': '285.6439', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 720, 'aap_loss_avg': '68.0180', 'mip_loss_avg': '1.8904', 'map_loss_avg': '286.1397', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 721, 'aap_loss_avg': '67.9343', 'mip_loss_avg': '1.8914', 'map_loss_avg': '285.1906', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 722, 'aap_loss_avg': '68.1350', 'mip_loss_avg': '1.8879', 'map_loss_avg': '285.7171', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 723, 'aap_loss_avg': '68.3016', 'mip_loss_avg': '1.8935', 'map_loss_avg': '285.7469', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 724, 'aap_loss_avg': '67.9282', 'mip_loss_avg': '1.9030', 'map_loss_avg': '286.7299', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 725, 'aap_loss_avg': '68.0797', 'mip_loss_avg': '1.8802', 'map_loss_avg': '284.4148', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 726, 'aap_loss_avg': '67.9256', 'mip_loss_avg': '1.8921', 'map_loss_avg': '286.6051', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 727, 'aap_loss_avg': '67.9265', 'mip_loss_avg': '1.8902', 'map_loss_avg': '285.2118', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 728, 'aap_loss_avg': '67.9650', 'mip_loss_avg': '1.8866', 'map_loss_avg': '285.5898', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 729, 'aap_loss_avg': '68.3057', 'mip_loss_avg': '1.8830', 'map_loss_avg': '284.6700', 'sp_loss_avg': '0.4802'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 730, 'aap_loss_avg': '68.0364', 'mip_loss_avg': '1.8913', 'map_loss_avg': '285.9085', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 731, 'aap_loss_avg': '68.1052', 'mip_loss_avg': '1.8892', 'map_loss_avg': '285.7306', 'sp_loss_avg': '0.4837'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 732, 'aap_loss_avg': '68.0099', 'mip_loss_avg': '1.8847', 'map_loss_avg': '285.5722', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 733, 'aap_loss_avg': '67.9405', 'mip_loss_avg': '1.8914', 'map_loss_avg': '285.1329', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 734, 'aap_loss_avg': '67.8734', 'mip_loss_avg': '1.8894', 'map_loss_avg': '285.8668', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 735, 'aap_loss_avg': '67.7009', 'mip_loss_avg': '1.8884', 'map_loss_avg': '285.4378', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 736, 'aap_loss_avg': '68.0064', 'mip_loss_avg': '1.8847', 'map_loss_avg': '284.0846', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 737, 'aap_loss_avg': '68.2753', 'mip_loss_avg': '1.8898', 'map_loss_avg': '286.8808', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 738, 'aap_loss_avg': '68.1976', 'mip_loss_avg': '1.8897', 'map_loss_avg': '285.0694', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 739, 'aap_loss_avg': '67.9288', 'mip_loss_avg': '1.8859', 'map_loss_avg': '284.5871', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 740, 'aap_loss_avg': '67.7544', 'mip_loss_avg': '1.8906', 'map_loss_avg': '285.9063', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 741, 'aap_loss_avg': '68.1735', 'mip_loss_avg': '1.8930', 'map_loss_avg': '285.5030', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 742, 'aap_loss_avg': '67.7050', 'mip_loss_avg': '1.8862', 'map_loss_avg': '284.9518', 'sp_loss_avg': '0.4801'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 743, 'aap_loss_avg': '67.9546', 'mip_loss_avg': '1.8920', 'map_loss_avg': '285.5222', 'sp_loss_avg': '0.4800'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 744, 'aap_loss_avg': '68.0608', 'mip_loss_avg': '1.8841', 'map_loss_avg': '284.5801', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 745, 'aap_loss_avg': '67.8503', 'mip_loss_avg': '1.8851', 'map_loss_avg': '284.4501', 'sp_loss_avg': '0.4804'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 746, 'aap_loss_avg': '67.8665', 'mip_loss_avg': '1.8938', 'map_loss_avg': '286.3937', 'sp_loss_avg': '0.4802'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 747, 'aap_loss_avg': '68.0710', 'mip_loss_avg': '1.8890', 'map_loss_avg': '284.6565', 'sp_loss_avg': '0.4812'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 748, 'aap_loss_avg': '67.8455', 'mip_loss_avg': '1.8863', 'map_loss_avg': '285.0512', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 749, 'aap_loss_avg': '67.8981', 'mip_loss_avg': '1.8900', 'map_loss_avg': '285.4148', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 750, 'aap_loss_avg': '68.0670', 'mip_loss_avg': '1.8775', 'map_loss_avg': '283.3591', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 751, 'aap_loss_avg': '67.9412', 'mip_loss_avg': '1.8881', 'map_loss_avg': '284.7343', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 752, 'aap_loss_avg': '68.2692', 'mip_loss_avg': '1.8866', 'map_loss_avg': '285.0897', 'sp_loss_avg': '0.4812'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 753, 'aap_loss_avg': '67.9549', 'mip_loss_avg': '1.8901', 'map_loss_avg': '285.3563', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 754, 'aap_loss_avg': '67.7833', 'mip_loss_avg': '1.8844', 'map_loss_avg': '284.9786', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 755, 'aap_loss_avg': '67.7520', 'mip_loss_avg': '1.8921', 'map_loss_avg': '286.0128', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 756, 'aap_loss_avg': '67.8766', 'mip_loss_avg': '1.8904', 'map_loss_avg': '285.0931', 'sp_loss_avg': '0.4805'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 757, 'aap_loss_avg': '67.8839', 'mip_loss_avg': '1.8869', 'map_loss_avg': '285.2602', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 758, 'aap_loss_avg': '68.1666', 'mip_loss_avg': '1.8801', 'map_loss_avg': '284.1760', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 759, 'aap_loss_avg': '67.9104', 'mip_loss_avg': '1.8881', 'map_loss_avg': '285.4034', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 760, 'aap_loss_avg': '67.8239', 'mip_loss_avg': '1.8875', 'map_loss_avg': '285.4618', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 761, 'aap_loss_avg': '68.0050', 'mip_loss_avg': '1.8849', 'map_loss_avg': '285.5591', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 762, 'aap_loss_avg': '68.0211', 'mip_loss_avg': '1.8871', 'map_loss_avg': '284.6198', 'sp_loss_avg': '0.4805'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 763, 'aap_loss_avg': '67.8395', 'mip_loss_avg': '1.8850', 'map_loss_avg': '284.4568', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 764, 'aap_loss_avg': '68.1550', 'mip_loss_avg': '1.8909', 'map_loss_avg': '285.6955', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 765, 'aap_loss_avg': '67.9870', 'mip_loss_avg': '1.8832', 'map_loss_avg': '284.5815', 'sp_loss_avg': '0.4801'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 766, 'aap_loss_avg': '67.9132', 'mip_loss_avg': '1.8901', 'map_loss_avg': '285.5831', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 767, 'aap_loss_avg': '67.8851', 'mip_loss_avg': '1.8883', 'map_loss_avg': '284.9346', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 768, 'aap_loss_avg': '67.8106', 'mip_loss_avg': '1.8912', 'map_loss_avg': '286.2481', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 769, 'aap_loss_avg': '67.9827', 'mip_loss_avg': '1.8852', 'map_loss_avg': '284.7388', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 770, 'aap_loss_avg': '67.7659', 'mip_loss_avg': '1.8865', 'map_loss_avg': '285.0078', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 771, 'aap_loss_avg': '67.9744', 'mip_loss_avg': '1.8794', 'map_loss_avg': '283.9850', 'sp_loss_avg': '0.4796'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 772, 'aap_loss_avg': '67.9083', 'mip_loss_avg': '1.8902', 'map_loss_avg': '285.2846', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 773, 'aap_loss_avg': '67.8568', 'mip_loss_avg': '1.8802', 'map_loss_avg': '284.2416', 'sp_loss_avg': '0.4797'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 774, 'aap_loss_avg': '67.8292', 'mip_loss_avg': '1.8898', 'map_loss_avg': '285.9024', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 775, 'aap_loss_avg': '68.1759', 'mip_loss_avg': '1.8899', 'map_loss_avg': '285.9263', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 776, 'aap_loss_avg': '67.8271', 'mip_loss_avg': '1.8845', 'map_loss_avg': '284.1429', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 777, 'aap_loss_avg': '67.9179', 'mip_loss_avg': '1.8883', 'map_loss_avg': '285.1713', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 778, 'aap_loss_avg': '67.7423', 'mip_loss_avg': '1.8992', 'map_loss_avg': '285.5619', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 779, 'aap_loss_avg': '67.9143', 'mip_loss_avg': '1.8907', 'map_loss_avg': '286.2059', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 780, 'aap_loss_avg': '67.8894', 'mip_loss_avg': '1.8839', 'map_loss_avg': '284.3848', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 781, 'aap_loss_avg': '68.0790', 'mip_loss_avg': '1.8848', 'map_loss_avg': '284.2692', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 782, 'aap_loss_avg': '67.8698', 'mip_loss_avg': '1.8801', 'map_loss_avg': '283.5386', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 783, 'aap_loss_avg': '67.7503', 'mip_loss_avg': '1.8919', 'map_loss_avg': '285.7229', 'sp_loss_avg': '0.4846'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 784, 'aap_loss_avg': '68.0970', 'mip_loss_avg': '1.8910', 'map_loss_avg': '285.8135', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 785, 'aap_loss_avg': '67.9277', 'mip_loss_avg': '1.8887', 'map_loss_avg': '284.7190', 'sp_loss_avg': '0.4854'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 786, 'aap_loss_avg': '67.7192', 'mip_loss_avg': '1.8948', 'map_loss_avg': '285.4070', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 787, 'aap_loss_avg': '67.7630', 'mip_loss_avg': '1.8983', 'map_loss_avg': '287.1052', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 788, 'aap_loss_avg': '67.8973', 'mip_loss_avg': '1.8911', 'map_loss_avg': '285.0394', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 789, 'aap_loss_avg': '67.7155', 'mip_loss_avg': '1.8888', 'map_loss_avg': '285.6199', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 790, 'aap_loss_avg': '67.6626', 'mip_loss_avg': '1.8849', 'map_loss_avg': '285.4204', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 791, 'aap_loss_avg': '67.7501', 'mip_loss_avg': '1.8874', 'map_loss_avg': '284.7833', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 792, 'aap_loss_avg': '67.8129', 'mip_loss_avg': '1.8881', 'map_loss_avg': '286.1264', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 793, 'aap_loss_avg': '67.9355', 'mip_loss_avg': '1.8859', 'map_loss_avg': '285.8547', 'sp_loss_avg': '0.4837'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 794, 'aap_loss_avg': '67.8087', 'mip_loss_avg': '1.8874', 'map_loss_avg': '284.9104', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 795, 'aap_loss_avg': '68.0038', 'mip_loss_avg': '1.8838', 'map_loss_avg': '284.6529', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 796, 'aap_loss_avg': '68.1007', 'mip_loss_avg': '1.8826', 'map_loss_avg': '284.5951', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 797, 'aap_loss_avg': '68.1175', 'mip_loss_avg': '1.8724', 'map_loss_avg': '283.9471', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 798, 'aap_loss_avg': '67.9076', 'mip_loss_avg': '1.8853', 'map_loss_avg': '284.6555', 'sp_loss_avg': '0.4797'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 799, 'aap_loss_avg': '67.6672', 'mip_loss_avg': '1.8903', 'map_loss_avg': '285.3672', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 800, 'aap_loss_avg': '68.2378', 'mip_loss_avg': '1.8694', 'map_loss_avg': '283.1817', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 801, 'aap_loss_avg': '67.8976', 'mip_loss_avg': '1.8873', 'map_loss_avg': '284.9669', 'sp_loss_avg': '0.4847'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 802, 'aap_loss_avg': '67.9663', 'mip_loss_avg': '1.8920', 'map_loss_avg': '285.2724', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 803, 'aap_loss_avg': '67.9924', 'mip_loss_avg': '1.8846', 'map_loss_avg': '284.5440', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 804, 'aap_loss_avg': '67.9105', 'mip_loss_avg': '1.8803', 'map_loss_avg': '284.2388', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 805, 'aap_loss_avg': '67.7415', 'mip_loss_avg': '1.8810', 'map_loss_avg': '283.6903', 'sp_loss_avg': '0.4808'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 806, 'aap_loss_avg': '67.9034', 'mip_loss_avg': '1.8878', 'map_loss_avg': '284.7396', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 807, 'aap_loss_avg': '67.5768', 'mip_loss_avg': '1.8881', 'map_loss_avg': '284.8468', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 808, 'aap_loss_avg': '67.8398', 'mip_loss_avg': '1.8836', 'map_loss_avg': '284.8369', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 809, 'aap_loss_avg': '67.5490', 'mip_loss_avg': '1.8909', 'map_loss_avg': '285.3727', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 810, 'aap_loss_avg': '68.0762', 'mip_loss_avg': '1.8797', 'map_loss_avg': '284.0138', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 811, 'aap_loss_avg': '67.7502', 'mip_loss_avg': '1.8849', 'map_loss_avg': '284.5912', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 812, 'aap_loss_avg': '67.8575', 'mip_loss_avg': '1.8933', 'map_loss_avg': '285.4046', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 813, 'aap_loss_avg': '67.7662', 'mip_loss_avg': '1.8894', 'map_loss_avg': '285.9040', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 814, 'aap_loss_avg': '67.6994', 'mip_loss_avg': '1.8887', 'map_loss_avg': '286.0665', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 815, 'aap_loss_avg': '67.8529', 'mip_loss_avg': '1.8872', 'map_loss_avg': '284.9964', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 816, 'aap_loss_avg': '67.7308', 'mip_loss_avg': '1.8906', 'map_loss_avg': '285.7423', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 817, 'aap_loss_avg': '67.6827', 'mip_loss_avg': '1.8863', 'map_loss_avg': '284.7828', 'sp_loss_avg': '0.4845'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 818, 'aap_loss_avg': '67.7747', 'mip_loss_avg': '1.8796', 'map_loss_avg': '283.9396', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 819, 'aap_loss_avg': '67.9719', 'mip_loss_avg': '1.8843', 'map_loss_avg': '285.6772', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 820, 'aap_loss_avg': '67.6297', 'mip_loss_avg': '1.8828', 'map_loss_avg': '284.3962', 'sp_loss_avg': '0.4798'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 821, 'aap_loss_avg': '67.8033', 'mip_loss_avg': '1.8871', 'map_loss_avg': '284.9455', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 822, 'aap_loss_avg': '67.7173', 'mip_loss_avg': '1.8879', 'map_loss_avg': '285.6159', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 823, 'aap_loss_avg': '67.6040', 'mip_loss_avg': '1.8844', 'map_loss_avg': '285.0816', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 824, 'aap_loss_avg': '67.8068', 'mip_loss_avg': '1.8868', 'map_loss_avg': '285.6093', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 825, 'aap_loss_avg': '67.7729', 'mip_loss_avg': '1.8939', 'map_loss_avg': '285.2914', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 826, 'aap_loss_avg': '67.8020', 'mip_loss_avg': '1.8901', 'map_loss_avg': '285.4643', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 827, 'aap_loss_avg': '67.8974', 'mip_loss_avg': '1.8885', 'map_loss_avg': '285.4311', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 828, 'aap_loss_avg': '67.6811', 'mip_loss_avg': '1.8823', 'map_loss_avg': '284.2624', 'sp_loss_avg': '0.4800'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 829, 'aap_loss_avg': '67.8153', 'mip_loss_avg': '1.8837', 'map_loss_avg': '283.9786', 'sp_loss_avg': '0.4851'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 830, 'aap_loss_avg': '68.0645', 'mip_loss_avg': '1.8865', 'map_loss_avg': '285.3425', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 831, 'aap_loss_avg': '67.7223', 'mip_loss_avg': '1.8874', 'map_loss_avg': '284.4088', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 832, 'aap_loss_avg': '67.6097', 'mip_loss_avg': '1.8893', 'map_loss_avg': '285.6320', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 833, 'aap_loss_avg': '67.8206', 'mip_loss_avg': '1.8856', 'map_loss_avg': '284.8201', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 834, 'aap_loss_avg': '67.8720', 'mip_loss_avg': '1.8897', 'map_loss_avg': '285.1937', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 835, 'aap_loss_avg': '67.9826', 'mip_loss_avg': '1.8816', 'map_loss_avg': '284.9836', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 836, 'aap_loss_avg': '67.8559', 'mip_loss_avg': '1.8812', 'map_loss_avg': '284.7276', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 837, 'aap_loss_avg': '67.8042', 'mip_loss_avg': '1.8875', 'map_loss_avg': '285.7750', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 838, 'aap_loss_avg': '67.7937', 'mip_loss_avg': '1.8953', 'map_loss_avg': '285.5439', 'sp_loss_avg': '0.4812'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 839, 'aap_loss_avg': '67.7218', 'mip_loss_avg': '1.8870', 'map_loss_avg': '285.1997', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 840, 'aap_loss_avg': '67.6573', 'mip_loss_avg': '1.8860', 'map_loss_avg': '285.3034', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 841, 'aap_loss_avg': '67.8956', 'mip_loss_avg': '1.8881', 'map_loss_avg': '284.7773', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 842, 'aap_loss_avg': '67.7167', 'mip_loss_avg': '1.8883', 'map_loss_avg': '284.6923', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 843, 'aap_loss_avg': '67.8820', 'mip_loss_avg': '1.8886', 'map_loss_avg': '284.1203', 'sp_loss_avg': '0.4805'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 844, 'aap_loss_avg': '67.4728', 'mip_loss_avg': '1.8808', 'map_loss_avg': '284.3326', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 845, 'aap_loss_avg': '67.9659', 'mip_loss_avg': '1.8877', 'map_loss_avg': '284.9667', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 846, 'aap_loss_avg': '67.8948', 'mip_loss_avg': '1.8885', 'map_loss_avg': '285.0982', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 847, 'aap_loss_avg': '67.6437', 'mip_loss_avg': '1.8858', 'map_loss_avg': '285.3484', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 848, 'aap_loss_avg': '67.6060', 'mip_loss_avg': '1.8835', 'map_loss_avg': '283.3379', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 849, 'aap_loss_avg': '67.8175', 'mip_loss_avg': '1.8915', 'map_loss_avg': '285.5188', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 850, 'aap_loss_avg': '67.8578', 'mip_loss_avg': '1.8805', 'map_loss_avg': '284.7458', 'sp_loss_avg': '0.4798'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 851, 'aap_loss_avg': '67.7312', 'mip_loss_avg': '1.8814', 'map_loss_avg': '284.0044', 'sp_loss_avg': '0.4797'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 852, 'aap_loss_avg': '67.8133', 'mip_loss_avg': '1.8820', 'map_loss_avg': '283.9712', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 853, 'aap_loss_avg': '67.6418', 'mip_loss_avg': '1.8882', 'map_loss_avg': '286.0584', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 854, 'aap_loss_avg': '67.7092', 'mip_loss_avg': '1.8833', 'map_loss_avg': '284.6771', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 855, 'aap_loss_avg': '67.8104', 'mip_loss_avg': '1.8853', 'map_loss_avg': '284.1001', 'sp_loss_avg': '0.4836'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 856, 'aap_loss_avg': '67.9016', 'mip_loss_avg': '1.8874', 'map_loss_avg': '284.2228', 'sp_loss_avg': '0.4842'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 857, 'aap_loss_avg': '68.0708', 'mip_loss_avg': '1.8787', 'map_loss_avg': '283.9616', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 858, 'aap_loss_avg': '67.6501', 'mip_loss_avg': '1.8830', 'map_loss_avg': '284.3940', 'sp_loss_avg': '0.4803'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 859, 'aap_loss_avg': '67.8955', 'mip_loss_avg': '1.8958', 'map_loss_avg': '285.4415', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 860, 'aap_loss_avg': '67.7906', 'mip_loss_avg': '1.8798', 'map_loss_avg': '282.9712', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 861, 'aap_loss_avg': '67.8108', 'mip_loss_avg': '1.8811', 'map_loss_avg': '283.8723', 'sp_loss_avg': '0.4864'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 862, 'aap_loss_avg': '67.8420', 'mip_loss_avg': '1.8923', 'map_loss_avg': '285.3532', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 863, 'aap_loss_avg': '67.9537', 'mip_loss_avg': '1.8815', 'map_loss_avg': '284.4522', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 864, 'aap_loss_avg': '67.8656', 'mip_loss_avg': '1.8841', 'map_loss_avg': '285.0022', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 865, 'aap_loss_avg': '67.5188', 'mip_loss_avg': '1.8908', 'map_loss_avg': '285.8700', 'sp_loss_avg': '0.4839'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 866, 'aap_loss_avg': '68.0418', 'mip_loss_avg': '1.8726', 'map_loss_avg': '283.5611', 'sp_loss_avg': '0.4803'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 867, 'aap_loss_avg': '67.8915', 'mip_loss_avg': '1.8962', 'map_loss_avg': '286.2850', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 868, 'aap_loss_avg': '67.5595', 'mip_loss_avg': '1.8909', 'map_loss_avg': '284.6809', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 869, 'aap_loss_avg': '67.5442', 'mip_loss_avg': '1.8892', 'map_loss_avg': '285.5602', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 870, 'aap_loss_avg': '67.6819', 'mip_loss_avg': '1.8905', 'map_loss_avg': '285.9500', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 871, 'aap_loss_avg': '67.6972', 'mip_loss_avg': '1.8896', 'map_loss_avg': '285.2820', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 872, 'aap_loss_avg': '67.8746', 'mip_loss_avg': '1.8920', 'map_loss_avg': '285.4967', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 873, 'aap_loss_avg': '68.0089', 'mip_loss_avg': '1.8844', 'map_loss_avg': '284.5907', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 874, 'aap_loss_avg': '67.8230', 'mip_loss_avg': '1.8909', 'map_loss_avg': '285.6491', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 875, 'aap_loss_avg': '67.7010', 'mip_loss_avg': '1.8899', 'map_loss_avg': '284.6654', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 876, 'aap_loss_avg': '67.8729', 'mip_loss_avg': '1.8895', 'map_loss_avg': '284.3519', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 877, 'aap_loss_avg': '67.9639', 'mip_loss_avg': '1.8908', 'map_loss_avg': '285.0371', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 878, 'aap_loss_avg': '67.4152', 'mip_loss_avg': '1.8927', 'map_loss_avg': '286.2049', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 879, 'aap_loss_avg': '67.7103', 'mip_loss_avg': '1.8761', 'map_loss_avg': '284.2113', 'sp_loss_avg': '0.4802'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 880, 'aap_loss_avg': '67.5186', 'mip_loss_avg': '1.8896', 'map_loss_avg': '285.8593', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 881, 'aap_loss_avg': '67.7430', 'mip_loss_avg': '1.8804', 'map_loss_avg': '284.1576', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 882, 'aap_loss_avg': '67.8001', 'mip_loss_avg': '1.8883', 'map_loss_avg': '284.7250', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 883, 'aap_loss_avg': '67.7698', 'mip_loss_avg': '1.8855', 'map_loss_avg': '284.6191', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 884, 'aap_loss_avg': '67.5207', 'mip_loss_avg': '1.8903', 'map_loss_avg': '285.3479', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 885, 'aap_loss_avg': '67.7762', 'mip_loss_avg': '1.8746', 'map_loss_avg': '283.4713', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 886, 'aap_loss_avg': '67.5729', 'mip_loss_avg': '1.8850', 'map_loss_avg': '284.8007', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 887, 'aap_loss_avg': '67.7279', 'mip_loss_avg': '1.8923', 'map_loss_avg': '284.5332', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 888, 'aap_loss_avg': '67.5152', 'mip_loss_avg': '1.8843', 'map_loss_avg': '284.4404', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 889, 'aap_loss_avg': '67.7176', 'mip_loss_avg': '1.8935', 'map_loss_avg': '285.6310', 'sp_loss_avg': '0.4834'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 890, 'aap_loss_avg': '67.9975', 'mip_loss_avg': '1.8852', 'map_loss_avg': '283.9584', 'sp_loss_avg': '0.4794'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 891, 'aap_loss_avg': '67.6775', 'mip_loss_avg': '1.8833', 'map_loss_avg': '284.2684', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 892, 'aap_loss_avg': '67.6615', 'mip_loss_avg': '1.8862', 'map_loss_avg': '284.8522', 'sp_loss_avg': '0.4804'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 893, 'aap_loss_avg': '67.6984', 'mip_loss_avg': '1.8960', 'map_loss_avg': '286.1011', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 894, 'aap_loss_avg': '67.6980', 'mip_loss_avg': '1.8897', 'map_loss_avg': '284.8979', 'sp_loss_avg': '0.4830'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 895, 'aap_loss_avg': '67.6399', 'mip_loss_avg': '1.8829', 'map_loss_avg': '284.4659', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 896, 'aap_loss_avg': '67.5291', 'mip_loss_avg': '1.8816', 'map_loss_avg': '284.8791', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 897, 'aap_loss_avg': '67.8068', 'mip_loss_avg': '1.8963', 'map_loss_avg': '285.7276', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 898, 'aap_loss_avg': '67.6409', 'mip_loss_avg': '1.8936', 'map_loss_avg': '285.3456', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 899, 'aap_loss_avg': '67.7178', 'mip_loss_avg': '1.8792', 'map_loss_avg': '284.4014', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 900, 'aap_loss_avg': '67.6513', 'mip_loss_avg': '1.8856', 'map_loss_avg': '284.5979', 'sp_loss_avg': '0.4812'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 901, 'aap_loss_avg': '67.8573', 'mip_loss_avg': '1.8932', 'map_loss_avg': '286.2131', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 902, 'aap_loss_avg': '67.9202', 'mip_loss_avg': '1.8816', 'map_loss_avg': '283.7798', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 903, 'aap_loss_avg': '67.8821', 'mip_loss_avg': '1.8902', 'map_loss_avg': '285.3948', 'sp_loss_avg': '0.4803'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 904, 'aap_loss_avg': '67.6720', 'mip_loss_avg': '1.8893', 'map_loss_avg': '285.2905', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 905, 'aap_loss_avg': '67.8340', 'mip_loss_avg': '1.8797', 'map_loss_avg': '284.5023', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 906, 'aap_loss_avg': '67.7274', 'mip_loss_avg': '1.8922', 'map_loss_avg': '285.2803', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 907, 'aap_loss_avg': '67.7968', 'mip_loss_avg': '1.8852', 'map_loss_avg': '285.8637', 'sp_loss_avg': '0.4841'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 908, 'aap_loss_avg': '67.7773', 'mip_loss_avg': '1.8834', 'map_loss_avg': '283.7060', 'sp_loss_avg': '0.4808'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 909, 'aap_loss_avg': '67.8051', 'mip_loss_avg': '1.8833', 'map_loss_avg': '285.1644', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 910, 'aap_loss_avg': '67.5598', 'mip_loss_avg': '1.8960', 'map_loss_avg': '285.9969', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 911, 'aap_loss_avg': '67.6394', 'mip_loss_avg': '1.8835', 'map_loss_avg': '284.2388', 'sp_loss_avg': '0.4801'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 912, 'aap_loss_avg': '67.5799', 'mip_loss_avg': '1.8878', 'map_loss_avg': '284.7325', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 913, 'aap_loss_avg': '67.7317', 'mip_loss_avg': '1.8916', 'map_loss_avg': '286.1252', 'sp_loss_avg': '0.4808'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 914, 'aap_loss_avg': '67.5315', 'mip_loss_avg': '1.8942', 'map_loss_avg': '286.5255', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 915, 'aap_loss_avg': '67.8204', 'mip_loss_avg': '1.8957', 'map_loss_avg': '285.9721', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 916, 'aap_loss_avg': '67.7061', 'mip_loss_avg': '1.8820', 'map_loss_avg': '283.9593', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 917, 'aap_loss_avg': '67.7051', 'mip_loss_avg': '1.8859', 'map_loss_avg': '284.5565', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 918, 'aap_loss_avg': '67.7775', 'mip_loss_avg': '1.8844', 'map_loss_avg': '283.2906', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 919, 'aap_loss_avg': '67.5418', 'mip_loss_avg': '1.8898', 'map_loss_avg': '284.6196', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 920, 'aap_loss_avg': '67.3889', 'mip_loss_avg': '1.8904', 'map_loss_avg': '285.6556', 'sp_loss_avg': '0.4797'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 921, 'aap_loss_avg': '67.8046', 'mip_loss_avg': '1.8877', 'map_loss_avg': '285.2183', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 922, 'aap_loss_avg': '67.9437', 'mip_loss_avg': '1.8838', 'map_loss_avg': '284.3927', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 923, 'aap_loss_avg': '67.7292', 'mip_loss_avg': '1.8827', 'map_loss_avg': '283.7988', 'sp_loss_avg': '0.4812'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 924, 'aap_loss_avg': '67.6214', 'mip_loss_avg': '1.8927', 'map_loss_avg': '285.3142', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 925, 'aap_loss_avg': '67.8694', 'mip_loss_avg': '1.8840', 'map_loss_avg': '284.3911', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 926, 'aap_loss_avg': '67.8461', 'mip_loss_avg': '1.8742', 'map_loss_avg': '283.0912', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 927, 'aap_loss_avg': '67.7841', 'mip_loss_avg': '1.8876', 'map_loss_avg': '284.8588', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 928, 'aap_loss_avg': '67.7045', 'mip_loss_avg': '1.8822', 'map_loss_avg': '283.3462', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 929, 'aap_loss_avg': '67.5950', 'mip_loss_avg': '1.8912', 'map_loss_avg': '286.7787', 'sp_loss_avg': '0.4792'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 930, 'aap_loss_avg': '67.9787', 'mip_loss_avg': '1.8783', 'map_loss_avg': '283.2799', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 931, 'aap_loss_avg': '67.7449', 'mip_loss_avg': '1.8879', 'map_loss_avg': '284.8290', 'sp_loss_avg': '0.4829'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 932, 'aap_loss_avg': '67.8119', 'mip_loss_avg': '1.8879', 'map_loss_avg': '284.9850', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 933, 'aap_loss_avg': '68.0212', 'mip_loss_avg': '1.8879', 'map_loss_avg': '285.5082', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 934, 'aap_loss_avg': '67.8731', 'mip_loss_avg': '1.8903', 'map_loss_avg': '285.6223', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 935, 'aap_loss_avg': '67.9156', 'mip_loss_avg': '1.8899', 'map_loss_avg': '284.9862', 'sp_loss_avg': '0.4803'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 936, 'aap_loss_avg': '67.8008', 'mip_loss_avg': '1.8857', 'map_loss_avg': '284.6393', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 937, 'aap_loss_avg': '68.0115', 'mip_loss_avg': '1.8798', 'map_loss_avg': '283.4132', 'sp_loss_avg': '0.4801'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 938, 'aap_loss_avg': '67.7297', 'mip_loss_avg': '1.8917', 'map_loss_avg': '284.7103', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 939, 'aap_loss_avg': '67.8965', 'mip_loss_avg': '1.8826', 'map_loss_avg': '284.5687', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 940, 'aap_loss_avg': '67.9585', 'mip_loss_avg': '1.8830', 'map_loss_avg': '283.8598', 'sp_loss_avg': '0.4810'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 941, 'aap_loss_avg': '67.6916', 'mip_loss_avg': '1.8875', 'map_loss_avg': '284.5412', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 942, 'aap_loss_avg': '67.8712', 'mip_loss_avg': '1.8909', 'map_loss_avg': '284.9699', 'sp_loss_avg': '0.4809'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 943, 'aap_loss_avg': '67.9099', 'mip_loss_avg': '1.8834', 'map_loss_avg': '283.2888', 'sp_loss_avg': '0.4812'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 944, 'aap_loss_avg': '67.7006', 'mip_loss_avg': '1.8874', 'map_loss_avg': '285.3807', 'sp_loss_avg': '0.4814'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 945, 'aap_loss_avg': '67.7399', 'mip_loss_avg': '1.8948', 'map_loss_avg': '285.4601', 'sp_loss_avg': '0.4809'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 946, 'aap_loss_avg': '67.7907', 'mip_loss_avg': '1.8889', 'map_loss_avg': '284.8011', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 947, 'aap_loss_avg': '67.9896', 'mip_loss_avg': '1.8816', 'map_loss_avg': '284.7911', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 948, 'aap_loss_avg': '68.1023', 'mip_loss_avg': '1.8820', 'map_loss_avg': '283.6054', 'sp_loss_avg': '0.4811'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 949, 'aap_loss_avg': '67.8597', 'mip_loss_avg': '1.8883', 'map_loss_avg': '285.5233', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 950, 'aap_loss_avg': '67.7286', 'mip_loss_avg': '1.8894', 'map_loss_avg': '284.2705', 'sp_loss_avg': '0.4805'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 951, 'aap_loss_avg': '67.7083', 'mip_loss_avg': '1.8828', 'map_loss_avg': '284.2675', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 952, 'aap_loss_avg': '67.6773', 'mip_loss_avg': '1.8904', 'map_loss_avg': '285.2525', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 953, 'aap_loss_avg': '67.9293', 'mip_loss_avg': '1.8797', 'map_loss_avg': '283.1708', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 954, 'aap_loss_avg': '67.9834', 'mip_loss_avg': '1.8738', 'map_loss_avg': '283.6380', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 955, 'aap_loss_avg': '67.5048', 'mip_loss_avg': '1.8905', 'map_loss_avg': '285.1315', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 956, 'aap_loss_avg': '67.7317', 'mip_loss_avg': '1.8858', 'map_loss_avg': '284.8675', 'sp_loss_avg': '0.4813'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 957, 'aap_loss_avg': '67.8562', 'mip_loss_avg': '1.8923', 'map_loss_avg': '285.3531', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 958, 'aap_loss_avg': '67.8891', 'mip_loss_avg': '1.8886', 'map_loss_avg': '284.6813', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 959, 'aap_loss_avg': '67.8200', 'mip_loss_avg': '1.8823', 'map_loss_avg': '284.0756', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 960, 'aap_loss_avg': '67.6547', 'mip_loss_avg': '1.8854', 'map_loss_avg': '283.7433', 'sp_loss_avg': '0.4816'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 961, 'aap_loss_avg': '67.7383', 'mip_loss_avg': '1.8880', 'map_loss_avg': '284.6213', 'sp_loss_avg': '0.4831'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 962, 'aap_loss_avg': '67.8735', 'mip_loss_avg': '1.8899', 'map_loss_avg': '285.2032', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 963, 'aap_loss_avg': '67.7002', 'mip_loss_avg': '1.8850', 'map_loss_avg': '284.6666', 'sp_loss_avg': '0.4823'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 964, 'aap_loss_avg': '67.8938', 'mip_loss_avg': '1.8784', 'map_loss_avg': '283.3647', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 965, 'aap_loss_avg': '67.7591', 'mip_loss_avg': '1.8810', 'map_loss_avg': '284.0776', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 966, 'aap_loss_avg': '67.8419', 'mip_loss_avg': '1.8862', 'map_loss_avg': '284.3112', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 967, 'aap_loss_avg': '67.9097', 'mip_loss_avg': '1.8858', 'map_loss_avg': '285.0739', 'sp_loss_avg': '0.4824'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 968, 'aap_loss_avg': '67.8437', 'mip_loss_avg': '1.8853', 'map_loss_avg': '284.1699', 'sp_loss_avg': '0.4838'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 969, 'aap_loss_avg': '67.9074', 'mip_loss_avg': '1.8760', 'map_loss_avg': '283.4328', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 970, 'aap_loss_avg': '67.7423', 'mip_loss_avg': '1.8843', 'map_loss_avg': '284.5989', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 971, 'aap_loss_avg': '67.7247', 'mip_loss_avg': '1.8924', 'map_loss_avg': '285.0035', 'sp_loss_avg': '0.4828'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 972, 'aap_loss_avg': '67.8164', 'mip_loss_avg': '1.8809', 'map_loss_avg': '283.8705', 'sp_loss_avg': '0.4821'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 973, 'aap_loss_avg': '68.0646', 'mip_loss_avg': '1.8833', 'map_loss_avg': '283.8092', 'sp_loss_avg': '0.4843'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 974, 'aap_loss_avg': '67.9124', 'mip_loss_avg': '1.8820', 'map_loss_avg': '284.0888', 'sp_loss_avg': '0.4833'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 975, 'aap_loss_avg': '67.8915', 'mip_loss_avg': '1.8883', 'map_loss_avg': '284.8078', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 976, 'aap_loss_avg': '68.0366', 'mip_loss_avg': '1.8804', 'map_loss_avg': '284.3178', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 977, 'aap_loss_avg': '67.7396', 'mip_loss_avg': '1.8894', 'map_loss_avg': '284.6636', 'sp_loss_avg': '0.4820'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 978, 'aap_loss_avg': '67.9359', 'mip_loss_avg': '1.8855', 'map_loss_avg': '284.2268', 'sp_loss_avg': '0.4819'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 979, 'aap_loss_avg': '67.7052', 'mip_loss_avg': '1.8908', 'map_loss_avg': '284.6888', 'sp_loss_avg': '0.4809'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 980, 'aap_loss_avg': '67.8295', 'mip_loss_avg': '1.8870', 'map_loss_avg': '284.6390', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 981, 'aap_loss_avg': '67.8807', 'mip_loss_avg': '1.8852', 'map_loss_avg': '283.9930', 'sp_loss_avg': '0.4809'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 982, 'aap_loss_avg': '67.8515', 'mip_loss_avg': '1.8850', 'map_loss_avg': '284.0890', 'sp_loss_avg': '0.4825'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 983, 'aap_loss_avg': '68.0316', 'mip_loss_avg': '1.8857', 'map_loss_avg': '285.2166', 'sp_loss_avg': '0.4818'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 984, 'aap_loss_avg': '67.9102', 'mip_loss_avg': '1.8909', 'map_loss_avg': '284.7186', 'sp_loss_avg': '0.4837'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 985, 'aap_loss_avg': '67.8101', 'mip_loss_avg': '1.8809', 'map_loss_avg': '284.5483', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 986, 'aap_loss_avg': '67.7490', 'mip_loss_avg': '1.8817', 'map_loss_avg': '284.1220', 'sp_loss_avg': '0.4844'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 987, 'aap_loss_avg': '67.8825', 'mip_loss_avg': '1.8955', 'map_loss_avg': '285.6501', 'sp_loss_avg': '0.4808'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 988, 'aap_loss_avg': '67.9155', 'mip_loss_avg': '1.8853', 'map_loss_avg': '284.0406', 'sp_loss_avg': '0.4815'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 989, 'aap_loss_avg': '67.6424', 'mip_loss_avg': '1.8945', 'map_loss_avg': '285.5701', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 990, 'aap_loss_avg': '67.6652', 'mip_loss_avg': '1.8889', 'map_loss_avg': '284.9389', 'sp_loss_avg': '0.4835'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 991, 'aap_loss_avg': '67.6275', 'mip_loss_avg': '1.8902', 'map_loss_avg': '284.5396', 'sp_loss_avg': '0.4817'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 992, 'aap_loss_avg': '67.9201', 'mip_loss_avg': '1.8782', 'map_loss_avg': '283.1368', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 993, 'aap_loss_avg': '67.9115', 'mip_loss_avg': '1.8860', 'map_loss_avg': '284.5115', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 994, 'aap_loss_avg': '67.9485', 'mip_loss_avg': '1.8777', 'map_loss_avg': '282.2106', 'sp_loss_avg': '0.4822'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 995, 'aap_loss_avg': '67.8133', 'mip_loss_avg': '1.8869', 'map_loss_avg': '285.1083', 'sp_loss_avg': '0.4826'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 996, 'aap_loss_avg': '67.8852', 'mip_loss_avg': '1.8889', 'map_loss_avg': '284.5909', 'sp_loss_avg': '0.4806'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 997, 'aap_loss_avg': '67.7579', 'mip_loss_avg': '1.8867', 'map_loss_avg': '284.0050', 'sp_loss_avg': '0.4827'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 998, 'aap_loss_avg': '68.0158', 'mip_loss_avg': '1.8860', 'map_loss_avg': '284.2975', 'sp_loss_avg': '0.4832'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 999, 'aap_loss_avg': '67.8910', 'mip_loss_avg': '1.8862', 'map_loss_avg': '284.3817', 'sp_loss_avg': '0.4830'}

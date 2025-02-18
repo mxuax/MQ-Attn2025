@@ -1,0 +1,149 @@
+
+                  'Ori-GRU4Rec': lambda: args_change(args, 'CE', 'GRU4Rec'), 
+                  'Our-GRU4Rec': lambda: args_change(args, 'CCE', 'GRU4Rec'), 
+                  'Ori-SRGNN': lambda: args_change(args, 'CE', 'Ori-SRGNN'),
+                  'Our-SRGNN': lambda: args_change(args, 'CCE', 'SRGNN'),
+        Ori-SASRec full metric: {'Epoch': 19, 'HIT@5': '0.0266', 'NDCG@5': '0.0182', 'HIT@10': '0.0394', 'NDCG@10': '0.0223', 'HIT@20': '0.0569', 'NDCG@20': '0.0267'}
+({'epoch': 19, 'rec_avg_loss': '1.05415225', 'rec_cur_loss': '1.02927244'}, 1.054152250289917)
+
+Our-SASRec full metric: {'Epoch': 91, 'HIT@5': '0.0376', 'NDCG@5': '0.0265', 'HIT@10': '0.0541', 'NDCG@10': '0.0320', 'HIT@20': '0.0927', 'NDCG@20': '0.0415'}
+({'epoch': 91, 'rec_avg_loss': '5.27774582', 'rec_cur_loss': '5.37514210'}, 5.2777458190917965)
+
+Que-Ori-SASRec full metric: {'Epoch': 89, 'HIT@5': '0.0422', 'NDCG@5': '0.0314', 'HIT@10': '0.0633', 'NDCG@10': '0.0383', 'HIT@20': '0.0853', 'NDCG@20': '0.0438'}
+({'epoch': 89, 'rec_avg_loss': '0.58637289', 'rec_cur_loss': '0.59425187'}, 0.5863728880882263)
+
+Que-Our-SASRec full metric: {'Epoch': 60, 'HIT@5': '0.0394', 'NDCG@5': '0.0277', 'HIT@10': '0.0569', 'NDCG@10': '0.0333', 'HIT@20': '0.0817', 'NDCG@20': '0.0394'}
+({'epoch': 60, 'rec_avg_loss': '5.84146881', 'rec_cur_loss': '5.80109501'}, 5.841468811035156)
+
+Ori-S3Rec full metric: {'Epoch': 46, 'HIT@5': '0.0404', 'NDCG@5': '0.0245', 'HIT@10': '0.0688', 'NDCG@10': '0.0335', 'HIT@20': '0.1193', 'NDCG@20': '0.0463'}
+({'epoch': 46, 'rec_avg_loss': '0.71578448', 'rec_cur_loss': '0.74510610'}, 0.7157844781875611)
+
+Our-S3Rec full metric: {'Epoch': 49, 'HIT@5': '0.0431', 'NDCG@5': '0.0261', 'HIT@10': '0.0743', 'NDCG@10': '0.0359', 'HIT@20': '0.1248', 'NDCG@20': '0.0485'}
+({'epoch': 49, 'rec_avg_loss': '6.28763933', 'rec_cur_loss': '6.24287605'}, 6.287639331817627)
+
+Que-Ori-S3Rec_1_64 full metric: {'Epoch': 19, 'HIT@5': '0.0266', 'NDCG@5': '0.0182', 'HIT@10': '0.0394', 'NDCG@10': '0.0223', 'HIT@20': '0.0569', 'NDCG@20': '0.0267'}
+({'epoch': 19, 'rec_avg_loss': '1.05415225', 'rec_cur_loss': '1.02927244'}, 1.054152250289917)
+
+Que-Ori-S3Rec_1_64 full metric: {'Epoch': 59, 'HIT@5': '0.0394', 'NDCG@5': '0.0243', 'HIT@10': '0.0725', 'NDCG@10': '0.0349', 'HIT@20': '0.1211', 'NDCG@20': '0.0472'}
+({'epoch': 59, 'rec_avg_loss': '0.69232321', 'rec_cur_loss': '0.70171946'}, 0.6923232078552246)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 76, 'HIT@5': '0.0541', 'NDCG@5': '0.0305', 'HIT@10': '0.0890', 'NDCG@10': '0.0418', 'HIT@20': '0.1422', 'NDCG@20': '0.0551'}
+({'epoch': 76, 'rec_avg_loss': '6.10790472', 'rec_cur_loss': '5.94069576'}, 6.107904720306396)
+
+Que-Ori-S3Rec_5_64 full metric: {'Epoch': 47, 'HIT@5': '0.0248', 'NDCG@5': '0.0131', 'HIT@10': '0.0505', 'NDCG@10': '0.0215', 'HIT@20': '0.1046', 'NDCG@20': '0.0352'}
+({'epoch': 47, 'rec_avg_loss': '0.54325925', 'rec_cur_loss': '0.59177208'}, 0.5432592511177063)
+
+Que-Our-S3Rec_5_64 full metric: {'Epoch': 50, 'HIT@5': '0.0321', 'NDCG@5': '0.0224', 'HIT@10': '0.0550', 'NDCG@10': '0.0298', 'HIT@20': '0.0945', 'NDCG@20': '0.0397'}
+({'epoch': 50, 'rec_avg_loss': '5.38464594', 'rec_cur_loss': '5.37221003'}, 5.384645938873291)
+
+Que-Ori-S3Rec_1_64 full metric: {'Epoch': 59, 'HIT@5': '0.0394', 'NDCG@5': '0.0243', 'HIT@10': '0.0725', 'NDCG@10': '0.0349', 'HIT@20': '0.1211', 'NDCG@20': '0.0472'}
+({'epoch': 59, 'rec_avg_loss': '0.69232321', 'rec_cur_loss': '0.70171946'}, 0.6923232078552246)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 76, 'HIT@5': '0.0541', 'NDCG@5': '0.0305', 'HIT@10': '0.0890', 'NDCG@10': '0.0418', 'HIT@20': '0.1422', 'NDCG@20': '0.0551'}
+({'epoch': 76, 'rec_avg_loss': '6.10790472', 'rec_cur_loss': '5.94069576'}, 6.107904720306396)
+
+Que-Ori-S3Rec_5_64 full metric: {'Epoch': 10, 'HIT@5': '0.0119', 'NDCG@5': '0.0078', 'HIT@10': '0.0266', 'NDCG@10': '0.0126', 'HIT@20': '0.0523', 'NDCG@20': '0.0190'}
+({'epoch': 10, 'rec_avg_loss': '1.00180789', 'rec_cur_loss': '1.00535369'}, 1.0018078923225402)
+
+Que-Ori-S3Rec_1_64 full metric: {'Epoch': 59, 'HIT@5': '0.0394', 'NDCG@5': '0.0243', 'HIT@10': '0.0725', 'NDCG@10': '0.0349', 'HIT@20': '0.1211', 'NDCG@20': '0.0472'}
+({'epoch': 59, 'rec_avg_loss': '0.69232321', 'rec_cur_loss': '0.70171946'}, 0.6923232078552246)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 76, 'HIT@5': '0.0541', 'NDCG@5': '0.0305', 'HIT@10': '0.0890', 'NDCG@10': '0.0418', 'HIT@20': '0.1422', 'NDCG@20': '0.0551'}
+({'epoch': 76, 'rec_avg_loss': '6.10790472', 'rec_cur_loss': '5.94069576'}, 6.107904720306396)
+
+Que-Ori-S3Rec_5_64 full metric: {'Epoch': 10, 'HIT@5': '0.0119', 'NDCG@5': '0.0078', 'HIT@10': '0.0266', 'NDCG@10': '0.0126', 'HIT@20': '0.0523', 'NDCG@20': '0.0190'}
+({'epoch': 10, 'rec_avg_loss': '1.00180789', 'rec_cur_loss': '1.00535369'}, 1.0018078923225402)
+
+Que-Our-S3Rec_5_64 full metric: {'Epoch': 99, 'HIT@5': '0.0431', 'NDCG@5': '0.0280', 'HIT@10': '0.0725', 'NDCG@10': '0.0373', 'HIT@20': '0.1303', 'NDCG@20': '0.0518'}
+({'epoch': 99, 'rec_avg_loss': '6.00208874', 'rec_cur_loss': '5.99100018'}, 6.002088737487793)
+
+Que-Ori-S3Rec_5_128 full metric: {'Epoch': 63, 'HIT@5': '0.0330', 'NDCG@5': '0.0218', 'HIT@10': '0.0661', 'NDCG@10': '0.0325', 'HIT@20': '0.1183', 'NDCG@20': '0.0456'}
+({'epoch': 63, 'rec_avg_loss': '0.55613863', 'rec_cur_loss': '0.57534415'}, 0.5561386346817017)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 93, 'HIT@5': '0.0514', 'NDCG@5': '0.0343', 'HIT@10': '0.0807', 'NDCG@10': '0.0438', 'HIT@20': '0.1450', 'NDCG@20': '0.0598'}
+({'epoch': 93, 'rec_avg_loss': '5.54429111', 'rec_cur_loss': '5.38739347'}, 5.5442911148071286)
+
+Que-Ori-S3Rec_5_256 full metric: {'Epoch': 55, 'HIT@5': '0.0257', 'NDCG@5': '0.0158', 'HIT@10': '0.0505', 'NDCG@10': '0.0236', 'HIT@20': '0.0927', 'NDCG@20': '0.0342'}
+({'epoch': 55, 'rec_avg_loss': '0.49865036', 'rec_cur_loss': '0.47878703'}, 0.49865036010742186)
+
+Que-Our-S3Rec_5_256 full metric: {'Epoch': 46, 'HIT@5': '0.0339', 'NDCG@5': '0.0221', 'HIT@10': '0.0532', 'NDCG@10': '0.0283', 'HIT@20': '0.0982', 'NDCG@20': '0.0395'}
+({'epoch': 46, 'rec_avg_loss': '5.47168636', 'rec_cur_loss': '5.57636404'}, 5.471686363220215)
+
+Ori-S3Rec full metric: {'Epoch': 59, 'HIT@5': '0.0394', 'NDCG@5': '0.0243', 'HIT@10': '0.0725', 'NDCG@10': '0.0349', 'HIT@20': '0.1211', 'NDCG@20': '0.0472'}
+({'epoch': 59, 'rec_avg_loss': '0.69232321', 'rec_cur_loss': '0.70171946'}, 0.6923232078552246)
+
+Our-S3Rec full metric: {'Epoch': 76, 'HIT@5': '0.0541', 'NDCG@5': '0.0305', 'HIT@10': '0.0890', 'NDCG@10': '0.0418', 'HIT@20': '0.1422', 'NDCG@20': '0.0551'}
+({'epoch': 76, 'rec_avg_loss': '6.10790472', 'rec_cur_loss': '5.94069576'}, 6.107904720306396)
+
+Ori-S3Rec full metric: {'Epoch': 59, 'HIT@5': '0.0394', 'NDCG@5': '0.0243', 'HIT@10': '0.0725', 'NDCG@10': '0.0349', 'HIT@20': '0.1211', 'NDCG@20': '0.0472'}
+({'epoch': 59, 'rec_avg_loss': '0.69232321', 'rec_cur_loss': '0.70171946'}, 0.6923232078552246)
+
+Our-S3Rec full metric: {'Epoch': 76, 'HIT@5': '0.0541', 'NDCG@5': '0.0305', 'HIT@10': '0.0890', 'NDCG@10': '0.0418', 'HIT@20': '0.1422', 'NDCG@20': '0.0551'}
+({'epoch': 76, 'rec_avg_loss': '6.10790472', 'rec_cur_loss': '5.94069576'}, 6.107904720306396)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 86, 'HIT@5': '0.0422', 'NDCG@5': '0.0283', 'HIT@10': '0.0725', 'NDCG@10': '0.0380', 'HIT@20': '0.1193', 'NDCG@20': '0.0495'}
+({'epoch': 86, 'rec_avg_loss': '6.20543957', 'rec_cur_loss': '6.21070242'}, 6.205439567565918)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 54, 'HIT@5': '0.0404', 'NDCG@5': '0.0276', 'HIT@10': '0.0725', 'NDCG@10': '0.0381', 'HIT@20': '0.1083', 'NDCG@20': '0.0470'}
+({'epoch': 54, 'rec_avg_loss': '6.06994858', 'rec_cur_loss': '5.94953442'}, 6.06994857788086)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 16, 'HIT@5': '0.0092', 'NDCG@5': '0.0057', 'HIT@10': '0.0211', 'NDCG@10': '0.0095', 'HIT@20': '0.0349', 'NDCG@20': '0.0129'}
+({'epoch': 16, 'rec_avg_loss': '7.96452761', 'rec_cur_loss': '7.98285961'}, 7.964527606964111)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 102, 'HIT@5': '0.0440', 'NDCG@5': '0.0289', 'HIT@10': '0.0734', 'NDCG@10': '0.0383', 'HIT@20': '0.1119', 'NDCG@20': '0.0480'}
+({'epoch': 102, 'rec_avg_loss': '6.06820803', 'rec_cur_loss': '6.08546066'}, 6.068208026885986)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 109, 'HIT@5': '0.0505', 'NDCG@5': '0.0331', 'HIT@10': '0.0835', 'NDCG@10': '0.0437', 'HIT@20': '0.1376', 'NDCG@20': '0.0571'}
+({'epoch': 109, 'rec_avg_loss': '5.40699062', 'rec_cur_loss': '5.38799334'}, 5.406990623474121)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 124, 'HIT@5': '0.0404', 'NDCG@5': '0.0280', 'HIT@10': '0.0725', 'NDCG@10': '0.0383', 'HIT@20': '0.1128', 'NDCG@20': '0.0485'}
+({'epoch': 124, 'rec_avg_loss': '5.92276917', 'rec_cur_loss': '5.98402309'}, 5.922769165039062)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 97, 'HIT@5': '0.0468', 'NDCG@5': '0.0302', 'HIT@10': '0.0761', 'NDCG@10': '0.0395', 'HIT@20': '0.1211', 'NDCG@20': '0.0506'}
+({'epoch': 97, 'rec_avg_loss': '5.44546862', 'rec_cur_loss': '5.34717560'}, 5.445468616485596)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 128, 'HIT@5': '0.0514', 'NDCG@5': '0.0339', 'HIT@10': '0.0844', 'NDCG@10': '0.0444', 'HIT@20': '0.1211', 'NDCG@20': '0.0536'}
+({'epoch': 128, 'rec_avg_loss': '5.79910479', 'rec_cur_loss': '5.90963650'}, 5.799104785919189)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 126, 'HIT@5': '0.0459', 'NDCG@5': '0.0307', 'HIT@10': '0.0807', 'NDCG@10': '0.0419', 'HIT@20': '0.1193', 'NDCG@20': '0.0516'}
+({'epoch': 126, 'rec_avg_loss': '5.75744667', 'rec_cur_loss': '5.69910908'}, 5.757446670532227)
+
+Que-Our-S3Rec_1_64 full metric: {'Epoch': 126, 'HIT@5': '0.0459', 'NDCG@5': '0.0307', 'HIT@10': '0.0807', 'NDCG@10': '0.0419', 'HIT@20': '0.1193', 'NDCG@20': '0.0516'}
+({'epoch': 126, 'rec_avg_loss': '5.75744667', 'rec_cur_loss': '5.69910908'}, 5.757446670532227)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 64, 'HIT@5': '0.0486', 'NDCG@5': '0.0320', 'HIT@10': '0.0752', 'NDCG@10': '0.0404', 'HIT@20': '0.1092', 'NDCG@20': '0.0491'}
+({'epoch': 64, 'rec_avg_loss': '5.87471676', 'rec_cur_loss': '5.93687677'}, 5.874716758728027)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 119, 'HIT@5': '0.0495', 'NDCG@5': '0.0314', 'HIT@10': '0.0752', 'NDCG@10': '0.0394', 'HIT@20': '0.1110', 'NDCG@20': '0.0484'}
+({'epoch': 119, 'rec_avg_loss': '5.85366678', 'rec_cur_loss': '5.89272356'}, 5.85366678237915)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 128, 'HIT@5': '0.0514', 'NDCG@5': '0.0339', 'HIT@10': '0.0844', 'NDCG@10': '0.0444', 'HIT@20': '0.1211', 'NDCG@20': '0.0536'}
+({'epoch': 128, 'rec_avg_loss': '5.79910479', 'rec_cur_loss': '5.90963650'}, 5.799104785919189)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 100, 'HIT@5': '0.0394', 'NDCG@5': '0.0271', 'HIT@10': '0.0716', 'NDCG@10': '0.0374', 'HIT@20': '0.1147', 'NDCG@20': '0.0484'}
+({'epoch': 100, 'rec_avg_loss': '5.97526369', 'rec_cur_loss': '6.04454422'}, 5.975263690948486)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 138, 'HIT@5': '0.0514', 'NDCG@5': '0.0339', 'HIT@10': '0.0844', 'NDCG@10': '0.0444', 'HIT@20': '0.1211', 'NDCG@20': '0.0536'}
+({'epoch': 138, 'rec_avg_loss': '5.74833298', 'rec_cur_loss': '5.96035624'}, 5.748332977294922)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 116, 'HIT@5': '0.0523', 'NDCG@5': '0.0319', 'HIT@10': '0.0771', 'NDCG@10': '0.0398', 'HIT@20': '0.1147', 'NDCG@20': '0.0494'}
+({'epoch': 116, 'rec_avg_loss': '5.84083157', 'rec_cur_loss': '5.67869377'}, 5.840831565856933)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 199, 'HIT@5': '0.0569', 'NDCG@5': '0.0374', 'HIT@10': '0.0807', 'NDCG@10': '0.0449', 'HIT@20': '0.1294', 'NDCG@20': '0.0571'}
+({'epoch': 199, 'rec_avg_loss': '5.36423302', 'rec_cur_loss': '5.36489725'}, 5.364233016967773)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 199, 'HIT@5': '0.0541', 'NDCG@5': '0.0365', 'HIT@10': '0.0844', 'NDCG@10': '0.0459', 'HIT@20': '0.1294', 'NDCG@20': '0.0572'}
+({'epoch': 199, 'rec_avg_loss': '5.36423302', 'rec_cur_loss': '5.36489725'}, 5.364233016967773)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 148, 'HIT@5': '0.0541', 'NDCG@5': '0.0375', 'HIT@10': '0.0752', 'NDCG@10': '0.0442', 'HIT@20': '0.1284', 'NDCG@20': '0.0576'}
+({'epoch': 148, 'rec_avg_loss': '5.64482822', 'rec_cur_loss': '5.68230915'}, 5.644828224182129)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 86, 'HIT@5': '0.0385', 'NDCG@5': '0.0259', 'HIT@10': '0.0725', 'NDCG@10': '0.0368', 'HIT@20': '0.1138', 'NDCG@20': '0.0472'}
+({'epoch': 86, 'rec_avg_loss': '6.11423998', 'rec_cur_loss': '6.11667156'}, 6.114239978790283)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 199, 'HIT@5': '0.0541', 'NDCG@5': '0.0365', 'HIT@10': '0.0844', 'NDCG@10': '0.0459', 'HIT@20': '0.1294', 'NDCG@20': '0.0572'}
+({'epoch': 199, 'rec_avg_loss': '5.36423302', 'rec_cur_loss': '5.36489725'}, 5.364233016967773)
+
+Que-Our-S3Rec_5_128 full metric: {'Epoch': 199, 'HIT@5': '0.0541', 'NDCG@5': '0.0365', 'HIT@10': '0.0844', 'NDCG@10': '0.0459', 'HIT@20': '0.1294', 'NDCG@20': '0.0572'}
+({'epoch': 199, 'rec_avg_loss': '5.36423302', 'rec_cur_loss': '5.36489725'}, 5.364233016967773)
+

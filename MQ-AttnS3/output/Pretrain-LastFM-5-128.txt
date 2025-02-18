@@ -1,0 +1,18 @@
+Namespace(data_dir='./data/', output_dir='output/', data_name='LastFM', model_name='Pretrain', hidden_size=128, num_hidden_layers=2, num_attention_heads=2, hidden_act='gelu', attention_probs_dropout_prob=0.5, hidden_dropout_prob=0.5, initializer_range=0.02, max_seq_length=50, num_queries=5, lr=0.001, batch_size=256, epochs=200, no_cuda=False, log_freq=1, seed=42, pre_epochs=1000, pre_batch_size=256, mask_p=0.2, aap_weight=0.2, mip_weight=1.0, map_weight=1.0, sp_weight=0.5, weight_decay=0.0, adam_beta1=0.9, adam_beta2=0.999, gpu_id='0', checkpoint_path=None, checkpoint_epoch=0, cuda_condition=True, data_file='./data/LastFM.txt', item_size=3648, mask_id=3647, attribute_size=389, log_file='output/Pretrain-LastFM-5-128.txt')
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 0, 'aap_loss_avg': '1316.0499', 'mip_loss_avg': '2.9494', 'map_loss_avg': '423.9517', 'sp_loss_avg': '0.6913'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 1, 'aap_loss_avg': '935.5694', 'mip_loss_avg': '2.6960', 'map_loss_avg': '332.7890', 'sp_loss_avg': '0.6801'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 2, 'aap_loss_avg': '882.3241', 'mip_loss_avg': '2.5924', 'map_loss_avg': '327.8817', 'sp_loss_avg': '0.6690'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 3, 'aap_loss_avg': '829.0619', 'mip_loss_avg': '2.5467', 'map_loss_avg': '322.3176', 'sp_loss_avg': '0.6637'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 4, 'aap_loss_avg': '777.4638', 'mip_loss_avg': '2.4905', 'map_loss_avg': '319.6624', 'sp_loss_avg': '0.6593'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 5, 'aap_loss_avg': '682.7054', 'mip_loss_avg': '2.4376', 'map_loss_avg': '314.7828', 'sp_loss_avg': '0.6567'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 6, 'aap_loss_avg': '615.4153', 'mip_loss_avg': '2.3330', 'map_loss_avg': '310.3228', 'sp_loss_avg': '0.6386'}
+AAP-0.2-MIP-1.0-MAP-1.0-SP-0.5
+{'epoch': 7, 'aap_loss_avg': '570.8459', 'mip_loss_avg': '2.2478', 'map_loss_avg': '306.1188', 'sp_loss_avg': '0.5907'}
+Namespace(data_dir='./data/', output_dir='output/', data_name='LastFM', model_name='Pretrain', hidden_size=128, num_hidden_layers=2, num_attention_heads=2, hidden_act='gelu', attention_probs_dropout_prob=0.5, hidden_dropout_prob=0.5, initializer_range=0.02, max_seq_length=50, num_queries=5, lr=0.0005, batch_size=256, epochs=200, no_cuda=False, log_freq=1, seed=42, pre_epochs=1000, pre_batch_size=256, mask_p=0.2, aap_weight=0.2, mip_weight=1.0, map_weight=1.0, sp_weight=0.5, weight_decay=0.0, adam_beta1=0.9, adam_beta2=0.999, gpu_id='0', checkpoint_path=None, checkpoint_epoch=0, cuda_condition=True, data_file='./data/LastFM.txt', item_size=3648, mask_id=3647, attribute_size=389, log_file='output/Pretrain-LastFM-5-128.txt')
