@@ -1,0 +1,4 @@
+# Environment used for the thesis runs
+# Python 3.9.16, PyTorch 2.0.1, CUDA 11.8
+torch==2.0.1
+numpy==1.24.3

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+thesis/**/output/
+.DS_Store

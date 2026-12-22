@@ -1,0 +1,136 @@
+{
+  "construction": {
+    "core_scope": "full_history",
+    "filter_order": "select long users -> iteratively remove items below full_history item core -> remove users below length threshold",
+    "filter_rounds": [
+      {
+        "actions": 74423,
+        "items": 11526,
+        "max_length": 550,
+        "mean_length": 17.770534861509073,
+        "median_length": 14,
+        "min_length": 10,
+        "p75_length": 19,
+        "p90_length": 30,
+        "p95_length": 39,
+        "round": 0,
+        "stage": "length_selection",
+        "users": 4188,
+        "users_with_repeated_item": 0
+      },
+      {
+        "actions": 71283,
+        "items": 10151,
+        "max_length": 523,
+        "mean_length": 17.874373119358076,
+        "median_length": 14,
+        "min_length": 10,
+        "p75_length": 19,
+        "p90_length": 30,
+        "p95_length": 39,
+        "round": 1,
+        "stage": "after_item_core_and_length",
+        "users": 3988,
+        "users_with_repeated_item": 0
+      },
+      {
+        "actions": 70871,
+        "items": 9988,
+        "max_length": 521,
+        "mean_length": 17.89671717171717,
+        "median_length": 14,
+        "min_length": 10,
+        "p75_length": 19,
+        "p90_length": 30,
+        "p95_length": 39,
+        "round": 2,
+        "stage": "after_item_core_and_length",
+        "users": 3960,
+        "users_with_repeated_item": 0
+      },
+      {
+        "actions": 70816,
+        "items": 9960,
+        "max_length": 521,
+        "mean_length": 17.896386151124588,
+        "median_length": 14,
+        "min_length": 10,
+        "p75_length": 19,
+        "p90_length": 30,
+        "p95_length": 39,
+        "round": 3,
+        "stage": "after_item_core_and_length",
+        "users": 3957,
+        "users_with_repeated_item": 0
+      },
+      {
+        "actions": 70815,
+        "items": 9959,
+        "max_length": 521,
+        "mean_length": 17.896133434420015,
+        "median_length": 14,
+        "min_length": 10,
+        "p75_length": 19,
+        "p90_length": 30,
+        "p95_length": 39,
+        "round": 4,
+        "stage": "after_item_core_and_length",
+        "users": 3957,
+        "users_with_repeated_item": 0
+      },
+      {
+        "actions": 70815,
+        "items": 9959,
+        "max_length": 521,
+        "mean_length": 17.896133434420015,
+        "median_length": 14,
+        "min_length": 10,
+        "p75_length": 19,
+        "p90_length": 30,
+        "p95_length": 39,
+        "round": 5,
+        "stage": "after_item_core_and_length",
+        "users": 3957,
+        "users_with_repeated_item": 0
+      }
+    ],
+    "item_core": 2,
+    "post_filter_user_length_rule": "sequence length >= 10",
+    "retains_duplicate_interactions": true,
+    "selection_rule": "source sequence length >= 10"
+  },
+  "dataset": "Amazon-Toys-Long-10-2core",
+  "final_statistics": {
+    "actions": 70815,
+    "items": 9959,
+    "max_length": 521,
+    "mean_length": 17.896133434420015,
+    "median_length": 14,
+    "min_length": 10,
+    "p75_length": 19,
+    "p90_length": 30,
+    "p95_length": 39,
+    "users": 3957,
+    "users_with_repeated_item": 0
+  },
+  "id_mapping_sha256": {
+    "source_to_output_attributes": "e84fac20d3cf54d23a1d5b4b8d4d3ef95c3eb9116303bd68437514c44fcc30f7",
+    "source_to_output_items": "578348cfe484f0409b4e8a7599e2f96835b691eb180093f8763cc7f08e5fef89",
+    "source_to_output_users": "40f149d00314ea99bc65e2d0e9eb96a5093b74b3617be0ac5446a4d1149906bf"
+  },
+  "output": {
+    "attributes_path": "MQ-AttnS3-StrictBenchmark\\data\\amazon_toys_long_10_2core\\Amazon-Toys-Long-10-2core_item2attributes.json",
+    "attributes_sha256": "d438c16a7081f3fd94e9b7acf668467a16e7e59b0e5ff508f9ee2aba024debaf",
+    "data_path": "MQ-AttnS3-StrictBenchmark\\data\\amazon_toys_long_10_2core\\Amazon-Toys-Long-10-2core.txt",
+    "data_sha256": "4d535db1f87b78aaea449aaff35c18e7f72d153bd1662780b3ee871bb3ae066c",
+    "max_attribute_id": 1001,
+    "max_item_id": 9959
+  },
+  "source": {
+    "attributes_path": "CIKM2020-S3Rec-master\\data\\Toys_and_Games_item2attributes.json",
+    "attributes_sha256": "d371acd25101eedac04afc727626464b7acec770c4eda708705d51eb76eb1ad0",
+    "data_path": "CIKM2020-S3Rec-master\\data\\Toys_and_Games.txt",
+    "data_sha256": "176c680c688d497598c4a89a03b402c0fe78d795e5db335c2e78dd5f2d778a3f",
+    "source_description": "Released S3-Rec Amazon Toys_and_Games artifact; upstream pipeline timestamp-orders interactions."
+  }
+}
